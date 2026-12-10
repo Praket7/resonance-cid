@@ -1,9 +1,169 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Certified measurement design for structural discrimination under bounded uncertainty."><title>RESONANCE-CID | Structural mechanics research</title><link rel="stylesheet" href="style.css"><script src="explore.js" defer></script></head>
-<body><header><a class="brand" href="#top">RESONANCE<span> / CID</span></a><nav aria-label="Main navigation"><a href="#method">Method</a><a href="#results">Results</a><a href="#data">Bridge data</a><a href="https://github.com/Praket7/resonance-cid">GitHub ↗</a></nav></header>
-<main id="top"><section class="hero"><div class="eyebrow">COMPUTATIONAL STRUCTURAL MECHANICS · DECEMBER 2026</div><h1>When are measurements enough to distinguish damage?</h1><p class="lead">A change in stiffness can look like a change in the supports. RESONANCE-CID uses verified mechanical response bounds to determine when those explanations can, and cannot, be distinguished.</p><div class="actions"><a class="primary" href="Research%20manuscript.pdf">Read the manuscript</a><a class="secondary" href="#results">Explore the evidence ↓</a></div><figure><img class="hero-photo" src="assets/hell-bridge.jpg" alt="Side elevation of the steel truss at Hell Bridge Test Arena, Norway"><figcaption>Hell Bridge Test Arena, Norway. Earlier measured-data context; the static qualification is synthetic. Svendsen et al. (2022), Fig. 1, CC BY 4.0.</figcaption></figure></section>
-<section class="metrics" aria-label="Fresh synthetic qualification"><div><strong>151/151</strong><span>Structural queries resolved</span></div><div><strong>832/832</strong><span>Class queries resolved</span></div><div><strong>8/8</strong><span>Exact design optima</span></div><div><strong>80/80</strong><span>Correct full-acquisition decisions</span></div></section>
-<section class="section" id="method"><div class="eyebrow">01 / THE METHOD</div><h2>Separate possible responses, not just predictions.</h2><p>Instead of assuming that the best-fitting structure is correct, the method asks whether another admitted structure could produce the same reading. A positive verified separation rules out that possibility. An actual collision identifies a limit of the measurement design.</p><img class="diagram" src="assets/method.svg" alt="Mechanical uncertainty leads to separation, collision or unknown, then verified design cost bounds."><div class="panel demo"><div><h3>Explore a response-set example</h3><p>These one-dimensional intervals are illustrative, not a simulation of a bridge or the full certificate engine. Increase the error width to see the sets meet.</p><label for="width">Error half-width: <output id="width-value">0.20</output></label><input id="width" type="range" min="0" max="1.2" step=".02" value=".2"><p id="overlap" aria-live="polite"></p></div><svg id="interval-plot" viewBox="0 0 580 190" role="img" aria-label="Illustrative healthy and modified response intervals"></svg></div><img class="diagram" src="assets/models.svg" alt="Five-node truss and unequal-span two-bay frame with compliant supports"></section>
-<section class="section" id="results"><div class="eyebrow">02 / QUALIFICATION</div><h2>Inspect the actual decisions.</h2><p>The new truss and frame were specified before their observations were generated. Select an error law, acquisition and topology to see the archived results. Correct decisions, wrong decisions, abstentions and rejections are counted separately.</p><div class="panel"><div class="filters"><label>Topology<select id="topology"><option value="all">Both structures</option><option value="warren">Triangulated truss</option><option value="two_bay">Two-bay frame</option></select></label><label>Error law<select id="law"><option value="bounded">Bounded</option><option value="gaussian">Gaussian</option></select></label><label>Acquisition<select id="acquisition"><option value="full">Full</option><option value="sparse">Sparse</option></select></label></div><p id="sample" aria-live="polite"></p><div class="legend"><span><i class="correct"></i>Correct</span><span><i class="wrong"></i>Wrong</span><span><i class="abstain"></i>Abstain</span><span><i class="reject"></i>Reject</span></div><div id="bars" aria-live="polite"></div><noscript><img src="assets/results.svg" alt="Qualification results"></noscript></div><div class="two"><div><h3>The earlier failure</h3><p>158 of 233 nonlinear structural queries initially remained unresolved. Tighter verified enclosures reduced the remainder, and a separate polynomial proof closed the final exposed pair.</p></div><div><h3>The qualification boundary</h3><p>Both residual-minimization controls tie CID on full acquisition. Sparse acquisition produces fewer CID decisions. Neither outcome establishes field safety; Gaussian CID uses a finite probability region.</p></div></div><h3>Applicability maps</h3><p>Lower measurement error alone cannot restore unobservable mechanical information.</p><a href="assets/structural_applicability.svg"><img class="diagram" src="assets/structural_applicability.svg" alt="Exact structural observability across uncertainty widths"></a></section>
-<section class="section" id="data"><div class="eyebrow">03 / BRIDGE DATA CONTEXT</div><h2>Measured structures and synthetic proofs are different evidence.</h2><p>The earlier vibration-based work used published experimental bridge datasets. They motivate the problem but do not calibrate the uncertainty bounds in the latest static models.</p><figure><img class="diagram" src="assets/hell-bridge-layout.png" alt="Published sensor layout and imposed damage locations of the Hell Bridge Test Arena"><figcaption>Svendsen et al. (2022), Fig. 2, <a href="https://doi.org/10.1007/s13349-021-00530-8">article</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure><div class="two"><div><h3>Hell Bridge Test Arena</h3><p>Full-scale steel bridge with imposed damage. <a href="https://doi.org/10.5281/zenodo.14632942">Published dataset ↗</a></p></div><div><h3>Steel stringer bridge</h3><p>Ambient vibration and static loading before and after imposed damage. <a href="https://doi.org/10.5281/zenodo.15497673">Published dataset ↗</a></p></div></div></section>
-<section class="section"><div class="eyebrow">04 / REPRODUCIBILITY</div><h2>Check the evidence yourself.</h2><p>The public package includes synthetic source, archived receipts, independent verification code, reference experiments and targeted tests. This is a research draft, not a peer-reviewed publication. Independent human review and physical calibration remain outstanding. Generative AI was used substantially in development and writing.</p><div class="actions"><a class="primary" href="https://github.com/Praket7/resonance-cid/blob/main/Reproduction.md">Reproduction guide</a><a class="secondary" href="https://github.com/Praket7/resonance-cid">Browse source ↗</a></div></section></main><footer>RESONANCE-CID · Praket Gauri · Research draft, December 2026</footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Certified measurement design for structural discrimination under bounded uncertainty.">
+  <title>RESONANCE: CID | Structural mechanics research</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="explore.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">RESONANCE<span>: CID</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#data">Bridge data</a>
+      <a href="#reproduction">Reproduction</a>
+      <a href="https://github.com/Praket7/resonance-cid">GitHub ↗</a>
+    </nav>
+    <div class="reading-progress" aria-hidden="true"></div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow entrance">COMPUTATIONAL STRUCTURAL MECHANICS · DECEMBER 2026</div>
+      <h1 class="entrance">When are measurements enough to distinguish damage?</h1>
+      <p class="lead entrance">A change in stiffness can look like a change in the supports. The question is whether the measurements contain enough information to tell those explanations apart. CID uses verified bounds on mechanical responses to investigate when that distinction is possible.</p>
+      <div class="actions entrance">
+        <a class="primary" href="Research%20manuscript.pdf">Read the manuscript <span aria-hidden="true">↗</span></a>
+        <a class="secondary" href="#results">Explore the evidence <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="bridge-figure entrance">
+        <div class="photo-frame"><img class="hero-photo" src="assets/hell-bridge.jpg" alt="Side elevation of the steel truss at Hell Bridge Test Arena in Norway" width="685" height="177"></div>
+        <figcaption>Hell Bridge Test Arena in Norway. The earlier vibration studies used measurements from this bridge, while the static qualification uses synthetic models. Photograph from Svendsen et al. (2022), Fig. 1, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+      </figure>
+    </section>
+
+    <section class="metrics" aria-label="Fresh synthetic qualification">
+      <div><strong>151 <small>of 151</small></strong><span>Structural queries resolved</span></div>
+      <div><strong>832 <small>of 832</small></strong><span>Class queries resolved</span></div>
+      <div><strong>8 <small>of 8</small></strong><span>Exact design optima</span></div>
+      <div><strong>80 <small>of 80</small></strong><span>Correct decisions with full acquisition</span></div>
+    </section>
+
+    <section class="section" id="method">
+      <div class="eyebrow">01: THE METHOD</div>
+      <h2>Separate possible responses, not just predictions.</h2>
+      <p>Instead of assuming that the structure which best fits the observations is correct, the method asks whether another admitted structure could produce the same reading. A positive verified separation rules out that possibility. An actual collision identifies a limit of the measurement design.</p>
+      <div class="workflow-wrap reveal">
+        <svg class="workflow" viewBox="0 0 780 255" role="img" aria-labelledby="workflow-title workflow-desc">
+          <title id="workflow-title">From equilibrium to verified design</title>
+          <desc id="workflow-desc">A schematic truss leads to response sets and a certificate. Actual collisions supply necessary design cuts and verified separation supplies a feasible upper bound.</desc>
+          <defs>
+            <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="none" stroke="#748d9a" stroke-width="1.5"/></marker>
+          </defs>
+          <g font-family="system-ui,sans-serif" fill="#172f40">
+            <text x="28" y="33" font-size="13" font-weight="700" letter-spacing="1.5">MECHANICS</text>
+            <text x="290" y="33" font-size="13" font-weight="700" letter-spacing="1.5">RESPONSE SETS</text>
+            <text x="560" y="33" font-size="13" font-weight="700" letter-spacing="1.5">CERTIFICATE</text>
+            <g class="truss-trace" fill="none" stroke="#246a73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path pathLength="1" d="M28 137H232M28 137L62 78L96 137L130 78L164 137L198 78L232 137M62 78H198"/>
+            </g>
+            <g class="truss-joints" fill="#246a73">
+              <circle cx="28" cy="137" r="5"/><circle cx="62" cy="78" r="5"/><circle cx="96" cy="137" r="5"/><circle cx="130" cy="78" r="5"/><circle cx="164" cy="137" r="5"/><circle cx="198" cy="78" r="5"/><circle cx="232" cy="137" r="5"/>
+            </g>
+            <path d="M18 157h20l-10-15ZM222 157h20l-10-15Z" fill="#91a8b1"/>
+            <text x="130" y="193" font-size="17" text-anchor="middle">K(p)u = f</text>
+            <text x="130" y="216" font-size="12" text-anchor="middle" fill="#526675">Bounded stiffness and supports</text>
+            <path class="flow-link" pathLength="1" d="M248 113H278" fill="none" stroke="#748d9a" stroke-width="1.7" marker-end="url(#arrow)"/>
+            <g class="response-set healthy-set"><ellipse cx="334" cy="113" rx="43" ry="36" fill="#c5e0df" stroke="#246a73"/><text x="334" y="117" font-size="12" text-anchor="middle">Healthy</text></g>
+            <g class="response-set modified-set"><ellipse cx="447" cy="113" rx="43" ry="36" fill="#f5dbbd" stroke="#ac7434"/><text x="447" y="117" font-size="12" text-anchor="middle">Modified</text></g>
+            <path d="M390 64V162" stroke="#748d9a" stroke-dasharray="4 5"/>
+            <text x="390" y="193" font-size="14" text-anchor="middle">Verified separation</text>
+            <text x="390" y="216" font-size="12" text-anchor="middle" fill="#526675">Or an actual shared reading</text>
+            <path class="flow-link" pathLength="1" d="M503 113H545" fill="none" stroke="#748d9a" stroke-width="1.7" marker-end="url(#arrow)"/>
+            <g class="certificate">
+              <rect x="559" y="63" width="191" height="104" rx="10" fill="#fff" stroke="#c1d1d7"/>
+              <circle cx="581" cy="90" r="5" fill="#246a73"/><text x="595" y="95" font-size="14">Separation</text>
+              <circle cx="581" cy="115" r="5" fill="#ac7434"/><text x="595" y="120" font-size="14">Actual collision</text>
+              <circle cx="581" cy="140" r="5" fill="#8798a8"/><text x="595" y="145" font-size="14">Unknown</text>
+            </g>
+            <text x="654" y="193" font-size="14" text-anchor="middle">Finite design bounds</text>
+            <text x="654" y="216" font-size="12" text-anchor="middle" fill="#526675">Equal bounds prove optimality</text>
+          </g>
+        </svg>
+        <svg class="workflow-mobile" viewBox="0 0 320 495" role="img" aria-labelledby="mobile-workflow-title">
+          <title id="mobile-workflow-title">From equilibrium to verified design</title>
+          <g font-family="system-ui,sans-serif" fill="#172f40">
+            <text x="160" y="25" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1">MECHANICS</text>
+            <g class="truss-trace" fill="none" stroke="#246a73" stroke-width="3" stroke-linecap="round">
+              <path pathLength="1" d="M52 94H268M52 94L88 48L124 94L160 48L196 94L232 48L268 94M88 48H232"/>
+            </g>
+            <g class="truss-joints" fill="#246a73">
+              <circle cx="52" cy="94" r="4"/><circle cx="88" cy="48" r="4"/><circle cx="124" cy="94" r="4"/><circle cx="160" cy="48" r="4"/><circle cx="196" cy="94" r="4"/><circle cx="232" cy="48" r="4"/><circle cx="268" cy="94" r="4"/>
+            </g>
+            <text x="160" y="120" text-anchor="middle" font-size="15">K(p)u = f</text>
+            <text x="160" y="139" text-anchor="middle" font-size="11" fill="#526675">Bounded stiffness and supports</text>
+            <path class="flow-link" pathLength="1" d="M160 151V173l-5-6m5 6l5-6" stroke="#748d9a" stroke-width="1.5" fill="none"/>
+            <text x="160" y="197" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1">RESPONSE SETS</text>
+            <g class="response-set healthy-set"><ellipse cx="101" cy="244" rx="44" ry="33" fill="#c5e0df" stroke="#246a73"/><text x="101" y="248" text-anchor="middle" font-size="12">Healthy</text></g>
+            <g class="response-set modified-set"><ellipse cx="219" cy="244" rx="44" ry="33" fill="#f5dbbd" stroke="#ac7434"/><text x="219" y="248" text-anchor="middle" font-size="12">Modified</text></g>
+            <path d="M160 206V282" stroke="#748d9a" stroke-dasharray="4 5"/>
+            <text x="160" y="298" text-anchor="middle" font-size="13">Verified separation</text>
+            <text x="160" y="315" text-anchor="middle" font-size="11" fill="#526675">Or an actual shared reading</text>
+            <path class="flow-link" pathLength="1" d="M160 327V349l-5-6m5 6l5-6" stroke="#748d9a" stroke-width="1.5" fill="none"/>
+            <text x="160" y="371" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1">CERTIFICATE</text>
+            <g class="certificate"><rect x="69" y="382" width="182" height="74" rx="9" fill="white" stroke="#c1d1d7"/><circle cx="91" cy="400" r="4" fill="#246a73"/><text x="104" y="404" font-size="12">Separation</text><circle cx="91" cy="419" r="4" fill="#ac7434"/><text x="104" y="423" font-size="12">Actual collision</text><circle cx="91" cy="438" r="4" fill="#8798a8"/><text x="104" y="442" font-size="12">Unknown</text></g>
+            <text x="160" y="480" text-anchor="middle" font-size="12">Equal design bounds prove optimality</text>
+          </g>
+        </svg>
+        <p class="diagram-caption">Illustration of the proof workflow, not a simulation of a physical bridge.</p>
+      </div>
+
+      <div class="panel demo reveal">
+        <div>
+          <div class="eyebrow">INTERACTIVE EXAMPLE</div>
+          <h3>When do the response sets meet?</h3>
+          <p>These intervals illustrate the idea in one dimension. They do not simulate a bridge or the full certificate engine. Increase the error bound to see when a common reading becomes possible.</p>
+          <label for="width">Error radius <output id="width-value" for="width">0.20</output></label>
+          <input id="width" type="range" min="0" max="1.2" step=".02" value=".2">
+          <p id="overlap" class="interval-status" aria-live="polite"></p>
+        </div>
+        <svg id="interval-plot" viewBox="0 0 580 190" role="img" aria-label="Illustrative healthy and modified response intervals"></svg>
+      </div>
+      <img class="diagram reveal" src="assets/models.svg" alt="A truss with five nodes and a frame with two unequal bays, both with compliant supports" loading="lazy">
+    </section>
+
+    <section class="section" id="results">
+      <div class="eyebrow">02: QUALIFICATION</div>
+      <h2>Inspect the actual decisions.</h2>
+      <p>The new truss and frame were specified before their observations were generated. Select an error law, acquisition and topology to see the archived results. Correct decisions, wrong decisions, abstentions and rejections are counted separately.</p>
+      <div class="panel results-panel reveal">
+        <div class="filters">
+          <label>Topology<select id="topology"><option value="all">Both structures</option><option value="warren">Triangulated truss</option><option value="two_bay">Frame with two bays</option></select></label>
+          <label>Error law<select id="law"><option value="bounded">Bounded</option><option value="gaussian">Gaussian</option></select></label>
+          <label>Acquisition<select id="acquisition"><option value="full">Full</option><option value="sparse">Sparse</option></select></label>
+        </div>
+        <p id="sample" aria-live="polite"></p>
+        <div class="legend"><span><i class="correct"></i>Correct</span><span><i class="wrong"></i>Wrong</span><span><i class="abstain"></i>Abstain</span><span><i class="reject"></i>Reject</span></div>
+        <div id="bars" aria-live="polite"></div>
+        <noscript><img src="assets/results.svg" alt="Qualification results"></noscript>
+      </div>
+      <div class="two reveal">
+        <div><h3>The earlier failure</h3><p>158 of 233 nonlinear structural queries initially remained unresolved. Tighter verified enclosures reduced the remainder, and a separate polynomial proof closed the final exposed pair.</p></div>
+        <div><h3>The qualification boundary</h3><p>Both residual minimization controls tie CID on full acquisition. CID issues fewer decisions under sparse acquisition. Neither result establishes field safety, and Gaussian CID uses a finite probability region.</p></div>
+      </div>
+      <h3>Applicability maps</h3>
+      <p>Lower measurement error alone cannot restore unobservable mechanical information.</p>
+      <a class="figure-link reveal" href="assets/structural_applicability.svg"><img class="diagram" src="assets/structural_applicability.svg" alt="Exact structural observability across uncertainty widths" loading="lazy"><span>Open full resolution figure ↗</span></a>
+    </section>
+
+    <section class="section" id="data">
+      <div class="eyebrow">03: BRIDGE DATA</div>
+      <h2>Measured structures and synthetic proofs provide different evidence.</h2>
+      <p>The earlier research on vibration used published experimental bridge datasets. They motivate the problem but do not calibrate the uncertainty bounds in the latest static models.</p>
+      <figure class="reveal"><img class="diagram" src="assets/hell-bridge-layout.png" alt="Published sensor layout and imposed damage locations of the Hell Bridge Test Arena" width="685" height="372" loading="lazy"><figcaption>Svendsen et al. (2022), Fig. 2, <a href="https://doi.org/10.1007/s13349-021-00530-8">article</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure>
+      <div class="two reveal"><div><h3>Hell Bridge Test Arena</h3><p>Steel bridge at full scale with imposed damage. <a href="https://doi.org/10.5281/zenodo.14632942">Published dataset ↗</a></p></div><div><h3>Steel stringer bridge</h3><p>Ambient vibration and static loading before and after imposed damage. <a href="https://doi.org/10.5281/zenodo.15497673">Published dataset ↗</a></p></div></div>
+    </section>
+
+    <section class="section" id="reproduction">
+      <div class="eyebrow">04: REPRODUCIBILITY</div>
+      <h2>Check the evidence yourself.</h2>
+      <p>The public package includes synthetic source code, archived receipts, independent verification code, reference experiments and targeted tests. This research is still a draft and has not undergone peer review. Independent human review and physical calibration remain outstanding. Generative AI was used substantially in development and writing.</p>
+      <div class="actions"><a class="primary" href="https://github.com/Praket7/resonance-cid/blob/main/Reproduction.md">Reproduction guide <span aria-hidden="true">↗</span></a><a class="secondary" href="https://github.com/Praket7/resonance-cid">Browse source <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer>RESONANCE CID · Praket Gauri · Research draft, December 2026</footer>
+</body>
+</html>

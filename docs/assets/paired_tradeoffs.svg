@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" role="img"><title>Paired comparison differences</title><desc>CID minus reference correct-issue and wrong-issue fractions; 400 stratified paired bootstrap draws. Descriptive intervals, not population confidence or superiority claims.</desc><rect width="100%" height="100%" fill="white"/>
-<text x="25" y="34" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#161616">Paired decision tradeoffs — full acquisition</text>
+<text x="25" y="34" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#161616">Paired decision tradeoffs: full acquisition</text>
 <text x="25" y="57" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#161616">CID minus reference · 180 episodes per law · 400 stratified bootstrap draws</text>
 <path d="M310.0 88 L310.0 542" stroke="#b9b9b9" fill="none"/>
 <text x="310.0" y="567" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#161616">-0.4</text>
@@ -76,5 +76,5 @@
 <path d="M569.047619047619 483 L569.047619047619 489" stroke="#a34b34" fill="none"/>
 <path d="M569.047619047619 483 L569.047619047619 489" stroke="#a34b34" fill="none"/>
 <rect x="566.047619047619" y="483" width="6" height="6" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
-<text x="30" y="599" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Dark = correct-issue difference; rust = wrong-issue difference. Zero-width intervals reflect the resampled observations only.</text>
+<text x="30" y="599" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Dark denotes the difference in correct decisions and rust denotes the difference in wrong decisions. Intervals of zero width reflect only the resampled observations.</text>
 </svg>
