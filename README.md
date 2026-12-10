@@ -62,6 +62,6 @@ tools/             Public package verification
 
 ## Scope and authorship
 
-This is research software, not a bridge safety or inspection system. The admitted stiffness and error bounds are stipulated, the prospective configurations are internally designed synthetic models, and independent human technical review and physical calibration remain outstanding. The manuscript has not been peer reviewed or accepted. Generative AI was used substantially in research development, software, analysis and writing; the human author must independently review and approve the work before submission.
+This is research software, not a bridge safety or inspection system. This repository and research are in an early stage, and no physical qualification has been undergone yet.
 
 Research project by Praket Gauri. Cite the repository version and manuscript date. Public visibility does not grant an additional code license; third-party material retains its stated terms.
