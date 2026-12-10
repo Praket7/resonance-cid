@@ -18,8 +18,8 @@
     },
     {
       "path": "Data and image credits.md",
-      "bytes": 1754,
-      "sha256": "1dc9851474e3d669d05abd67c900a880d3b6fd47b01592d32685c4fc5fa17d96"
+      "bytes": 2094,
+      "sha256": "58b3b8503426646e86f2bc586e6722905ebb646658fe40277657ada5eb57079c"
     },
     {
       "path": "README.md",
@@ -113,13 +113,18 @@
     },
     {
       "path": "docs/explore.js",
-      "bytes": 6832,
-      "sha256": "f236ce610200b65c8be6940fead718684ae98a12f6f301a6f067b969f1a9b777"
+      "bytes": 6883,
+      "sha256": "4985241991676fa318108e65b69da9e6dba38b853a90f5b3730fd6a058eaf46a"
     },
     {
       "path": "docs/index.html",
-      "bytes": 15314,
-      "sha256": "48c881eb75ae73b48faff19867a0f4457110334e4bdfd6d3f323ff59c986f5e8"
+      "bytes": 15534,
+      "sha256": "5d980a80953243b954524376c57e539849bd9bb2e86fbb2119b383599d875106"
+    },
+    {
+      "path": "docs/motion-ui.js",
+      "bytes": 4893,
+      "sha256": "a756834a5167ea5368489f3a33f896a0fc9c61be5d2f87498b4c344301cf781e"
     },
     {
       "path": "docs/results.json",
@@ -128,8 +133,18 @@
     },
     {
       "path": "docs/style.css",
-      "bytes": 9168,
-      "sha256": "038772e0ea791332cdc0a69f026651147463d25db75f24019e1b0ed0d7af07c5"
+      "bytes": 10966,
+      "sha256": "f30375e0c6a96d9b2de4dab27c492e1ab91a6b0e9ccedfe2df16fee8b662be0e"
+    },
+    {
+      "path": "docs/vendor/Motion-LICENSE.txt",
+      "bytes": 1100,
+      "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+    },
+    {
+      "path": "docs/vendor/motion.js",
+      "bytes": 206682,
+      "sha256": "e336d2b1d398ebd0255fe3ec26eb2fceac9bae15bd3dd4b9193801e1bd2145a3"
     },
     {
       "path": "examples/first-certificate.py",

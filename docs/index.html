@@ -6,6 +6,8 @@
   <meta name="description" content="Certified measurement design for structural discrimination under bounded uncertainty.">
   <title>RESONANCE: CID | Structural mechanics research</title>
   <link rel="stylesheet" href="style.css">
+  <script src="vendor/motion.js" defer></script>
+  <script src="motion-ui.js" defer></script>
   <script src="explore.js" defer></script>
 </head>
 <body>
@@ -22,6 +24,7 @@
   </header>
   <main id="top">
     <section class="hero">
+      <div class="hero-rule" aria-hidden="true"></div>
       <div class="eyebrow entrance">COMPUTATIONAL STRUCTURAL MECHANICS · DECEMBER 2026</div>
       <h1 class="entrance">When are measurements enough to distinguish damage?</h1>
       <p class="lead entrance">A change in stiffness can look like a change in the supports. The question is whether the measurements contain enough information to tell those explanations apart. CID uses verified bounds on mechanical responses to investigate when that distinction is possible.</p>
@@ -30,12 +33,12 @@
         <a class="secondary" href="#results">Explore the evidence <span aria-hidden="true">↓</span></a>
       </div>
       <figure class="bridge-figure entrance">
-        <div class="photo-frame"><img class="hero-photo" src="assets/hell-bridge.jpg" alt="Side elevation of the steel truss at Hell Bridge Test Arena in Norway" width="685" height="177"></div>
+        <div class="photo-frame pointer-surface"><img class="hero-photo" src="assets/hell-bridge.jpg" alt="Side elevation of the steel truss at Hell Bridge Test Arena in Norway" width="685" height="177"></div>
         <figcaption>Hell Bridge Test Arena in Norway. The earlier vibration studies used measurements from this bridge, while the static qualification uses synthetic models. Photograph from Svendsen et al. (2022), Fig. 1, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
       </figure>
     </section>
 
-    <section class="metrics" aria-label="Fresh synthetic qualification">
+    <section class="metrics reveal" aria-label="Fresh synthetic qualification">
       <div><strong>151 <small>of 151</small></strong><span>Structural queries resolved</span></div>
       <div><strong>832 <small>of 832</small></strong><span>Class queries resolved</span></div>
       <div><strong>8 <small>of 8</small></strong><span>Exact design optima</span></div>
@@ -46,7 +49,7 @@
       <div class="eyebrow">01: THE METHOD</div>
       <h2>Separate possible responses, not just predictions.</h2>
       <p>Instead of assuming that the structure which best fits the observations is correct, the method asks whether another admitted structure could produce the same reading. A positive verified separation rules out that possibility. An actual collision identifies a limit of the measurement design.</p>
-      <div class="workflow-wrap reveal">
+      <div class="workflow-wrap reveal pointer-surface">
         <svg class="workflow" viewBox="0 0 780 255" role="img" aria-labelledby="workflow-title workflow-desc">
           <title id="workflow-title">From equilibrium to verified design</title>
           <desc id="workflow-desc">A schematic truss leads to response sets and a certificate. Actual collisions supply necessary design cuts and verified separation supplies a feasible upper bound.</desc>
@@ -111,7 +114,7 @@
         <p class="diagram-caption">Illustration of the proof workflow, not a simulation of a physical bridge.</p>
       </div>
 
-      <div class="panel demo reveal">
+      <div class="panel demo reveal pointer-surface">
         <div>
           <div class="eyebrow">INTERACTIVE EXAMPLE</div>
           <h3>When do the response sets meet?</h3>
@@ -129,7 +132,7 @@
       <div class="eyebrow">02: QUALIFICATION</div>
       <h2>Inspect the actual decisions.</h2>
       <p>The new truss and frame were specified before their observations were generated. Select an error law, acquisition and topology to see the archived results. Correct decisions, wrong decisions, abstentions and rejections are counted separately.</p>
-      <div class="panel results-panel reveal">
+      <div class="panel results-panel reveal pointer-surface">
         <div class="filters">
           <label>Topology<select id="topology"><option value="all">Both structures</option><option value="warren">Triangulated truss</option><option value="two_bay">Frame with two bays</option></select></label>
           <label>Error law<select id="law"><option value="bounded">Bounded</option><option value="gaussian">Gaussian</option></select></label>

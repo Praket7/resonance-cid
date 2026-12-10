@@ -14,7 +14,7 @@ const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 function setupMotion() {
   const reveals = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !reduceMotion.matches) {
+  if (!document.documentElement.dataset.motionLibrary && "IntersectionObserver" in window && !reduceMotion.matches) {
     const observer = new IntersectionObserver((entries) => {
       for (const entry of entries) {
         if (!entry.isIntersecting) continue;
