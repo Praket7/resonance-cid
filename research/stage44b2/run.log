@@ -1,0 +1,102 @@
+{
+  "counts": {
+    "COLLISION": 125,
+    "SEPARATED": 91
+  },
+  "methods": {
+    "center": 51,
+    "marginal": 26,
+    "joint_point": 74,
+    "joint_direction": 65
+  },
+  "by_regime_design": {
+    "fixed": {
+      "empty": {
+        "COLLISION": 9
+      },
+      "tip_F_w": {
+        "SEPARATED": 4,
+        "COLLISION": 5
+      },
+      "tip_FM_w": {
+        "SEPARATED": 9
+      },
+      "force_all_w": {
+        "SEPARATED": 8,
+        "COLLISION": 1
+      },
+      "force_all": {
+        "SEPARATED": 9
+      },
+      "full": {
+        "SEPARATED": 9
+      }
+    },
+    "narrow": {
+      "empty": {
+        "COLLISION": 9
+      },
+      "tip_F_w": {
+        "COLLISION": 9
+      },
+      "tip_FM_w": {
+        "COLLISION": 7,
+        "SEPARATED": 2
+      },
+      "force_all_w": {
+        "SEPARATED": 6,
+        "COLLISION": 3
+      },
+      "force_all": {
+        "SEPARATED": 9
+      },
+      "full": {
+        "SEPARATED": 9
+      }
+    },
+    "broad": {
+      "empty": {
+        "COLLISION": 9
+      },
+      "tip_F_w": {
+        "COLLISION": 9
+      },
+      "tip_FM_w": {
+        "COLLISION": 9
+      },
+      "force_all_w": {
+        "SEPARATED": 6,
+        "COLLISION": 3
+      },
+      "force_all": {
+        "SEPARATED": 9
+      },
+      "full": {
+        "SEPARATED": 9
+      }
+    },
+    "broad_noisy": {
+      "empty": {
+        "COLLISION": 9
+      },
+      "tip_F_w": {
+        "COLLISION": 9
+      },
+      "tip_FM_w": {
+        "COLLISION": 9
+      },
+      "force_all_w": {
+        "COLLISION": 9
+      },
+      "force_all": {
+        "COLLISION": 8,
+        "SEPARATED": 1
+      },
+      "full": {
+        "COLLISION": 8,
+        "SEPARATED": 1
+      }
+    }
+  }
+}
+Elapsed seconds: 1.395

@@ -1,0 +1,72 @@
+[
+  {
+    "counts": {
+      "B": 33942,
+      "COLLISION": 4,
+      "S": 33213,
+      "SEPARATED": 219,
+      "U": 987,
+      "UNKNOWN": 39,
+      "cuts": 10,
+      "designs": 122,
+      "receipts": 262
+    },
+    "exhaustive": null,
+    "kind": "frozen",
+    "mutation_checks": 2,
+    "n": 5,
+    "optima": {
+      "count": {
+        "enumerated": 4944,
+        "hitting_sets": 4018,
+        "lower": 2,
+        "status": "BOUNDED",
+        "upper": 5,
+        "witness_mask": 130
+      },
+      "workload": {
+        "enumerated": 1082,
+        "hitting_sets": 546,
+        "lower": 8,
+        "status": "BOUNDED",
+        "upper": 15,
+        "witness_mask": 130
+      }
+    },
+    "seconds": 1.3270127499708906
+  },
+  {
+    "counts": {
+      "COLLISION": 16,
+      "R": 90,
+      "S": 90,
+      "SEPARATED": 239,
+      "cuts": 10,
+      "designs": 118,
+      "receipts": 255
+    },
+    "exhaustive": null,
+    "kind": "refined",
+    "mutation_checks": 2,
+    "n": 5,
+    "optima": {
+      "count": {
+        "enumerated": 121,
+        "hitting_sets": 20,
+        "lower": 2,
+        "status": "OPTIMAL",
+        "upper": 2,
+        "witness_mask": 130
+      },
+      "workload": {
+        "enumerated": 86,
+        "hitting_sets": 5,
+        "lower": 8,
+        "status": "OPTIMAL",
+        "upper": 8,
+        "witness_mask": 130
+      }
+    },
+    "seconds": 0.07103262504097074
+  }
+]

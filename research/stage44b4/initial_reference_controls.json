@@ -1,0 +1,21 @@
+{
+  "analytic_checks": 607,
+  "exact_FE_population_predictions": 6810,
+  "bounded_truth_density_checks": 1296,
+  "continuous_RM_independent": {
+    "class_optimizations": 3456,
+    "max_relative_disagreement": 2.9153446626537894e-05,
+    "disagreements": [
+      [
+        3,
+        "calibration",
+        "gaussian",
+        16,
+        "tip_FM_w",
+        "matched",
+        2.9153446626537894e-05,
+        4.0389678347315804e-27
+      ]
+    ]
+  }
+}

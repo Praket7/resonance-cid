@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img"><title>Finite population sensitivity</title><desc>Predeclared paired subset: 90 in-domain observations per law; grid budgets 3,5,9. Counts and mean model evaluations. No tuned selection.</desc><rect width="100%" height="100%" fill="white"/>
+<text x="25" y="35" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="start" fill="#161616">Bayesian population-resolution sensitivity</text>
+<text x="25" y="58" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#161616">90 in-domain episodes per error law · fixed paired subset · no grid selected from performance</text>
+<text x="268" y="94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#161616">Bounded error law</text>
+<text x="70" y="126" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#161616">3 points per parameter</text>
+<rect x="70" y="137" width="48.888888888888886" height="28" fill="#3d3d3d" stroke="#3d3d3d" stroke-width=".7"/>
+<rect x="118.88888888888889" y="137" width="4.444444444444445" height="28" fill="#d9d9d9" stroke="#d9d9d9" stroke-width=".7"/>
+<rect x="123.33333333333333" y="137" width="346.6666666666667" height="28" fill="#8f8f8f" stroke="#8f8f8f" stroke-width=".7"/>
+<text x="70" y="185" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">11 / 0 / 1 / 78</text>
+<text x="70" y="203" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#161616">270 mean model evaluations</text>
+<text x="70" y="241" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#161616">5 points per parameter</text>
+<rect x="70" y="252" width="182.22222222222223" height="28" fill="#3d3d3d" stroke="#3d3d3d" stroke-width=".7"/>
+<rect x="252.22222222222223" y="252" width="8.88888888888889" height="28" fill="#d9d9d9" stroke="#d9d9d9" stroke-width=".7"/>
+<rect x="261.11111111111114" y="252" width="208.88888888888889" height="28" fill="#8f8f8f" stroke="#8f8f8f" stroke-width=".7"/>
+<text x="70" y="300" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">41 / 0 / 2 / 47</text>
+<text x="70" y="318" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#161616">2,000 mean model evaluations</text>
+<text x="70" y="356" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#161616">9 points per parameter</text>
+<rect x="70" y="367" width="200.0" height="28" fill="#3d3d3d" stroke="#3d3d3d" stroke-width=".7"/>
+<rect x="270.0" y="367" width="8.88888888888889" height="28" fill="#d9d9d9" stroke="#d9d9d9" stroke-width=".7"/>
+<rect x="278.8888888888889" y="367" width="191.11111111111111" height="28" fill="#8f8f8f" stroke="#8f8f8f" stroke-width=".7"/>
+<text x="70" y="415" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">45 / 0 / 2 / 43</text>
+<text x="70" y="433" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#161616">20,412 mean model evaluations</text>
+<text x="743" y="94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#161616">Gaussian error law</text>
+<text x="545" y="126" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#161616">3 points per parameter</text>
+<rect x="545" y="137" width="306.6666666666667" height="28" fill="#3d3d3d" stroke="#3d3d3d" stroke-width=".7"/>
+<rect x="851.6666666666667" y="137" width="88.88888888888889" height="28" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<rect x="940.5555555555557" y="137" width="4.444444444444445" height="28" fill="#d9d9d9" stroke="#d9d9d9" stroke-width=".7"/>
+<text x="545" y="185" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">69 / 20 / 1 / 0</text>
+<text x="545" y="203" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#161616">270 mean model evaluations</text>
+<text x="545" y="241" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#161616">5 points per parameter</text>
+<rect x="545" y="252" width="364.44444444444446" height="28" fill="#3d3d3d" stroke="#3d3d3d" stroke-width=".7"/>
+<rect x="909.4444444444445" y="252" width="22.22222222222222" height="28" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<rect x="931.6666666666666" y="252" width="13.333333333333334" height="28" fill="#d9d9d9" stroke="#d9d9d9" stroke-width=".7"/>
+<text x="545" y="300" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">82 / 5 / 3 / 0</text>
+<text x="545" y="318" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#161616">2,000 mean model evaluations</text>
+<text x="545" y="356" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#161616">9 points per parameter</text>
+<rect x="545" y="367" width="368.8888888888889" height="28" fill="#3d3d3d" stroke="#3d3d3d" stroke-width=".7"/>
+<rect x="913.8888888888889" y="367" width="13.333333333333334" height="28" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<rect x="927.2222222222223" y="367" width="17.77777777777778" height="28" fill="#d9d9d9" stroke="#d9d9d9" stroke-width=".7"/>
+<text x="545" y="415" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">83 / 3 / 4 / 0</text>
+<text x="545" y="433" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#161616">20,412 mean model evaluations</text>
+<text x="30" y="515" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Order of counts: correct / wrong / abstain / reject. Finer grids improve representation but are not exact continuous inference.</text>
+</svg>

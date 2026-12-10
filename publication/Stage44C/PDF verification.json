@@ -1,0 +1,20 @@
+{
+  "pages": 9,
+  "word_counts": [
+    508,
+    619,
+    534,
+    591,
+    556,
+    463,
+    516,
+    520,
+    234
+  ],
+  "out_of_page_words": 0,
+  "rasterized_pages": 9,
+  "visual_review": "not independently visually reviewed",
+  "warnings": [
+    "Overfull \\hbox (2.22pt too wide) has occurred while \\output is active"
+  ]
+}

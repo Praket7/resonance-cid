@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" role="img">
+<title>Verified structural measurement design</title><desc>Mechanical response sets lead to a separation, collision or unknown, which establish design cost bounds.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="none" stroke="#718394" stroke-width="1.5"/></marker></defs>
+<rect width="1000" height="290" rx="16" fill="#f4f7f9"/>
+<g font-family="Arial,sans-serif" fill="#152b3d">
+<text x="30" y="38" font-size="22" font-weight="bold">The certificate workflow</text>
+<g stroke="#a6b6c3" fill="#fff"><rect x="30" y="66" width="204" height="162" rx="10"/><rect x="280" y="66" width="235" height="162" rx="10"/><rect x="561" y="66" width="193" height="162" rx="10"/><rect x="800" y="66" width="170" height="162" rx="10"/></g>
+<g font-size="13" font-weight="bold"><text x="46" y="91">01 · MECHANICS</text><text x="296" y="91">02 · RESPONSE SETS</text><text x="577" y="91">03 · CERTIFICATE</text><text x="816" y="91">04 · DESIGN</text></g>
+<path d="M49 165H215M49 165L82 118L115 165L148 118L181 165L215 118M82 118H215" stroke="#426578" stroke-width="3" fill="none"/>
+<text x="46" y="191" font-size="13">K(p)u = f</text><text x="46" y="210" font-size="12">Stiffness and support bounds</text>
+<ellipse cx="351" cy="146" rx="51" ry="26" fill="#c5e0df" stroke="#246a73"/><ellipse cx="451" cy="146" rx="40" ry="26" fill="#f5dbbd" stroke="#ac7434"/><path d="M405 113V179" stroke="#718394" stroke-dasharray="5 4"/>
+<text x="351" y="150" text-anchor="middle" font-size="12">Healthy</text><text x="451" y="150" text-anchor="middle" font-size="12">Modified</text><text x="296" y="210" font-size="12">Verified bounds + joint errors</text>
+<g font-size="14"><circle cx="590" cy="118" r="5" fill="#246a73"/><text x="603" y="123">Separation</text><circle cx="590" cy="154" r="5" fill="#ac7434"/><text x="603" y="159">Actual collision</text><circle cx="590" cy="190" r="5" fill="#8495a6"/><text x="603" y="195">Unknown</text></g>
+<text x="816" y="122" font-size="13">Witness cuts</text><text x="816" y="141" font-size="12">Lower bound</text><text x="816" y="168" font-size="13">Feasible design</text><text x="816" y="187" font-size="12">Upper bound</text><text x="816" y="209" font-size="13" font-weight="bold">Equal → optimum</text>
+<g fill="none" stroke="#718394" stroke-width="1.5" marker-end="url(#a)"><path d="M240 147H274"/><path d="M521 147H555"/><path d="M760 147H794"/></g>
+<text x="30" y="263" font-size="13" fill="#526675">A failed search is not a certificate. Accepted claims are checked against the original model.</text></g></svg>

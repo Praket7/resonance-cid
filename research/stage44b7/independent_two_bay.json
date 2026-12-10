@@ -1,0 +1,22 @@
+{
+  "topology": "two_bay",
+  "pair": {
+    "records": 83,
+    "statuses": {
+      "COLLISION": 34,
+      "SEPARATED": 49
+    },
+    "benchmark": {
+      "COLLISION": 12,
+      "SEPARATED": 24
+    },
+    "cuts": 52,
+    "mask_objectives": 16384
+  },
+  "episodes": 48,
+  "observation_receipts": {
+    "COLLISION": 127,
+    "SEPARATED": 289
+  },
+  "support_inside": 98
+}

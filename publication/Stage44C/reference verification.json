@@ -1,0 +1,175 @@
+[
+  {
+    "doi": "10.1016/j.automatica.2014.03.016",
+    "verified": true,
+    "title": "Input design for guaranteed fault diagnosis using zonotopes",
+    "authors": [
+      "Joseph K. Scott",
+      "Rolf Findeisen",
+      "Richard D. Braatz",
+      "Davide M. Raimondo"
+    ],
+    "year": 2014,
+    "volume": "50",
+    "issue": "6",
+    "pages": "1580-1589",
+    "journal": "Automatica",
+    "verification": "Crossref metadata"
+  },
+  {
+    "doi": "10.1007/s13349-020-00454-9",
+    "verified": true,
+    "title": "A methodology to design measurement systems when multiple model classes are plausible",
+    "authors": [
+      "Numa J. Bertola",
+      "Sai G. S. Pai",
+      "Ian F. C. Smith"
+    ],
+    "year": 2021,
+    "volume": "11",
+    "issue": "2",
+    "pages": "315-336",
+    "journal": "Journal of Civil Structural Health Monitoring",
+    "verification": "Crossref metadata"
+  },
+  {
+    "doi": "10.3390/s17122904",
+    "verified": true,
+    "verification": "publisher or bibliographic record inspected separately",
+    "source": "https://www.mdpi.com/1424-8220/17/12/2904",
+    "volume": "17",
+    "issue": "12",
+    "pages": "2904"
+  },
+  {
+    "doi": "10.1016/j.compstruc.2013.07.009",
+    "verified": true,
+    "verification": "publisher or bibliographic record inspected separately",
+    "source": "https://publications.polymtl.ca/2883/",
+    "volume": "128",
+    "issue": null,
+    "pages": "251-258"
+  },
+  {
+    "doi": "10.1080/00207179.2018.1484171",
+    "verified": true,
+    "verification": "publisher or bibliographic record inspected separately",
+    "source": "https://www.tandfonline.com/doi/full/10.1080/00207179.2018.1484171",
+    "volume": null,
+    "issue": null,
+    "pages": null
+  },
+  {
+    "doi": "10.1137/1.9781611973082.48",
+    "verified": true,
+    "title": "Algorithms for Implicit Hitting Set Problems",
+    "authors": [
+      "Karthekeyan Chandrasekaran",
+      "Richard Karp",
+      "Erick Moreno-Centeno",
+      "Santosh Vempala"
+    ],
+    "year": 2011,
+    "volume": null,
+    "issue": null,
+    "pages": "614-629",
+    "journal": "Proceedings of the Twenty-Second Annual ACM-SIAM Symposium on Discrete Algorithms",
+    "verification": "Crossref metadata"
+  },
+  {
+    "doi": "10.1287/opre.1120.1139",
+    "verified": true,
+    "verification": "publisher or bibliographic record inspected separately",
+    "source": "https://ideas.repec.org/a/inm/oropre/v61y2013i2p453-468.html",
+    "volume": "61",
+    "issue": "2",
+    "pages": "453-468"
+  },
+  {
+    "doi": "10.1371/journal.pone.0207334",
+    "verified": true,
+    "title": "Determining minimal output sets that ensure structural identifiability",
+    "authors": [
+      "D. Joubert",
+      "J. D. Stigter",
+      "J. Molenaar"
+    ],
+    "year": 2018,
+    "volume": "13",
+    "issue": "11",
+    "pages": "e0207334",
+    "journal": "PLOS ONE",
+    "verification": "Crossref metadata"
+  },
+  {
+    "doi": "10.1016/j.automatica.2008.04.018",
+    "verified": true,
+    "title": "Injectivity analysis using interval analysis: Application to structural identifiability",
+    "authors": [
+      "S\u00e9bastien Lagrange",
+      "Nicolas Delanoue",
+      "Luc Jaulin"
+    ],
+    "year": 2008,
+    "volume": "44",
+    "issue": "11",
+    "pages": "2959-2962",
+    "journal": "Automatica",
+    "verification": "Crossref metadata"
+  },
+  {
+    "doi": "10.1016/0378-4754(90)90002-z",
+    "verified": true,
+    "title": "Estimation of parameter bounds from bounded-error data: a survey",
+    "authors": [
+      "Eric Walter",
+      "H\u00e9l\u00e8ne Piet-Lahanier"
+    ],
+    "year": 1990,
+    "volume": "32",
+    "issue": "5-6",
+    "pages": "449-468",
+    "journal": "Mathematics and Computers in Simulation",
+    "verification": "Crossref metadata"
+  },
+  {
+    "doi": "10.1017/s096249291000005x",
+    "verified": true,
+    "title": "Verification methods: Rigorous results using floating-point arithmetic",
+    "authors": [
+      "Siegfried M. Rump"
+    ],
+    "year": 2010,
+    "volume": "19",
+    "issue": null,
+    "pages": "287-449",
+    "journal": "Acta Numerica",
+    "verification": "Crossref metadata"
+  },
+  {
+    "doi": "10.3182/20131218-3-in-2045.00157",
+    "verified": true,
+    "title": "Certifying Robustness of Separating Inputs and Outputs in Active Fault Diagnosis for Uncertain Nonlinear Systems",
+    "authors": [
+      "Stefan Streif",
+      "Daniel Hast",
+      "Richard D Braatz",
+      "Rolf Findeisen"
+    ],
+    "year": 2013,
+    "volume": "46",
+    "issue": "32",
+    "pages": "837-842",
+    "journal": "IFAC Proceedings Volumes",
+    "verification": "Crossref metadata"
+  },
+  {
+    "doi": "10.3389/fbuil.2022.801583",
+    "verified": true,
+    "verification": "publisher or bibliographic record inspected separately",
+    "source": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2022.801583/full",
+    "volume": "8",
+    "issue": null,
+    "pages": "801583"
+  }
+]

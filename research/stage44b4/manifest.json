@@ -1,0 +1,277 @@
+{
+  "stage": "44B.4",
+  "protocol_commit": "7571d7e36fbb1448b99e60450d86f1d1651194a4",
+  "upstream_stage44b3": "75772d9e8a5d40bff957384d5abcb88f265d9a7c",
+  "files": [
+    {
+      "path": "publication/Stage44B4/REFERENCE_COMPARISON.md",
+      "bytes": 15797,
+      "sha256": "248fcc8a74538828383cb981d4475d0161da2d1b925b6b8bcd62c1da7c319f0f"
+    },
+    {
+      "path": "research/stage44b4/PROTOCOL.md",
+      "bytes": 8197,
+      "sha256": "b2aba446c08b194e9c0a2106ed00ef5a82202a3c19a2f38e88c88222a95d4b4a"
+    },
+    {
+      "path": "research/stage44b4/README.md",
+      "bytes": 2337,
+      "sha256": "4bb02223f9f0f907f5fce2594a29e826a698ed3598437ec752115353b46cd39b"
+    },
+    {
+      "path": "research/stage44b4/aggregation_audit.json",
+      "bytes": 237,
+      "sha256": "a2441a4d31c727b75db2b3abd0542e32be847b94ee4e80bd6232c5d7756346d6"
+    },
+    {
+      "path": "research/stage44b4/boundary_repair_2.json",
+      "bytes": 123,
+      "sha256": "57c2de28afe2044fb066dd631d00d4c8f7043f815ece72b0dd671c93c53acf85"
+    },
+    {
+      "path": "research/stage44b4/boundary_repair_3.json",
+      "bytes": 123,
+      "sha256": "c2d4933208fdff194701471cbbaf10a5568748e76cf3089109b56e650476086a"
+    },
+    {
+      "path": "research/stage44b4/boundary_repair_4.json",
+      "bytes": 123,
+      "sha256": "56bab427582381b0f20e644710e9166996b6dde32ff564ebcbec64830673cfc8"
+    },
+    {
+      "path": "research/stage44b4/episodes_2_calibration_bounded.json.gz",
+      "bytes": 132803,
+      "sha256": "bc2c4e1370fac4f5d7f8be0caca92389c64960237842eda62a6675524e532e59"
+    },
+    {
+      "path": "research/stage44b4/episodes_2_calibration_gaussian.json.gz",
+      "bytes": 153009,
+      "sha256": "d1e2edf1b628e4f9a90bd1da250d1fafbf39b0edd8bab18f7ee8b33ae7b19d04"
+    },
+    {
+      "path": "research/stage44b4/episodes_2_common_bounded.json.gz",
+      "bytes": 133198,
+      "sha256": "fc0e89ceed9a3b9d24237132f176916586ff5dc80355b91b78723b4bedbf1f76"
+    },
+    {
+      "path": "research/stage44b4/episodes_2_common_gaussian.json.gz",
+      "bytes": 147037,
+      "sha256": "cff9d4f95636525048f5daf773c813b1cf22767953e6558950b7251565467f86"
+    },
+    {
+      "path": "research/stage44b4/episodes_2_independent_bounded.json.gz",
+      "bytes": 110565,
+      "sha256": "173545dc49ea1d2b56e497e8fefa1a54332db38518b9f0bbd429c6ca69af9a7b"
+    },
+    {
+      "path": "research/stage44b4/episodes_2_independent_gaussian.json.gz",
+      "bytes": 146220,
+      "sha256": "06f248c900c060665416833f548d0dc3257bd2eb318fc1c57428d3b878f3ce84"
+    },
+    {
+      "path": "research/stage44b4/episodes_3_calibration_bounded.json.gz",
+      "bytes": 156485,
+      "sha256": "2a4259a09432a372fdbf09e51430fd8d72893dc11bd0cf74812c00aa49120a4c"
+    },
+    {
+      "path": "research/stage44b4/episodes_3_calibration_gaussian.json.gz",
+      "bytes": 182943,
+      "sha256": "ab4ac45e530ac8daefd8a7a9e916e7b89a299d06f699b516fb3bb600529b70c8"
+    },
+    {
+      "path": "research/stage44b4/episodes_3_common_bounded.json.gz",
+      "bytes": 157647,
+      "sha256": "8c6889293c897c527d24c48f7311b6d22d7554937b516648ea754124c00c730e"
+    },
+    {
+      "path": "research/stage44b4/episodes_3_common_gaussian.json.gz",
+      "bytes": 181340,
+      "sha256": "8a1ebc837798f25fe128889a532253a7e163a728f5a5c36933b9f69b9b421718"
+    },
+    {
+      "path": "research/stage44b4/episodes_3_independent_bounded.json.gz",
+      "bytes": 135523,
+      "sha256": "59e7eb670880b151b9deaa9b6f17dc5d85a50769252d13f59af29d54d5ff1806"
+    },
+    {
+      "path": "research/stage44b4/episodes_3_independent_gaussian.json.gz",
+      "bytes": 167898,
+      "sha256": "331fdcf5fd9c84266de77750d1c626f9fe4f8bb094f5626585bd5dc130d1de40"
+    },
+    {
+      "path": "research/stage44b4/episodes_4_calibration_bounded.json.gz",
+      "bytes": 173771,
+      "sha256": "5ef14c28a03a938566993e48ac1efde1d15557cff97183e83515d0cae6c7d49d"
+    },
+    {
+      "path": "research/stage44b4/episodes_4_calibration_gaussian.json.gz",
+      "bytes": 207510,
+      "sha256": "3abe052626c5d1187426911f14d3ee73dddf4a4993400e4c9b4660def7e4ebe7"
+    },
+    {
+      "path": "research/stage44b4/episodes_4_common_bounded.json.gz",
+      "bytes": 171657,
+      "sha256": "6f1bf7ec94b680d36b091069314150ce8a63d26e2ff59d758f095fcbed9db5e4"
+    },
+    {
+      "path": "research/stage44b4/episodes_4_common_gaussian.json.gz",
+      "bytes": 199799,
+      "sha256": "0a29385ca240595bcef51c3aa26f1033c45af141024dcc3a14ef364fae9694cf"
+    },
+    {
+      "path": "research/stage44b4/episodes_4_independent_bounded.json.gz",
+      "bytes": 150578,
+      "sha256": "e4870c52ee72a00d3ba45dc75791e36463da4ed97c37c710550b7c9011ebf372"
+    },
+    {
+      "path": "research/stage44b4/episodes_4_independent_gaussian.json.gz",
+      "bytes": 196351,
+      "sha256": "bc0e0a51c8d9cde6848da947385d5de11cef8126af85e3e65c582303c70c5a6d"
+    },
+    {
+      "path": "research/stage44b4/experiment.py",
+      "bytes": 821,
+      "sha256": "55c11a1b009029020b69f2cab9d5251100306dd58a31071aec0d28d297ee15ad"
+    },
+    {
+      "path": "research/stage44b4/independent.py",
+      "bytes": 8588,
+      "sha256": "6042241feee3faeeeab51797caec64fa93748ad7913b11d8de8c662aa35f2bc1"
+    },
+    {
+      "path": "research/stage44b4/independent_2.json",
+      "bytes": 221,
+      "sha256": "b7d687b893a5977e45d56e22b2cdf695fcb01d24992ffc3dc3da9a9fa40ee6b2"
+    },
+    {
+      "path": "research/stage44b4/independent_3.json",
+      "bytes": 221,
+      "sha256": "cccf8c35f9fac81f710b2f017dcb1649005104a55ae5e4ed11591d51e790ffc0"
+    },
+    {
+      "path": "research/stage44b4/independent_4.json",
+      "bytes": 221,
+      "sha256": "b1ad4e11d2902d5bd50d0ea1960559f66405966a74db6709d51b0319b0df71c2"
+    },
+    {
+      "path": "research/stage44b4/initial_probability_audit.json",
+      "bytes": 17992,
+      "sha256": "39ad20df3137350bd3d3321ab24c4c91972fd3a00bd935c27642adbbcee99891"
+    },
+    {
+      "path": "research/stage44b4/initial_reference_controls.json",
+      "bytes": 453,
+      "sha256": "a5c8cffb20941c3b0cbc2bd23c2b00a47da7027e89165e98f4207086a70b025a"
+    },
+    {
+      "path": "research/stage44b4/initial_reference_controls.log",
+      "bytes": 453,
+      "sha256": "a5c8cffb20941c3b0cbc2bd23c2b00a47da7027e89165e98f4207086a70b025a"
+    },
+    {
+      "path": "research/stage44b4/initial_targeted_tests.log",
+      "bytes": 683,
+      "sha256": "5e39f700e7ec90839a67eee6d1ea18f7b916acba9fca9f8d7a7186803afe5d69"
+    },
+    {
+      "path": "research/stage44b4/laws.py",
+      "bytes": 7762,
+      "sha256": "1ad9747acdc25a615c1a44887553526ddbdd950cb3550743db4904d102d3594a"
+    },
+    {
+      "path": "research/stage44b4/methods.py",
+      "bytes": 10092,
+      "sha256": "1da325d7a1d96c85ebe1ac47752baa4bec7cb4bc9bad60070a6a1b3719114ed9"
+    },
+    {
+      "path": "research/stage44b4/metrics.log",
+      "bytes": 2253,
+      "sha256": "140f11d782c65e5bcf924ceb30b16d3bcb3d6127ebe508d644657a5cc17bfa9c"
+    },
+    {
+      "path": "research/stage44b4/metrics.py",
+      "bytes": 6753,
+      "sha256": "9290db89c1526cacc07e5873d918ca7610d4aa7041c30f1f06d96d8499f190ed"
+    },
+    {
+      "path": "research/stage44b4/metrics_cells.json.gz",
+      "bytes": 636410,
+      "sha256": "0d547bfa88488852d5ce81ce7415c699510a2d060ba8233d1dc539a909c5411e"
+    },
+    {
+      "path": "research/stage44b4/population.py",
+      "bytes": 5519,
+      "sha256": "08cdc9571e5eee9be272ecba3b2a41661340aee933d0410f216a708ec32c7f83"
+    },
+    {
+      "path": "research/stage44b4/reference_controls.json",
+      "bytes": 754,
+      "sha256": "1f32e556673b33cf8e787c4f721b8b5429d0ae49b9736d245f54f90a0986b96b"
+    },
+    {
+      "path": "research/stage44b4/reference_controls.log",
+      "bytes": 754,
+      "sha256": "1f32e556673b33cf8e787c4f721b8b5429d0ae49b9736d245f54f90a0986b96b"
+    },
+    {
+      "path": "research/stage44b4/reference_controls.py",
+      "bytes": 9321,
+      "sha256": "7b8b62667d273caca21869c333faaf4284cfec8ebd51978350ea1697fba73b1b"
+    },
+    {
+      "path": "research/stage44b4/regression.py",
+      "bytes": 2132,
+      "sha256": "103c7f8f554e584182582b86c9d9c14c2d16d14e00aa95d254cb3ab70e0775e5"
+    },
+    {
+      "path": "research/stage44b4/regression_0.json",
+      "bytes": 7835,
+      "sha256": "e92f230f97ba0a01307fdc4c1fcc9d90c67cca02f0634d9bac5fed0a4f920b83"
+    },
+    {
+      "path": "research/stage44b4/regression_1.json",
+      "bytes": 7876,
+      "sha256": "c8d1167486b45bab867418943863bdde1136a13ee04b48cde29027ded2b77a34"
+    },
+    {
+      "path": "research/stage44b4/regression_2.json",
+      "bytes": 8276,
+      "sha256": "d0add51dca54895500133087123242a700cc1f80c86a55195aca5297dfc5e7b8"
+    },
+    {
+      "path": "research/stage44b4/regression_summary.json",
+      "bytes": 161,
+      "sha256": "650c2e37e717f02446815213c87b5d8dbc25e49de5e772f497ed966463de8dc1"
+    },
+    {
+      "path": "research/stage44b4/repair_references.py",
+      "bytes": 2175,
+      "sha256": "7ba07c87576d9d72aa44bbfee30157b8ed003bb22b2cd2ca73ac7d57802030c9"
+    },
+    {
+      "path": "research/stage44b4/stratum_summary.json",
+      "bytes": 13590,
+      "sha256": "286ca0749a440bf04402bd17784f0e0a036860d18c8887fc948339d535a4603e"
+    },
+    {
+      "path": "research/stage44b4/summary.json",
+      "bytes": 871052,
+      "sha256": "120a44399bd67677eadef093127a5007753a512fd9fb5bbb9a8514a7f500a55d"
+    },
+    {
+      "path": "research/stage44b4/targeted_tests.log",
+      "bytes": 261,
+      "sha256": "505686f41908a426408f919d1ba1508c2bd163b0dcb1e88e8a24893d52d38dc4"
+    },
+    {
+      "path": "research/stage44b4/verify_manifest.py",
+      "bytes": 472,
+      "sha256": "b8e6d8e7da3bcfdb2acf20139e278a4fc00c8bbd97d5ead64382f9fe69576e7e"
+    },
+    {
+      "path": "tests/unit/test_stage44b4_reference.py",
+      "bytes": 2244,
+      "sha256": "6e9d5dd64cdaef0b0823b2d88bfb4ef6747a0854b8dad6050bc8884e27fe4e58"
+    }
+  ]
+}

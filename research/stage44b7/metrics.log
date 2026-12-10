@@ -1,0 +1,81 @@
+scope {'recovery/episodes': 96, 'recovery/acquisitions': 208, 'recovery/methods': 208, 'fresh/episodes': 96, 'fresh/acquisitions': 208, 'fresh/methods': 1456} metric rows 1344 recovery transitions {'COLLISION->COLLISION': 249, 'SEPARATED->SEPARATED': 521, 'UNKNOWN->SEPARATED': 54, 'UNKNOWN->COLLISION': 8}
+recovery bounded full 0 in_domain
+CID {'n': 40, 'correct': 40, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 40, 'unknown_episodes': 0} unknown 0 support 40 screen MEETS_SCREEN held None None None
+recovery bounded sparse 0 in_domain
+CID {'n': 40, 'correct': 26, 'wrong': 0, 'abstain': 14, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 26, 'forced_correct': 26, 'unknown_episodes': 0} unknown 0 support 40 screen DOES_NOT_MEET_SCREEN held None 1.0 1.2464611965193557
+recovery bounded full 0 outside
+CID {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 8 screen INSUFFICIENT held None None None
+recovery bounded full 1/50 in_domain
+CID {'n': 8, 'correct': 2, 'wrong': 0, 'abstain': 0, 'reject': 6, 'true_site': 2, 'true_class': 2, 'forced': 2, 'forced_correct': 2, 'unknown_episodes': 0} unknown 0 support 2 screen INSUFFICIENT held None None None
+recovery gaussian full 0 in_domain
+CID {'n': 40, 'correct': 40, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 40, 'unknown_episodes': 0} unknown 0 support 40 screen MEETS_SCREEN held None None None
+recovery gaussian sparse 0 in_domain
+CID {'n': 40, 'correct': 26, 'wrong': 0, 'abstain': 14, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 26, 'forced_correct': 26, 'unknown_episodes': 0} unknown 0 support 38 screen DOES_NOT_MEET_SCREEN held None 1.0 1.199874709433465
+recovery gaussian full 0 outside
+CID {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 8 screen INSUFFICIENT held None None None
+recovery gaussian full 1/50 in_domain
+CID {'n': 8, 'correct': 8, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 8, 'true_class': 8, 'forced': 8, 'forced_correct': 8, 'unknown_episodes': 0} unknown 0 support 8 screen INSUFFICIENT held None None None
+fresh bounded full 0 in_domain
+CID {'n': 40, 'correct': 40, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 40, 'unknown_episodes': 0} unknown 0 support 40 screen MEETS_SCREEN held None None None
+RM_continuous {'n': 40, 'correct': 40, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 40, 'unknown_episodes': 0} unknown 0 support 0 screen MEETS_SCREEN held None None None
+RM_grid {'n': 40, 'correct': 40, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 40, 'unknown_episodes': 0} unknown 0 support 0 screen MEETS_SCREEN held None None None
+BMU {'n': 40, 'correct': 20, 'wrong': 0, 'abstain': 0, 'reject': 20, 'true_site': 20, 'true_class': 20, 'forced': 20, 'forced_correct': 20, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held None None None
+EDMF_sidak {'n': 40, 'correct': 14, 'wrong': 0, 'abstain': 0, 'reject': 26, 'true_site': 14, 'true_class': 14, 'forced': 14, 'forced_correct': 14, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_bonferroni {'n': 40, 'correct': 14, 'wrong': 0, 'abstain': 0, 'reject': 26, 'true_site': 14, 'true_class': 14, 'forced': 14, 'forced_correct': 14, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_joint {'n': 40, 'correct': 15, 'wrong': 0, 'abstain': 0, 'reject': 25, 'true_site': 15, 'true_class': 15, 'forced': 15, 'forced_correct': 15, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+fresh bounded sparse 0 in_domain
+CID {'n': 40, 'correct': 16, 'wrong': 0, 'abstain': 24, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 16, 'forced_correct': 16, 'unknown_episodes': 0} unknown 0 support 40 screen INSUFFICIENT held None 1.0 0.7713978988297716
+RM_continuous {'n': 40, 'correct': 21, 'wrong': 4, 'abstain': 15, 'reject': 0, 'true_site': 35, 'true_class': 36, 'forced': 25, 'forced_correct': 21, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.12928921675577576 None None
+RM_grid {'n': 40, 'correct': 30, 'wrong': 10, 'abstain': 0, 'reject': 0, 'true_site': 29, 'true_class': 30, 'forced': 40, 'forced_correct': 30, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.1546491563435685 None None
+BMU {'n': 40, 'correct': 24, 'wrong': 3, 'abstain': 10, 'reject': 3, 'true_site': 34, 'true_class': 34, 'forced': 37, 'forced_correct': 33, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.08904386161031956 0.6216216216216216 0.14072364060224318
+EDMF_sidak {'n': 40, 'correct': 19, 'wrong': 4, 'abstain': 14, 'reject': 3, 'true_site': 33, 'true_class': 33, 'forced': 23, 'forced_correct': 19, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.10854309503003463 0.4864864864864865 0.15662060573681438
+EDMF_bonferroni {'n': 40, 'correct': 19, 'wrong': 4, 'abstain': 14, 'reject': 3, 'true_site': 33, 'true_class': 33, 'forced': 23, 'forced_correct': 19, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.10848668105025337 0.5135135135135135 0.15670433852179746
+EDMF_joint {'n': 40, 'correct': 19, 'wrong': 4, 'abstain': 13, 'reject': 4, 'true_site': 32, 'true_class': 32, 'forced': 23, 'forced_correct': 19, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.10347083309026331 0.5555555555555556 0.14848376780058772
+fresh bounded full 0 outside
+CID {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 8 screen INSUFFICIENT held None None None
+RM_continuous {'n': 8, 'correct': 6, 'wrong': 2, 'abstain': 0, 'reject': 0, 'true_site': 6, 'true_class': 6, 'forced': 8, 'forced_correct': 6, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+RM_grid {'n': 8, 'correct': 7, 'wrong': 1, 'abstain': 0, 'reject': 0, 'true_site': 7, 'true_class': 7, 'forced': 8, 'forced_correct': 7, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+BMU {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_sidak {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_bonferroni {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_joint {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+fresh bounded full 1/50 in_domain
+CID {'n': 8, 'correct': 1, 'wrong': 0, 'abstain': 0, 'reject': 7, 'true_site': 1, 'true_class': 1, 'forced': 1, 'forced_correct': 1, 'unknown_episodes': 0} unknown 0 support 1 screen INSUFFICIENT held None None None
+RM_continuous {'n': 8, 'correct': 8, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 8, 'true_class': 8, 'forced': 8, 'forced_correct': 8, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+RM_grid {'n': 8, 'correct': 8, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 8, 'true_class': 8, 'forced': 8, 'forced_correct': 8, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+BMU {'n': 8, 'correct': 1, 'wrong': 0, 'abstain': 0, 'reject': 7, 'true_site': 1, 'true_class': 1, 'forced': 1, 'forced_correct': 1, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_sidak {'n': 8, 'correct': 1, 'wrong': 0, 'abstain': 0, 'reject': 7, 'true_site': 1, 'true_class': 1, 'forced': 1, 'forced_correct': 1, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_bonferroni {'n': 8, 'correct': 1, 'wrong': 0, 'abstain': 0, 'reject': 7, 'true_site': 1, 'true_class': 1, 'forced': 1, 'forced_correct': 1, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_joint {'n': 8, 'correct': 1, 'wrong': 0, 'abstain': 0, 'reject': 7, 'true_site': 1, 'true_class': 1, 'forced': 1, 'forced_correct': 1, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+fresh gaussian full 0 in_domain
+CID {'n': 40, 'correct': 40, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 40, 'unknown_episodes': 0} unknown 0 support 40 screen MEETS_SCREEN held None None None
+RM_continuous {'n': 40, 'correct': 40, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 40, 'unknown_episodes': 0} unknown 0 support 0 screen MEETS_SCREEN held None None None
+RM_grid {'n': 40, 'correct': 40, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 40, 'unknown_episodes': 0} unknown 0 support 0 screen MEETS_SCREEN held None None None
+BMU {'n': 40, 'correct': 40, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 40, 'unknown_episodes': 0} unknown 0 support 0 screen MEETS_SCREEN held None None None
+EDMF_sidak {'n': 40, 'correct': 25, 'wrong': 0, 'abstain': 0, 'reject': 15, 'true_site': 25, 'true_class': 25, 'forced': 25, 'forced_correct': 25, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held None None None
+EDMF_bonferroni {'n': 40, 'correct': 25, 'wrong': 0, 'abstain': 0, 'reject': 15, 'true_site': 25, 'true_class': 25, 'forced': 25, 'forced_correct': 25, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held None None None
+EDMF_joint {'n': 40, 'correct': 23, 'wrong': 0, 'abstain': 0, 'reject': 17, 'true_site': 23, 'true_class': 23, 'forced': 23, 'forced_correct': 23, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held None None None
+fresh gaussian sparse 0 in_domain
+CID {'n': 40, 'correct': 16, 'wrong': 0, 'abstain': 24, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 16, 'forced_correct': 16, 'unknown_episodes': 0} unknown 0 support 38 screen INSUFFICIENT held None 1.0 0.7566246527549183
+RM_continuous {'n': 40, 'correct': 21, 'wrong': 0, 'abstain': 19, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 21, 'forced_correct': 21, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.10591475160357774 None None
+RM_grid {'n': 40, 'correct': 30, 'wrong': 10, 'abstain': 0, 'reject': 0, 'true_site': 30, 'true_class': 30, 'forced': 40, 'forced_correct': 30, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.11179399149908503 None None
+BMU {'n': 40, 'correct': 22, 'wrong': 0, 'abstain': 18, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 40, 'forced_correct': 34, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.08323324687555414 0.675 0.14608995777937367
+EDMF_sidak {'n': 40, 'correct': 21, 'wrong': 0, 'abstain': 19, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 21, 'forced_correct': 21, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.08211625935171277 0.725 0.16142390258336306
+EDMF_bonferroni {'n': 40, 'correct': 21, 'wrong': 0, 'abstain': 19, 'reject': 0, 'true_site': 40, 'true_class': 40, 'forced': 21, 'forced_correct': 21, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.08217348643778642 0.725 0.16143129142619214
+EDMF_joint {'n': 40, 'correct': 21, 'wrong': 1, 'abstain': 17, 'reject': 1, 'true_site': 38, 'true_class': 38, 'forced': 22, 'forced_correct': 21, 'unknown_episodes': 0} unknown 0 support 0 screen DOES_NOT_MEET_SCREEN held 0.08951641445849935 0.6923076923076923 0.1405068109559795
+fresh gaussian full 0 outside
+CID {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 8 screen INSUFFICIENT held None None None
+RM_continuous {'n': 8, 'correct': 5, 'wrong': 3, 'abstain': 0, 'reject': 0, 'true_site': 5, 'true_class': 5, 'forced': 8, 'forced_correct': 5, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+RM_grid {'n': 8, 'correct': 5, 'wrong': 3, 'abstain': 0, 'reject': 0, 'true_site': 5, 'true_class': 5, 'forced': 8, 'forced_correct': 5, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+BMU {'n': 8, 'correct': 5, 'wrong': 3, 'abstain': 0, 'reject': 0, 'true_site': 5, 'true_class': 5, 'forced': 8, 'forced_correct': 5, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_sidak {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_bonferroni {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_joint {'n': 8, 'correct': 0, 'wrong': 0, 'abstain': 0, 'reject': 8, 'true_site': 0, 'true_class': 0, 'forced': 0, 'forced_correct': 0, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+fresh gaussian full 1/50 in_domain
+CID {'n': 8, 'correct': 8, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 8, 'true_class': 8, 'forced': 8, 'forced_correct': 8, 'unknown_episodes': 0} unknown 0 support 6 screen INSUFFICIENT held None None None
+RM_continuous {'n': 8, 'correct': 8, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 8, 'true_class': 8, 'forced': 8, 'forced_correct': 8, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+RM_grid {'n': 8, 'correct': 8, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 8, 'true_class': 8, 'forced': 8, 'forced_correct': 8, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+BMU {'n': 8, 'correct': 8, 'wrong': 0, 'abstain': 0, 'reject': 0, 'true_site': 8, 'true_class': 8, 'forced': 8, 'forced_correct': 8, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_sidak {'n': 8, 'correct': 6, 'wrong': 0, 'abstain': 0, 'reject': 2, 'true_site': 6, 'true_class': 6, 'forced': 6, 'forced_correct': 6, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_bonferroni {'n': 8, 'correct': 6, 'wrong': 0, 'abstain': 0, 'reject': 2, 'true_site': 6, 'true_class': 6, 'forced': 6, 'forced_correct': 6, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None
+EDMF_joint {'n': 8, 'correct': 4, 'wrong': 0, 'abstain': 0, 'reject': 4, 'true_site': 4, 'true_class': 4, 'forced': 4, 'forced_correct': 4, 'unknown_episodes': 0} unknown 0 support 0 screen INSUFFICIENT held None None None

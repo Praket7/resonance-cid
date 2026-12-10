@@ -1,0 +1,27 @@
+{
+  "status": "SEPARATED",
+  "gap_mm": "1/4000",
+  "exact_determinant_identity_points": 162,
+  "positive_bernstein_coefficients": 162,
+  "cases": [
+    {
+      "site": -1,
+      "partial_degrees": [
+        5,
+        2,
+        2
+      ],
+      "minimum_bernstein": "665074500188900631457500000000000"
+    },
+    {
+      "site": 3,
+      "partial_degrees": [
+        5,
+        2,
+        2,
+        1
+      ],
+      "minimum_bernstein": "484773693619280454679500000000000"
+    }
+  ]
+}

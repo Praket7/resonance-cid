@@ -1,0 +1,14 @@
+{
+  "episodes": 432,
+  "method_records": 26568,
+  "pooled_rows": 246,
+  "recounted_metrics": [
+    "episode count",
+    "issued",
+    "issued errors",
+    "forced",
+    "forced correct",
+    "rejections",
+    "true-site retention"
+  ]
+}

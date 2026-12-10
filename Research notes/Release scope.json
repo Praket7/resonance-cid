@@ -1,0 +1,18 @@
+{
+  "source_commit": "db0f51f74fa4a12981ec20c721447fb407667136",
+  "excluded_private_path_transcripts": [
+    "research/stage44b6/regression_2.json",
+    "research/stage44b7/regression_2.json",
+    "research/stage44b2/regression_0.json",
+    "research/stage44b5/regression_1.json",
+    "research/stage44b4/regression_2.json",
+    "research/stage44b3/regression_0.json",
+    "research/stage43/regression_060_092.json"
+  ],
+  "excluded_other": [
+    "publication/Stage43/reproduction.tar.gz",
+    "publication/Stage43/main.log",
+    "publication/Stage43/compile.log"
+  ],
+  "scope": "synthetic studies only; original historical manifests preserved as provenance; public release manifest replaces unavailable historical checks"
+}

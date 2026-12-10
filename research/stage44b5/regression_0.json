@@ -1,0 +1,226 @@
+[
+  {
+    "path": "tests/unit/test_stage32_qualification.py",
+    "exit": 0,
+    "passed": 32,
+    "output": "................................                                         [100%]\n32 passed in 39.51s\n",
+    "seconds": 39.79728945798706
+  },
+  {
+    "path": "tests/unit/test_stage39b_external.py",
+    "exit": 0,
+    "passed": 11,
+    "output": "...........                                                              [100%]\n11 passed in 15.67s\n",
+    "seconds": 16.270245042047463
+  },
+  {
+    "path": "tests/unit/test_stage34_design.py",
+    "exit": 0,
+    "passed": 34,
+    "output": "..................................                                       [100%]\n34 passed in 16.21s\n",
+    "seconds": 16.673721125000156
+  },
+  {
+    "path": "tests/unit/test_stage27_distributed.py",
+    "exit": 0,
+    "passed": 4,
+    "output": "....                                                                     [100%]\n4 passed in 10.02s\n",
+    "seconds": 10.350354584050365
+  },
+  {
+    "path": "tests/unit/test_stage10_certificates.py",
+    "exit": 0,
+    "passed": 5,
+    "output": ".....                                                                    [100%]\n5 passed in 7.62s\n",
+    "seconds": 8.089086583000608
+  },
+  {
+    "path": "tests/unit/test_stage44b3_joint.py",
+    "exit": 0,
+    "passed": 41,
+    "output": ".........................................                                [100%]\n41 passed in 10.62s\n",
+    "seconds": 11.088152291020378
+  },
+  {
+    "path": "tests/unit/test_stage17_prospective.py",
+    "exit": 0,
+    "passed": 3,
+    "output": "...                                                                      [100%]\n3 passed in 5.07s\n",
+    "seconds": 5.551446125027724
+  },
+  {
+    "path": "tests/unit/test_stage9_certificates.py",
+    "exit": 0,
+    "passed": 5,
+    "output": ".....                                                                    [100%]\n5 passed in 3.95s\n",
+    "seconds": 4.373958625015803
+  },
+  {
+    "path": "tests/unit/test_stage39l_environment.py",
+    "exit": 0,
+    "passed": 9,
+    "output": ".........                                                                [100%]\n9 passed in 3.52s\n",
+    "seconds": 4.175718083046377
+  },
+  {
+    "path": "tests/unit/test_stage44b5_maps.py",
+    "exit": 0,
+    "passed": 22,
+    "output": "......................                                                   [100%]\n22 passed in 2.92s\n",
+    "seconds": 3.5615542919840664
+  },
+  {
+    "path": "tests/unit/test_stage39f2_coupled.py",
+    "exit": 0,
+    "passed": 7,
+    "output": ".......                                                                  [100%]\n7 passed in 3.24s\n",
+    "seconds": 3.9769083749270067
+  },
+  {
+    "path": "tests/unit/test_stage39i_conditions.py",
+    "exit": 0,
+    "passed": 10,
+    "output": "..........                                                               [100%]\n10 passed in 3.54s\n",
+    "seconds": 4.394431082997471
+  },
+  {
+    "path": "tests/unit/test_stage41b_multiresolution.py",
+    "exit": 0,
+    "passed": 10,
+    "output": "..........                                                               [100%]\n10 passed in 3.44s\n",
+    "seconds": 4.185611416003667
+  },
+  {
+    "path": "tests/unit/test_stage41i_transfer.py",
+    "exit": 0,
+    "passed": 7,
+    "output": ".......                                                                  [100%]\n7 passed in 3.05s\n",
+    "seconds": 3.745215875096619
+  },
+  {
+    "path": "tests/unit/test_stage41l_thermal.py",
+    "exit": 0,
+    "passed": 10,
+    "output": "..........                                                               [100%]\n10 passed in 2.27s\n",
+    "seconds": 2.9982689160387963
+  },
+  {
+    "path": "tests/unit/test_robust_overlap_v7.py",
+    "exit": 0,
+    "passed": 6,
+    "output": "......                                                                   [100%]\n6 passed in 2.27s\n",
+    "seconds": 2.7202950000064448
+  },
+  {
+    "path": "tests/unit/test_stage41a_distribution.py",
+    "exit": 0,
+    "passed": 9,
+    "output": ".........                                                                [100%]\n9 passed in 2.35s\n",
+    "seconds": 2.98705620795954
+  },
+  {
+    "path": "tests/unit/test_stage37_adversary.py",
+    "exit": 0,
+    "passed": 37,
+    "output": ".....................................                                    [100%]\n37 passed in 2.79s\n",
+    "seconds": 3.217896791989915
+  },
+  {
+    "path": "tests/unit/test_features.py",
+    "exit": 0,
+    "passed": 31,
+    "output": "...............................                                          [100%]\n31 passed in 1.42s\n",
+    "seconds": 1.9188561670016497
+  },
+  {
+    "path": "tests/unit/test_cli.py",
+    "exit": 0,
+    "passed": 3,
+    "output": "...                                                                      [100%]\n3 passed in 1.55s\n",
+    "seconds": 2.0480923330178484
+  },
+  {
+    "path": "tests/unit/test_observability_v6.py",
+    "exit": 0,
+    "passed": 4,
+    "output": "....                                                                     [100%]\n4 passed in 1.47s\n",
+    "seconds": 1.971816125093028
+  },
+  {
+    "path": "tests/unit/test_mixture_v3.py",
+    "exit": 0,
+    "passed": 4,
+    "output": "....                                                                     [100%]\n4 passed in 1.30s\n",
+    "seconds": 1.798480833065696
+  },
+  {
+    "path": "tests/unit/test_stage30_independent.py",
+    "exit": 0,
+    "passed": 8,
+    "output": "........                                                                 [100%]\n8 passed in 1.82s\n",
+    "seconds": 2.152755541028455
+  },
+  {
+    "path": "tests/unit/test_stage39_reproduction.py",
+    "exit": 0,
+    "passed": 23,
+    "output": ".......................                                                  [100%]\n23 passed in 1.57s\n",
+    "seconds": 1.9277816250687465
+  },
+  {
+    "path": "tests/unit/test_nonlinear_witness_v7.py",
+    "exit": 0,
+    "passed": 3,
+    "output": "...                                                                      [100%]\n3 passed in 0.75s\n",
+    "seconds": 1.139494500006549
+  },
+  {
+    "path": "tests/physics/test_mechanics.py",
+    "exit": 0,
+    "passed": 8,
+    "output": "........                                                                 [100%]\n8 passed in 0.67s\n",
+    "seconds": 1.0379925000015646
+  },
+  {
+    "path": "tests/unit/test_stage14_frf.py",
+    "exit": 0,
+    "passed": 4,
+    "output": "....                                                                     [100%]\n4 passed in 0.24s\n",
+    "seconds": 0.5610134579474106
+  },
+  {
+    "path": "tests/unit/test_stage14_repeat_disks.py",
+    "exit": 0,
+    "passed": 4,
+    "output": "....                                                                     [100%]\n4 passed in 0.23s\n",
+    "seconds": 0.5355635000159964
+  },
+  {
+    "path": "tests/unit/test_integrity.py",
+    "exit": 0,
+    "passed": 12,
+    "output": "............                                                             [100%]\n12 passed in 0.27s\n",
+    "seconds": 0.5671852088999003
+  },
+  {
+    "path": "tests/unit/test_splits.py",
+    "exit": 0,
+    "passed": 21,
+    "output": ".....................                                                    [100%]\n21 passed in 0.16s\n",
+    "seconds": 0.44006495806388557
+  },
+  {
+    "path": "tests/unit/test_stage16_environment.py",
+    "exit": 0,
+    "passed": 3,
+    "output": "...                                                                      [100%]\n3 passed in 0.15s\n",
+    "seconds": 0.4130466660717502
+  },
+  {
+    "path": "tests/unit/test_environment.py",
+    "exit": 0,
+    "passed": 30,
+    "output": "..............................                                           [100%]\n30 passed in 0.15s\n",
+    "seconds": 0.39522062498144805
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "stage": "44B.1",
+  "frozen_stage43": "e457dcb825a30454fa002c8df19669c454867eb3",
+  "protocol_commit": "44eab90",
+  "files": [
+    {
+      "path": "publication/Stage44B1/LITERATURE_AND_METHODS.md",
+      "bytes": 12342,
+      "sha256": "8e373e65ed94cf309e7081bc1c96e37667d5c5d2c6a405f31abbb941426c4d76"
+    },
+    {
+      "path": "research/stage44b1/NEXT_STAGES.md",
+      "bytes": 4691,
+      "sha256": "ceb5434e4346bf5b40b83d706570f9c603f83e8fd1d9276fa4f60f691d57f49a"
+    },
+    {
+      "path": "research/stage44b1/PROTOCOL.md",
+      "bytes": 2610,
+      "sha256": "dd37d03fc57a963dd249ba234ddc3e043c669a212d240455d3df2965c3918510"
+    },
+    {
+      "path": "research/stage44b1/README.md",
+      "bytes": 1024,
+      "sha256": "f37fa9053050b0aac15a29532205c3cd91ed0f5930f8c6d7f329a91443c12fd3"
+    },
+    {
+      "path": "research/stage44b1/controls.json",
+      "bytes": 1004,
+      "sha256": "d76650326704e8c174b4689f27cd609eb62600132050ee405aa774d9f6f0ef85"
+    },
+    {
+      "path": "research/stage44b1/methodology.py",
+      "bytes": 4260,
+      "sha256": "42a59a59b4dda7eebbb8fcf3517b4c549ca15a40fefe8a7bb6bbd4482ed553c7"
+    },
+    {
+      "path": "research/stage44b1/tests.log",
+      "bytes": 179,
+      "sha256": "3657da6e562168441fb0a767c0bb15350d6998f6a4ca982227bd7b9155cf80b2"
+    },
+    {
+      "path": "tests/unit/test_stage44b1_methodology.py",
+      "bytes": 3036,
+      "sha256": "bdd3a87b35a8be26011b29e55f437af55153aef79dc12799364aaf9538075bcc"
+    }
+  ]
+}

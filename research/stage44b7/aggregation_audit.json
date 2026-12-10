@@ -1,0 +1,12 @@
+{
+  "scope": {
+    "recovery/episodes": 96,
+    "recovery/acquisitions": 208,
+    "recovery/methods": 208,
+    "fresh/episodes": 96,
+    "fresh/acquisitions": 208,
+    "fresh/methods": 1456
+  },
+  "rows": 1344,
+  "verified": "counts, support, predictions, parameter errors, probability metrics, resource counts, screens and RM grid fallback objective"
+}

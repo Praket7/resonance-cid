@@ -1,0 +1,102 @@
+{
+  "native_latex_compiled": true,
+  "engine": "Tectonic 0.17.0",
+  "class": "elsarticle final,3p",
+  "pages": [
+    {
+      "words": 500,
+      "bbox_pt": [
+        63.35,
+        109.64,
+        532.43,
+        750.26
+      ],
+      "ink_fraction": 0.059606
+    },
+    {
+      "words": 610,
+      "bbox_pt": [
+        64.0,
+        113.04,
+        532.14,
+        750.65
+      ],
+      "ink_fraction": 0.04963
+    },
+    {
+      "words": 505,
+      "bbox_pt": [
+        64.15,
+        113.04,
+        532.7,
+        750.65
+      ],
+      "ink_fraction": 0.031172
+    },
+    {
+      "words": 647,
+      "bbox_pt": [
+        64.15,
+        111.61,
+        532.72,
+        750.65
+      ],
+      "ink_fraction": 0.049817
+    },
+    {
+      "words": 570,
+      "bbox_pt": [
+        64.13,
+        113.04,
+        532.72,
+        750.65
+      ],
+      "ink_fraction": 0.05578
+    },
+    {
+      "words": 539,
+      "bbox_pt": [
+        64.21,
+        113.04,
+        532.72,
+        750.65
+      ],
+      "ink_fraction": 0.054658
+    },
+    {
+      "words": 536,
+      "bbox_pt": [
+        63.35,
+        120.62,
+        532.43,
+        750.65
+      ],
+      "ink_fraction": 0.059281
+    },
+    {
+      "words": 568,
+      "bbox_pt": [
+        64.25,
+        113.04,
+        532.71,
+        750.65
+      ],
+      "ink_fraction": 0.065757
+    },
+    {
+      "words": 246,
+      "bbox_pt": [
+        64.51,
+        114.65,
+        533.73,
+        750.65
+      ],
+      "ink_fraction": 0.024299
+    }
+  ],
+  "all_pages_rasterized": true,
+  "geometry_and_edge_checks_pass": true,
+  "human_visual_review": false,
+  "full_resolution_visual_review": false,
+  "minor_output_hbox_warning_pt": 2.22
+}

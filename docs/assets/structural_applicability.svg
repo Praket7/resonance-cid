@@ -1,0 +1,740 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="720" viewBox="0 0 1130 720" role="img"><title>Exact mechanical applicability map</title><desc>Each cell gives number of separated damage sites / total. Solid dark cells certify every site. Light cells contain a verified collision. No interpolation.</desc><rect width="100%" height="100%" fill="white"/>
+<text x="30" y="36" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="start" fill="#161616">Exact observability across uncertainty widths</text>
+<text x="30" y="61" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#161616">Broad support mechanics; 2–4 segments; all single-site loss hypotheses; exact rational certificates</text>
+<text x="264" y="89" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#161616">2 segments · independent</text>
+<text x="144" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">0</text>
+<text x="192" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/4</text>
+<text x="240" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/2</text>
+<text x="288" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1</text>
+<text x="336" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">2</text>
+<text x="384" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">4</text>
+<text x="113" y="133" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">None</text>
+<rect x="120" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="168" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="157" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Tip F</text>
+<rect x="120" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="168" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="181" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Tip F/M</text>
+<rect x="120" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="168" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="205" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">All F defl.</text>
+<rect x="120" y="190" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="168" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="229" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">All F + rot.</text>
+<rect x="120" y="214" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="168" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="216" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="264" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="253" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Full</text>
+<rect x="120" y="238" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="168" y="238" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="216" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="264" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="614" y="89" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#161616">3 segments · independent</text>
+<text x="494" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">0</text>
+<text x="542" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/4</text>
+<text x="590" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/2</text>
+<text x="638" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1</text>
+<text x="686" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">2</text>
+<text x="734" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">4</text>
+<rect x="470" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="518" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="518" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="518" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="190" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="518" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="214" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="518" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="566" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="614" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="238" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="518" y="238" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="566" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="614" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<text x="964" y="89" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#161616">4 segments · independent</text>
+<text x="844" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">0</text>
+<text x="892" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/4</text>
+<text x="940" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/2</text>
+<text x="988" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1</text>
+<text x="1036" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">2</text>
+<text x="1084" y="113" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">4</text>
+<rect x="820" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="868" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="916" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="118" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="868" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="916" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="142" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="158" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="868" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="916" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="166" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="190" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="868" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/4</text>
+<rect x="916" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="190" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="214" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="868" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="916" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="964" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/4</text>
+<rect x="1012" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="214" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="238" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="868" y="238" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="916" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="964" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/4</text>
+<rect x="1012" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="238" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<text x="264" y="279" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#161616">2 segments · common</text>
+<text x="144" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">0</text>
+<text x="192" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/4</text>
+<text x="240" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/2</text>
+<text x="288" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1</text>
+<text x="336" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">2</text>
+<text x="384" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">4</text>
+<text x="113" y="323" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">None</text>
+<rect x="120" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="168" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="347" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Tip F</text>
+<rect x="120" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="168" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="371" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Tip F/M</text>
+<rect x="120" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="168" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="395" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">All F defl.</text>
+<rect x="120" y="380" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="168" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="216" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="419" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">All F + rot.</text>
+<rect x="120" y="404" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="168" y="404" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="216" y="404" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="264" y="404" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="312" y="404" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="360" y="404" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="443" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Full</text>
+<rect x="120" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="168" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="216" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="264" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="312" y="428" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="360" y="428" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="614" y="279" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#161616">3 segments · common</text>
+<text x="494" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">0</text>
+<text x="542" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/4</text>
+<text x="590" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/2</text>
+<text x="638" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1</text>
+<text x="686" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">2</text>
+<text x="734" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">4</text>
+<rect x="470" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="518" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="518" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="518" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="380" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="518" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="566" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="614" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="404" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="518" y="404" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="566" y="404" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="614" y="404" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="662" y="404" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="710" y="404" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="518" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="566" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="614" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="662" y="428" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="710" y="428" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<text x="964" y="279" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#161616">4 segments · common</text>
+<text x="844" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">0</text>
+<text x="892" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/4</text>
+<text x="940" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/2</text>
+<text x="988" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1</text>
+<text x="1036" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">2</text>
+<text x="1084" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">4</text>
+<rect x="820" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="868" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="916" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="308" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="868" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="916" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="332" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="868" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="916" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="356" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="380" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="868" y="380" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="916" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="964" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/4</text>
+<rect x="1012" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="380" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="404" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="868" y="404" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="916" y="404" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="964" y="404" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="1012" y="404" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="1060" y="404" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="420" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/4</text>
+<rect x="820" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="868" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="916" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="964" y="428" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="1012" y="428" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="1060" y="428" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/4</text>
+<text x="264" y="469" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#161616">2 segments · calibration</text>
+<text x="144" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">0</text>
+<text x="192" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/4</text>
+<text x="240" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/2</text>
+<text x="288" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1</text>
+<text x="336" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">2</text>
+<text x="384" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">4</text>
+<text x="113" y="513" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">None</text>
+<rect x="120" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="168" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="537" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Tip F</text>
+<rect x="120" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="168" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="561" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Tip F/M</text>
+<rect x="120" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="168" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="216" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="585" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">All F defl.</text>
+<rect x="120" y="570" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="168" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="216" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="264" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="312" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<rect x="360" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="609" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">All F + rot.</text>
+<rect x="120" y="594" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="168" y="594" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="216" y="594" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="264" y="594" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="312" y="594" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="360" y="594" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="113" y="633" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Full</text>
+<rect x="120" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="144" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="168" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="192" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="216" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="240" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="264" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="288" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">2/2</text>
+<rect x="312" y="618" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="336" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/2</text>
+<rect x="360" y="618" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="384" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/2</text>
+<text x="614" y="469" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#161616">3 segments · calibration</text>
+<text x="494" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">0</text>
+<text x="542" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/4</text>
+<text x="590" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/2</text>
+<text x="638" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1</text>
+<text x="686" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">2</text>
+<text x="734" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">4</text>
+<rect x="470" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="518" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="518" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="518" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="566" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="614" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="570" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="518" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="566" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="614" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="662" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="710" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="594" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="518" y="594" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="566" y="594" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="614" y="594" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="662" y="594" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="710" y="594" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<rect x="470" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="494" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="518" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="542" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="566" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="590" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="614" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="638" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">3/3</text>
+<rect x="662" y="618" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="686" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">2/3</text>
+<rect x="710" y="618" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="734" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/3</text>
+<text x="964" y="469" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#161616">4 segments · calibration</text>
+<text x="844" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">0</text>
+<text x="892" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/4</text>
+<text x="940" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1/2</text>
+<text x="988" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">1</text>
+<text x="1036" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">2</text>
+<text x="1084" y="493" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#161616">4</text>
+<rect x="820" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="868" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="916" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="498" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="514" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="868" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="916" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="522" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="538" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="868" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="916" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="964" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1012" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="546" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="562" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="570" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="868" y="570" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="916" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="964" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/4</text>
+<rect x="1012" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="1060" y="570" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="586" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">0/4</text>
+<rect x="820" y="594" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="868" y="594" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="916" y="594" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="964" y="594" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="1012" y="594" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="1060" y="594" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/4</text>
+<rect x="820" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="844" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="868" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="892" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="916" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="940" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="964" y="618" width="48" height="24" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="988" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white">4/4</text>
+<rect x="1012" y="618" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1036" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">3/4</text>
+<rect x="1060" y="618" width="48" height="24" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="1084" y="634" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111111">1/4</text>
+<rect x="35" y="683" width="20" height="14" fill="#242424" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="62" y="694" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">All sites certified</text>
+<rect x="240" y="683" width="20" height="14" fill="#f4f4f4" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="267" y="694" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">At least one genuine collision</text>
+<rect x="520" y="683" width="20" height="14" fill="#dedede" stroke="#b4b4b4" stroke-width=".7"/>
+<text x="547" y="694" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Unresolved (if present)</text>
+<text x="1110" y="694" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#161616">Width multiplier (dimensionless)</text>
+</svg>

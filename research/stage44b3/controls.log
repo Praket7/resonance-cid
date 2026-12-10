@@ -1,0 +1,23 @@
+{
+  "toy_masks": {
+    "0": "COLLISION",
+    "1": "COLLISION",
+    "2": "COLLISION",
+    "3": "SEPARATED",
+    "4": "COLLISION",
+    "5": "SEPARATED",
+    "6": "SEPARATED",
+    "7": "SEPARATED"
+  },
+  "toy_cuts": [
+    6,
+    6,
+    5,
+    3
+  ],
+  "toy_exact_optimum": 2,
+  "class_specific_touch": "3/10",
+  "zero_width_exact_latent": "1/3",
+  "signed_projection_checks": 480,
+  "perfect_common_containment_samples": 75
+}

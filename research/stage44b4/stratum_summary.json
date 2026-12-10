@@ -1,0 +1,758 @@
+{
+  "bounded/edge/BMU": {
+    "n": 36,
+    "issued": 11,
+    "errors": 0,
+    "rejected": 24,
+    "retained": 12
+  },
+  "bounded/edge/BMU_bias_prior": {
+    "n": 36,
+    "issued": 11,
+    "errors": 0,
+    "rejected": 24,
+    "retained": 12
+  },
+  "bounded/edge/BMU_grid3": {
+    "n": 36,
+    "issued": 11,
+    "errors": 0,
+    "rejected": 24,
+    "retained": 12
+  },
+  "bounded/edge/CID": {
+    "n": 36,
+    "issued": 35,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "bounded/edge/CID_outer_box": {
+    "n": 36,
+    "issued": 28,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "bounded/edge/EDMF_bonferroni": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/edge/EDMF_bonferroni_grid3": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/edge/EDMF_joint": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/edge/EDMF_joint_grid3": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/edge/EDMF_sidak": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/edge/EDMF_sidak_grid3": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/edge/RM_continuous": {
+    "n": 36,
+    "issued": 36,
+    "errors": 3,
+    "rejected": 0,
+    "retained": 32
+  },
+  "bounded/edge/RM_grid": {
+    "n": 36,
+    "issued": 36,
+    "errors": 3,
+    "rejected": 0,
+    "retained": 33
+  },
+  "bounded/edge/RM_grid_grid3": {
+    "n": 36,
+    "issued": 36,
+    "errors": 3,
+    "rejected": 0,
+    "retained": 33
+  },
+  "bounded/grid/BMU": {
+    "n": 72,
+    "issued": 71,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "bounded/grid/BMU_bias_prior": {
+    "n": 72,
+    "issued": 71,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "bounded/grid/BMU_grid3": {
+    "n": 72,
+    "issued": 20,
+    "errors": 0,
+    "rejected": 52,
+    "retained": 20
+  },
+  "bounded/grid/CID": {
+    "n": 72,
+    "issued": 69,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "bounded/grid/CID_outer_box": {
+    "n": 72,
+    "issued": 58,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "bounded/grid/EDMF_bonferroni": {
+    "n": 72,
+    "issued": 64,
+    "errors": 0,
+    "rejected": 2,
+    "retained": 70
+  },
+  "bounded/grid/EDMF_bonferroni_grid3": {
+    "n": 72,
+    "issued": 31,
+    "errors": 0,
+    "rejected": 39,
+    "retained": 33
+  },
+  "bounded/grid/EDMF_joint": {
+    "n": 72,
+    "issued": 69,
+    "errors": 0,
+    "rejected": 1,
+    "retained": 71
+  },
+  "bounded/grid/EDMF_joint_grid3": {
+    "n": 72,
+    "issued": 20,
+    "errors": 0,
+    "rejected": 52,
+    "retained": 20
+  },
+  "bounded/grid/EDMF_sidak": {
+    "n": 72,
+    "issued": 64,
+    "errors": 0,
+    "rejected": 2,
+    "retained": 70
+  },
+  "bounded/grid/EDMF_sidak_grid3": {
+    "n": 72,
+    "issued": 31,
+    "errors": 0,
+    "rejected": 39,
+    "retained": 33
+  },
+  "bounded/grid/RM_continuous": {
+    "n": 72,
+    "issued": 72,
+    "errors": 1,
+    "rejected": 0,
+    "retained": 71
+  },
+  "bounded/grid/RM_grid": {
+    "n": 72,
+    "issued": 72,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "bounded/grid/RM_grid_grid3": {
+    "n": 72,
+    "issued": 72,
+    "errors": 19,
+    "rejected": 0,
+    "retained": 45
+  },
+  "bounded/interior/BMU": {
+    "n": 72,
+    "issued": 5,
+    "errors": 0,
+    "rejected": 66,
+    "retained": 6
+  },
+  "bounded/interior/BMU_bias_prior": {
+    "n": 72,
+    "issued": 7,
+    "errors": 0,
+    "rejected": 64,
+    "retained": 8
+  },
+  "bounded/interior/BMU_grid3": {
+    "n": 72,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 72,
+    "retained": 0
+  },
+  "bounded/interior/CID": {
+    "n": 72,
+    "issued": 69,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "bounded/interior/CID_outer_box": {
+    "n": 72,
+    "issued": 52,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "bounded/interior/EDMF_bonferroni": {
+    "n": 72,
+    "issued": 10,
+    "errors": 0,
+    "rejected": 61,
+    "retained": 11
+  },
+  "bounded/interior/EDMF_bonferroni_grid3": {
+    "n": 72,
+    "issued": 3,
+    "errors": 0,
+    "rejected": 69,
+    "retained": 3
+  },
+  "bounded/interior/EDMF_joint": {
+    "n": 72,
+    "issued": 5,
+    "errors": 0,
+    "rejected": 66,
+    "retained": 6
+  },
+  "bounded/interior/EDMF_joint_grid3": {
+    "n": 72,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 72,
+    "retained": 0
+  },
+  "bounded/interior/EDMF_sidak": {
+    "n": 72,
+    "issued": 10,
+    "errors": 0,
+    "rejected": 61,
+    "retained": 11
+  },
+  "bounded/interior/EDMF_sidak_grid3": {
+    "n": 72,
+    "issued": 3,
+    "errors": 0,
+    "rejected": 69,
+    "retained": 3
+  },
+  "bounded/interior/RM_continuous": {
+    "n": 72,
+    "issued": 72,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "bounded/interior/RM_grid": {
+    "n": 72,
+    "issued": 72,
+    "errors": 22,
+    "rejected": 0,
+    "retained": 33
+  },
+  "bounded/interior/RM_grid_grid3": {
+    "n": 72,
+    "issued": 72,
+    "errors": 35,
+    "rejected": 0,
+    "retained": 27
+  },
+  "bounded/outside/BMU": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/outside/BMU_bias_prior": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/outside/BMU_grid3": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/outside/CID": {
+    "n": 36,
+    "issued": 4,
+    "errors": 2,
+    "rejected": 31,
+    "retained": 3
+  },
+  "bounded/outside/CID_outer_box": {
+    "n": 36,
+    "issued": 8,
+    "errors": 6,
+    "rejected": 21,
+    "retained": 8
+  },
+  "bounded/outside/EDMF_bonferroni": {
+    "n": 36,
+    "issued": 1,
+    "errors": 1,
+    "rejected": 35,
+    "retained": 0
+  },
+  "bounded/outside/EDMF_bonferroni_grid3": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/outside/EDMF_joint": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/outside/EDMF_joint_grid3": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/outside/EDMF_sidak": {
+    "n": 36,
+    "issued": 1,
+    "errors": 1,
+    "rejected": 35,
+    "retained": 0
+  },
+  "bounded/outside/EDMF_sidak_grid3": {
+    "n": 36,
+    "issued": 0,
+    "errors": 0,
+    "rejected": 36,
+    "retained": 0
+  },
+  "bounded/outside/RM_continuous": {
+    "n": 36,
+    "issued": 36,
+    "errors": 11,
+    "rejected": 0,
+    "retained": 25
+  },
+  "bounded/outside/RM_grid": {
+    "n": 36,
+    "issued": 36,
+    "errors": 16,
+    "rejected": 0,
+    "retained": 17
+  },
+  "bounded/outside/RM_grid_grid3": {
+    "n": 36,
+    "issued": 36,
+    "errors": 10,
+    "rejected": 0,
+    "retained": 17
+  },
+  "gaussian/edge/BMU": {
+    "n": 36,
+    "issued": 34,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/edge/BMU_bias_prior": {
+    "n": 36,
+    "issued": 34,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/edge/BMU_grid3": {
+    "n": 36,
+    "issued": 34,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/edge/CID": {
+    "n": 36,
+    "issued": 28,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/edge/EDMF_bonferroni": {
+    "n": 36,
+    "issued": 19,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/edge/EDMF_bonferroni_grid3": {
+    "n": 36,
+    "issued": 19,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/edge/EDMF_joint": {
+    "n": 36,
+    "issued": 27,
+    "errors": 0,
+    "rejected": 3,
+    "retained": 33
+  },
+  "gaussian/edge/EDMF_joint_grid3": {
+    "n": 36,
+    "issued": 27,
+    "errors": 0,
+    "rejected": 3,
+    "retained": 33
+  },
+  "gaussian/edge/EDMF_sidak": {
+    "n": 36,
+    "issued": 19,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/edge/EDMF_sidak_grid3": {
+    "n": 36,
+    "issued": 19,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/edge/RM_continuous": {
+    "n": 36,
+    "issued": 36,
+    "errors": 1,
+    "rejected": 0,
+    "retained": 35
+  },
+  "gaussian/edge/RM_grid": {
+    "n": 36,
+    "issued": 36,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/edge/RM_grid_grid3": {
+    "n": 36,
+    "issued": 36,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 36
+  },
+  "gaussian/grid/BMU": {
+    "n": 72,
+    "issued": 69,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "gaussian/grid/BMU_bias_prior": {
+    "n": 72,
+    "issued": 68,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "gaussian/grid/BMU_grid3": {
+    "n": 72,
+    "issued": 72,
+    "errors": 17,
+    "rejected": 0,
+    "retained": 42
+  },
+  "gaussian/grid/CID": {
+    "n": 72,
+    "issued": 59,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "gaussian/grid/EDMF_bonferroni": {
+    "n": 72,
+    "issued": 36,
+    "errors": 0,
+    "rejected": 2,
+    "retained": 70
+  },
+  "gaussian/grid/EDMF_bonferroni_grid3": {
+    "n": 72,
+    "issued": 17,
+    "errors": 0,
+    "rejected": 33,
+    "retained": 39
+  },
+  "gaussian/grid/EDMF_joint": {
+    "n": 72,
+    "issued": 59,
+    "errors": 0,
+    "rejected": 5,
+    "retained": 67
+  },
+  "gaussian/grid/EDMF_joint_grid3": {
+    "n": 72,
+    "issued": 25,
+    "errors": 0,
+    "rejected": 44,
+    "retained": 28
+  },
+  "gaussian/grid/EDMF_sidak": {
+    "n": 72,
+    "issued": 36,
+    "errors": 0,
+    "rejected": 2,
+    "retained": 70
+  },
+  "gaussian/grid/EDMF_sidak_grid3": {
+    "n": 72,
+    "issued": 17,
+    "errors": 0,
+    "rejected": 33,
+    "retained": 39
+  },
+  "gaussian/grid/RM_continuous": {
+    "n": 72,
+    "issued": 72,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "gaussian/grid/RM_grid": {
+    "n": 72,
+    "issued": 72,
+    "errors": 1,
+    "rejected": 0,
+    "retained": 71
+  },
+  "gaussian/grid/RM_grid_grid3": {
+    "n": 72,
+    "issued": 72,
+    "errors": 17,
+    "rejected": 0,
+    "retained": 42
+  },
+  "gaussian/interior/BMU": {
+    "n": 72,
+    "issued": 72,
+    "errors": 14,
+    "rejected": 0,
+    "retained": 39
+  },
+  "gaussian/interior/BMU_bias_prior": {
+    "n": 72,
+    "issued": 72,
+    "errors": 14,
+    "rejected": 0,
+    "retained": 40
+  },
+  "gaussian/interior/BMU_grid3": {
+    "n": 72,
+    "issued": 72,
+    "errors": 25,
+    "rejected": 0,
+    "retained": 29
+  },
+  "gaussian/interior/CID": {
+    "n": 72,
+    "issued": 57,
+    "errors": 0,
+    "rejected": 0,
+    "retained": 72
+  },
+  "gaussian/interior/EDMF_bonferroni": {
+    "n": 72,
+    "issued": 15,
+    "errors": 0,
+    "rejected": 52,
+    "retained": 19
+  },
+  "gaussian/interior/EDMF_bonferroni_grid3": {
+    "n": 72,
+    "issued": 7,
+    "errors": 0,
+    "rejected": 64,
+    "retained": 7
+  },
+  "gaussian/interior/EDMF_joint": {
+    "n": 72,
+    "issued": 6,
+    "errors": 0,
+    "rejected": 66,
+    "retained": 6
+  },
+  "gaussian/interior/EDMF_joint_grid3": {
+    "n": 72,
+    "issued": 2,
+    "errors": 0,
+    "rejected": 70,
+    "retained": 2
+  },
+  "gaussian/interior/EDMF_sidak": {
+    "n": 72,
+    "issued": 15,
+    "errors": 0,
+    "rejected": 52,
+    "retained": 19
+  },
+  "gaussian/interior/EDMF_sidak_grid3": {
+    "n": 72,
+    "issued": 7,
+    "errors": 0,
+    "rejected": 64,
+    "retained": 7
+  },
+  "gaussian/interior/RM_continuous": {
+    "n": 72,
+    "issued": 72,
+    "errors": 1,
+    "rejected": 0,
+    "retained": 71
+  },
+  "gaussian/interior/RM_grid": {
+    "n": 72,
+    "issued": 72,
+    "errors": 14,
+    "rejected": 0,
+    "retained": 39
+  },
+  "gaussian/interior/RM_grid_grid3": {
+    "n": 72,
+    "issued": 72,
+    "errors": 25,
+    "rejected": 0,
+    "retained": 29
+  },
+  "gaussian/outside/BMU": {
+    "n": 36,
+    "issued": 36,
+    "errors": 14,
+    "rejected": 0,
+    "retained": 14
+  },
+  "gaussian/outside/BMU_bias_prior": {
+    "n": 36,
+    "issued": 36,
+    "errors": 14,
+    "rejected": 0,
+    "retained": 14
+  },
+  "gaussian/outside/BMU_grid3": {
+    "n": 36,
+    "issued": 36,
+    "errors": 14,
+    "rejected": 0,
+    "retained": 14
+  },
+  "gaussian/outside/CID": {
+    "n": 36,
+    "issued": 3,
+    "errors": 3,
+    "rejected": 27,
+    "retained": 6
+  },
+  "gaussian/outside/EDMF_bonferroni": {
+    "n": 36,
+    "issued": 2,
+    "errors": 0,
+    "rejected": 32,
+    "retained": 3
+  },
+  "gaussian/outside/EDMF_bonferroni_grid3": {
+    "n": 36,
+    "issued": 2,
+    "errors": 0,
+    "rejected": 34,
+    "retained": 2
+  },
+  "gaussian/outside/EDMF_joint": {
+    "n": 36,
+    "issued": 1,
+    "errors": 0,
+    "rejected": 35,
+    "retained": 1
+  },
+  "gaussian/outside/EDMF_joint_grid3": {
+    "n": 36,
+    "issued": 1,
+    "errors": 0,
+    "rejected": 35,
+    "retained": 1
+  },
+  "gaussian/outside/EDMF_sidak": {
+    "n": 36,
+    "issued": 2,
+    "errors": 0,
+    "rejected": 32,
+    "retained": 3
+  },
+  "gaussian/outside/EDMF_sidak_grid3": {
+    "n": 36,
+    "issued": 2,
+    "errors": 0,
+    "rejected": 34,
+    "retained": 2
+  },
+  "gaussian/outside/RM_continuous": {
+    "n": 36,
+    "issued": 36,
+    "errors": 10,
+    "rejected": 0,
+    "retained": 25
+  },
+  "gaussian/outside/RM_grid": {
+    "n": 36,
+    "issued": 36,
+    "errors": 14,
+    "rejected": 0,
+    "retained": 14
+  },
+  "gaussian/outside/RM_grid_grid3": {
+    "n": 36,
+    "issued": 36,
+    "errors": 14,
+    "rejected": 0,
+    "retained": 14
+  }
+}

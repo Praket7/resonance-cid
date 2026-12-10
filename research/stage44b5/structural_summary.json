@@ -1,0 +1,14 @@
+{
+  "queries": 972,
+  "translations": 81,
+  "cells": 324,
+  "statuses": {
+    "COLLISION": 705,
+    "SEPARATED": 267
+  },
+  "cell_status": {
+    "AMBIGUOUS": 262,
+    "CERTIFIED": 62
+  },
+  "bounds": 18
+}

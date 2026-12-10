@@ -1,0 +1,24 @@
+{
+  "episodes": 432,
+  "groups": 780,
+  "metric_rows": 7995,
+  "paired_comparisons": 3744,
+  "selective_flags": {
+    "INSUFFICIENT": 7446,
+    "MEETS_SCREEN": 67,
+    "DOES_NOT_MEET_SCREEN": 482
+  },
+  "interval_flags": {
+    "NOT_AVAILABLE": 4411,
+    "INSUFFICIENT": 3248,
+    "MEETS_SCREEN": 90,
+    "DOES_NOT_MEET_SCREEN": 246
+  },
+  "pair_flags": {
+    "ALT_LOWER": 406,
+    "NOT_AVAILABLE": 1013,
+    "NO_CLEAR_DIFFERENCE": 259,
+    "ALT_HIGHER": 292,
+    "INSUFFICIENT": 1774
+  }
+}

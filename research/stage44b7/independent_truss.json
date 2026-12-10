@@ -1,0 +1,23 @@
+{
+  "topology": "truss",
+  "pair": {
+    "records": 125,
+    "statuses": {
+      "COLLISION": 35,
+      "SEPARATED": 89,
+      "UNKNOWN": 1
+    },
+    "benchmark": {
+      "COLLISION": 8,
+      "SEPARATED": 28
+    },
+    "cuts": 62,
+    "mask_objectives": 1024
+  },
+  "episodes": 48,
+  "observation_receipts": {
+    "COLLISION": 149,
+    "SEPARATED": 267
+  },
+  "support_inside": 102
+}

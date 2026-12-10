@@ -1,0 +1,60 @@
+{
+  "queries": 640,
+  "statuses": {
+    "COLLISION": 381,
+    "SEPARATED": 259
+  },
+  "objectives_reproduced": 10,
+  "bounds": {
+    "independent": {
+      "count": [
+        null,
+        null
+      ],
+      "workload": [
+        null,
+        null
+      ]
+    },
+    "common": {
+      "count": [
+        3,
+        3
+      ],
+      "workload": [
+        9,
+        9
+      ]
+    },
+    "opposing": {
+      "count": [
+        3,
+        3
+      ],
+      "workload": [
+        9,
+        9
+      ]
+    },
+    "calibration": {
+      "count": [
+        3,
+        3
+      ],
+      "workload": [
+        8,
+        8
+      ]
+    },
+    "perfect": {
+      "count": [
+        2,
+        2
+      ],
+      "workload": [
+        6,
+        6
+      ]
+    }
+  }
+}

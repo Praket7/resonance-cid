@@ -1,0 +1,59 @@
+{
+  "recovery_obs_frame_common_bounded.json.gz": {
+    "COLLISION->COLLISION": 27,
+    "SEPARATED->SEPARATED": 72,
+    "UNKNOWN->SEPARATED": 3,
+    "UNKNOWN->UNKNOWN": 2
+  },
+  "recovery_obs_frame_common_gaussian.json.gz": {
+    "COLLISION->COLLISION": 27,
+    "UNKNOWN->SEPARATED": 8,
+    "SEPARATED->SEPARATED": 69
+  },
+  "recovery_obs_frame_independent_bounded.json.gz": {
+    "COLLISION->COLLISION": 23,
+    "SEPARATED->SEPARATED": 70,
+    "UNKNOWN->SEPARATED": 8,
+    "COLLISION->UNKNOWN": 2,
+    "UNKNOWN->UNKNOWN": 1
+  },
+  "recovery_obs_frame_independent_gaussian.json.gz": {
+    "COLLISION->COLLISION": 26,
+    "UNKNOWN->SEPARATED": 7,
+    "SEPARATED->SEPARATED": 71
+  },
+  "recovery_obs_truss_common_bounded.json.gz": {
+    "COLLISION->COLLISION": 35,
+    "SEPARATED->SEPARATED": 59,
+    "UNKNOWN->SEPARATED": 8,
+    "UNKNOWN->UNKNOWN": 2
+  },
+  "recovery_obs_truss_common_gaussian.json.gz": {
+    "COLLISION->COLLISION": 37,
+    "UNKNOWN->SEPARATED": 3,
+    "SEPARATED->SEPARATED": 64
+  },
+  "recovery_obs_truss_independent_bounded.json.gz": {
+    "COLLISION->COLLISION": 31,
+    "SEPARATED->SEPARATED": 59,
+    "UNKNOWN->SEPARATED": 10,
+    "COLLISION->UNKNOWN": 1,
+    "UNKNOWN->UNKNOWN": 3
+  },
+  "recovery_obs_truss_independent_gaussian.json.gz": {
+    "COLLISION->COLLISION": 40,
+    "SEPARATED->SEPARATED": 57,
+    "UNKNOWN->SEPARATED": 7
+  },
+  "recovery_pairs_frame.json.gz": {
+    "COLLISION->COLLISION": 21,
+    "UNKNOWN->SEPARATED": 81,
+    "SEPARATED->SEPARATED": 8
+  },
+  "recovery_pairs_truss.json.gz": {
+    "COLLISION->COLLISION": 34,
+    "UNKNOWN->SEPARATED": 75,
+    "SEPARATED->SEPARATED": 12,
+    "UNKNOWN->UNKNOWN": 2
+  }
+}

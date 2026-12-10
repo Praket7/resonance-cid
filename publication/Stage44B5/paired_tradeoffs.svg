@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" role="img"><title>Paired comparison differences</title><desc>CID minus reference correct-issue and wrong-issue fractions; 400 stratified paired bootstrap draws. Descriptive intervals, not population confidence or superiority claims.</desc><rect width="100%" height="100%" fill="white"/>
+<text x="25" y="34" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#161616">Paired decision tradeoffs — full acquisition</text>
+<text x="25" y="57" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#161616">CID minus reference · 180 episodes per law · 400 stratified bootstrap draws</text>
+<path d="M310.0 88 L310.0 542" stroke="#b9b9b9" fill="none"/>
+<text x="310.0" y="567" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#161616">-0.4</text>
+<path d="M439.5238095238095 88 L439.5238095238095 542" stroke="#b9b9b9" fill="none"/>
+<text x="439.5238095238095" y="567" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#161616">-0.2</text>
+<path d="M569.047619047619 88 L569.047619047619 542" stroke="#222222" fill="none"/>
+<text x="569.047619047619" y="567" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#161616">+0.0</text>
+<path d="M698.5714285714287 88 L698.5714285714287 542" stroke="#b9b9b9" fill="none"/>
+<text x="698.5714285714287" y="567" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#161616">+0.2</text>
+<path d="M828.0952380952381 88 L828.0952380952381 542" stroke="#b9b9b9" fill="none"/>
+<text x="828.0952380952381" y="567" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#161616">+0.4</text>
+<path d="M957.6190476190476 88 L957.6190476190476 542" stroke="#b9b9b9" fill="none"/>
+<text x="957.6190476190476" y="567" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#161616">+0.6</text>
+<text x="25" y="109" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Bounded · RM_continuous</text>
+<path d="M543.8624338624338 104 L572.6455026455026 104" stroke="#303030" fill="none"/>
+<path d="M543.8624338624338 101 L543.8624338624338 107" stroke="#303030" fill="none"/>
+<path d="M572.6455026455026 101 L572.6455026455026 107" stroke="#303030" fill="none"/>
+<rect x="555.2539682539683" y="101" width="6" height="6" fill="#303030" stroke="#303030" stroke-width=".7"/>
+<path d="M547.4603174603175 120 L561.8518518518518 120" stroke="#a34b34" fill="none"/>
+<path d="M547.4603174603175 117 L547.4603174603175 123" stroke="#a34b34" fill="none"/>
+<path d="M561.8518518518518 117 L561.8518518518518 123" stroke="#a34b34" fill="none"/>
+<rect x="551.6560846560847" y="117" width="6" height="6" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<text x="25" y="170" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Bounded · BMU</text>
+<path d="M856.8783068783068 165 L896.4550264550264 165" stroke="#303030" fill="none"/>
+<path d="M856.8783068783068 162 L856.8783068783068 168" stroke="#303030" fill="none"/>
+<path d="M896.4550264550264 162 L896.4550264550264 168" stroke="#303030" fill="none"/>
+<rect x="875.4656084656084" y="162" width="6" height="6" fill="#303030" stroke="#303030" stroke-width=".7"/>
+<path d="M569.047619047619 181 L569.047619047619 181" stroke="#a34b34" fill="none"/>
+<path d="M569.047619047619 178 L569.047619047619 184" stroke="#a34b34" fill="none"/>
+<path d="M569.047619047619 178 L569.047619047619 184" stroke="#a34b34" fill="none"/>
+<rect x="566.047619047619" y="178" width="6" height="6" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<text x="25" y="231" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Bounded · EDMF_joint</text>
+<path d="M907.1587301587301 226 L943.2275132275132 226" stroke="#303030" fill="none"/>
+<path d="M907.1587301587301 223 L907.1587301587301 229" stroke="#303030" fill="none"/>
+<path d="M943.2275132275132 223 L943.2275132275132 229" stroke="#303030" fill="none"/>
+<rect x="922.2380952380953" y="223" width="6" height="6" fill="#303030" stroke="#303030" stroke-width=".7"/>
+<path d="M569.047619047619 242 L569.047619047619 242" stroke="#a34b34" fill="none"/>
+<path d="M569.047619047619 239 L569.047619047619 245" stroke="#a34b34" fill="none"/>
+<path d="M569.047619047619 239 L569.047619047619 245" stroke="#a34b34" fill="none"/>
+<rect x="566.047619047619" y="239" width="6" height="6" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<text x="25" y="292" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Bounded · CID_outer_box</text>
+<path d="M669.7883597883597 287 L720.248677248677 287" stroke="#303030" fill="none"/>
+<path d="M669.7883597883597 284 L669.7883597883597 290" stroke="#303030" fill="none"/>
+<path d="M720.248677248677 284 L720.248677248677 290" stroke="#303030" fill="none"/>
+<rect x="691.973544973545" y="284" width="6" height="6" fill="#303030" stroke="#303030" stroke-width=".7"/>
+<path d="M569.047619047619 303 L569.047619047619 303" stroke="#a34b34" fill="none"/>
+<path d="M569.047619047619 300 L569.047619047619 306" stroke="#a34b34" fill="none"/>
+<path d="M569.047619047619 300 L569.047619047619 306" stroke="#a34b34" fill="none"/>
+<rect x="566.047619047619" y="300" width="6" height="6" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<text x="25" y="353" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Gaussian · RM_continuous</text>
+<path d="M425.13227513227514 348 L468.3068783068783 348" stroke="#303030" fill="none"/>
+<path d="M425.13227513227514 345 L425.13227513227514 351" stroke="#303030" fill="none"/>
+<path d="M468.3068783068783 345 L468.3068783068783 351" stroke="#303030" fill="none"/>
+<rect x="443.7195767195767" y="345" width="6" height="6" fill="#303030" stroke="#303030" stroke-width=".7"/>
+<path d="M554.6560846560847 364 L569.047619047619 364" stroke="#a34b34" fill="none"/>
+<path d="M554.6560846560847 361 L554.6560846560847 367" stroke="#a34b34" fill="none"/>
+<path d="M569.047619047619 361 L569.047619047619 367" stroke="#a34b34" fill="none"/>
+<rect x="558.8518518518518" y="361" width="6" height="6" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<text x="25" y="414" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Gaussian · BMU</text>
+<path d="M482.69841269841277 409 L529.4708994708994 409" stroke="#303030" fill="none"/>
+<path d="M482.69841269841277 406 L482.69841269841277 412" stroke="#303030" fill="none"/>
+<path d="M529.4708994708994 406 L529.4708994708994 412" stroke="#303030" fill="none"/>
+<rect x="504.8835978835979" y="406" width="6" height="6" fill="#303030" stroke="#303030" stroke-width=".7"/>
+<path d="M500.6878306878307 425 L533.1587301587301 425" stroke="#a34b34" fill="none"/>
+<path d="M500.6878306878307 422 L500.6878306878307 428" stroke="#a34b34" fill="none"/>
+<path d="M533.1587301587301 422 L533.1587301587301 428" stroke="#a34b34" fill="none"/>
+<rect x="515.6772486772486" y="422" width="6" height="6" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<text x="25" y="475" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Gaussian · EDMF_joint</text>
+<path d="M730.8624338624338 470 L784.9206349206349 470" stroke="#303030" fill="none"/>
+<path d="M730.8624338624338 467 L730.8624338624338 473" stroke="#303030" fill="none"/>
+<path d="M784.9206349206349 467 L784.9206349206349 473" stroke="#303030" fill="none"/>
+<rect x="753.1375661375662" y="467" width="6" height="6" fill="#303030" stroke="#303030" stroke-width=".7"/>
+<path d="M569.047619047619 486 L569.047619047619 486" stroke="#a34b34" fill="none"/>
+<path d="M569.047619047619 483 L569.047619047619 489" stroke="#a34b34" fill="none"/>
+<path d="M569.047619047619 483 L569.047619047619 489" stroke="#a34b34" fill="none"/>
+<rect x="566.047619047619" y="483" width="6" height="6" fill="#a34b34" stroke="#a34b34" stroke-width=".7"/>
+<text x="30" y="599" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#161616">Dark = correct-issue difference; rust = wrong-issue difference. Zero-width intervals reflect the resampled observations only.</text>
+</svg>

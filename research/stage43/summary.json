@@ -1,0 +1,594 @@
+{
+  "cases": {
+    "3": {
+      "frozen": {
+        "count": {
+          "groups": [
+            "1:bank"
+          ],
+          "initial": {
+            "best": 4,
+            "history": [
+              {
+                "cuts": 6,
+                "mask": 4,
+                "oracle_status": "SEPARATED",
+                "states": 7,
+                "status": "OPTIMAL",
+                "value": 1
+              }
+            ]
+          },
+          "lower": 1,
+          "lower_master": {
+            "cuts": 6,
+            "mask": 4,
+            "states": 7,
+            "status": "OPTIMAL",
+            "value": 1
+          },
+          "mask": 4,
+          "status": "OPTIMAL",
+          "upper": 1
+        },
+        "workload": {
+          "groups": [
+            "1:bank"
+          ],
+          "initial": {
+            "best": 4,
+            "history": [
+              {
+                "cuts": 6,
+                "mask": 4,
+                "oracle_status": "SEPARATED",
+                "states": 7,
+                "status": "OPTIMAL",
+                "value": 5
+              }
+            ]
+          },
+          "lower": 5,
+          "lower_master": {
+            "cuts": 6,
+            "mask": 4,
+            "states": 7,
+            "status": "OPTIMAL",
+            "value": 5
+          },
+          "mask": 4,
+          "status": "OPTIMAL",
+          "upper": 5
+        }
+      },
+      "frozen_timing": {
+        "COLLISION": 5,
+        "SEPARATED": 54,
+        "UNKNOWN": 12,
+        "calls": 71,
+        "nodes": 21418,
+        "oracle_us": 940860,
+        "peak_rss_raw": 34127872,
+        "peak_rss_unit": "bytes on macOS, KiB on Linux",
+        "requests": 206,
+        "total_seconds": 1.001266208011657
+      },
+      "refined": {
+        "count": {
+          "groups": [
+            "1:bank"
+          ],
+          "lower": 1,
+          "mask": 4,
+          "master": {
+            "cuts": 6,
+            "mask": 4,
+            "states": 7,
+            "status": "OPTIMAL",
+            "value": 1
+          },
+          "status": "OPTIMAL",
+          "upper": 1
+        },
+        "workload": {
+          "groups": [
+            "1:bank"
+          ],
+          "lower": 5,
+          "mask": 4,
+          "master": {
+            "cuts": 6,
+            "mask": 4,
+            "states": 7,
+            "status": "OPTIMAL",
+            "value": 5
+          },
+          "status": "OPTIMAL",
+          "upper": 5
+        }
+      },
+      "refined_greedy": [
+        {
+          "count": 1,
+          "index": 0,
+          "mask": 256,
+          "workload": 5
+        },
+        {
+          "count": 2,
+          "index": 1,
+          "mask": 3,
+          "workload": 7
+        },
+        {
+          "count": 1,
+          "index": 2,
+          "mask": 256,
+          "workload": 5
+        },
+        {
+          "count": 1,
+          "index": 3,
+          "mask": 256,
+          "workload": 5
+        },
+        {
+          "count": 2,
+          "index": 4,
+          "mask": 17,
+          "workload": 7
+        },
+        {
+          "count": 1,
+          "index": 5,
+          "mask": 4,
+          "workload": 5
+        },
+        {
+          "count": 2,
+          "index": 6,
+          "mask": 192,
+          "workload": 7
+        },
+        {
+          "count": 1,
+          "index": 7,
+          "mask": 256,
+          "workload": 5
+        }
+      ],
+      "refined_timing": {
+        "COLLISION": 6,
+        "SEPARATED": 45,
+        "UNKNOWN": 1,
+        "calls": 52,
+        "nodes": 2059,
+        "oracle_us": 257964,
+        "peak_rss_raw": 92143616,
+        "proposals": 6,
+        "total_seconds": 0.28356658399570733
+      }
+    },
+    "5": {
+      "frozen": {
+        "count": {
+          "groups": [
+            "1:local",
+            "2:local",
+            "3:local",
+            "4:local",
+            "5:local"
+          ],
+          "initial": {
+            "best": 32767,
+            "history": [
+              {
+                "cuts": 5,
+                "mask": 130,
+                "oracle_status": "UNKNOWN",
+                "states": 10,
+                "status": "OPTIMAL",
+                "value": 2
+              }
+            ]
+          },
+          "lower": 2,
+          "lower_master": {
+            "cuts": 5,
+            "mask": 130,
+            "states": 10,
+            "status": "OPTIMAL",
+            "value": 2
+          },
+          "mask": 4681,
+          "status": "BOUNDED",
+          "upper": 5
+        },
+        "workload": {
+          "groups": [
+            "1:local",
+            "2:local",
+            "3:local",
+            "4:local",
+            "5:local"
+          ],
+          "initial": {
+            "best": 32767,
+            "history": [
+              {
+                "cuts": 5,
+                "mask": 130,
+                "oracle_status": "UNKNOWN",
+                "states": 10,
+                "status": "OPTIMAL",
+                "value": 8
+              }
+            ]
+          },
+          "lower": 8,
+          "lower_master": {
+            "cuts": 5,
+            "mask": 130,
+            "states": 10,
+            "status": "OPTIMAL",
+            "value": 8
+          },
+          "mask": 4681,
+          "status": "BOUNDED",
+          "upper": 15
+        }
+      },
+      "frozen_timing": {
+        "COLLISION": 4,
+        "SEPARATED": 219,
+        "UNKNOWN": 39,
+        "calls": 262,
+        "nodes": 67816,
+        "oracle_us": 5207213,
+        "peak_rss_raw": 63242240,
+        "peak_rss_unit": "bytes on macOS, KiB on Linux",
+        "requests": 634,
+        "total_seconds": 5.4463847919832915
+      },
+      "refined": {
+        "count": {
+          "groups": [
+            "1:remote",
+            "3:remote"
+          ],
+          "lower": 2,
+          "mask": 130,
+          "master": {
+            "cuts": 5,
+            "mask": 130,
+            "states": 10,
+            "status": "OPTIMAL",
+            "value": 2
+          },
+          "status": "OPTIMAL",
+          "upper": 2
+        },
+        "workload": {
+          "groups": [
+            "1:remote",
+            "3:remote"
+          ],
+          "lower": 8,
+          "mask": 130,
+          "master": {
+            "cuts": 5,
+            "mask": 130,
+            "states": 10,
+            "status": "OPTIMAL",
+            "value": 8
+          },
+          "status": "OPTIMAL",
+          "upper": 8
+        }
+      },
+      "refined_greedy": [
+        {
+          "count": 2,
+          "index": 0,
+          "mask": 16640,
+          "workload": 10
+        },
+        {
+          "count": 2,
+          "index": 1,
+          "mask": 130,
+          "workload": 8
+        },
+        {
+          "count": 2,
+          "index": 2,
+          "mask": 16640,
+          "workload": 10
+        },
+        {
+          "count": 2,
+          "index": 3,
+          "mask": 2052,
+          "workload": 10
+        },
+        {
+          "count": 2,
+          "index": 4,
+          "mask": 132,
+          "workload": 9
+        },
+        {
+          "count": 3,
+          "index": 5,
+          "mask": 265,
+          "workload": 11
+        },
+        {
+          "count": 2,
+          "index": 6,
+          "mask": 1026,
+          "workload": 8
+        },
+        {
+          "count": 3,
+          "index": 7,
+          "mask": 8768,
+          "workload": 10
+        }
+      ],
+      "refined_timing": {
+        "COLLISION": 16,
+        "SEPARATED": 239,
+        "calls": 255,
+        "nodes": 180,
+        "oracle_us": 29069,
+        "peak_rss_raw": 126500864,
+        "proposals": 0,
+        "total_seconds": 0.1111108330078423
+      }
+    },
+    "8": {
+      "frozen": {
+        "count": {
+          "groups": [
+            "1:local",
+            "2:local",
+            "3:local",
+            "4:local",
+            "5:local",
+            "6:local",
+            "7:local",
+            "8:local"
+          ],
+          "initial": {
+            "best": 16777215,
+            "history": [
+              {
+                "cuts": 12,
+                "mask": 65794,
+                "oracle_status": "UNKNOWN",
+                "states": 65,
+                "status": "OPTIMAL",
+                "value": 3
+              }
+            ]
+          },
+          "lower": 3,
+          "lower_master": {
+            "cuts": 12,
+            "mask": 65794,
+            "states": 65,
+            "status": "OPTIMAL",
+            "value": 3
+          },
+          "mask": 2396745,
+          "status": "BOUNDED",
+          "upper": 8
+        },
+        "workload": {
+          "groups": [
+            "1:local",
+            "2:local",
+            "3:local",
+            "4:local",
+            "5:local",
+            "6:local",
+            "7:local",
+            "8:local"
+          ],
+          "initial": {
+            "best": 16777215,
+            "history": [
+              {
+                "cuts": 12,
+                "mask": 65794,
+                "oracle_status": "UNKNOWN",
+                "states": 65,
+                "status": "OPTIMAL",
+                "value": 13
+              }
+            ]
+          },
+          "lower": 13,
+          "lower_master": {
+            "cuts": 12,
+            "mask": 65794,
+            "states": 65,
+            "status": "OPTIMAL",
+            "value": 13
+          },
+          "mask": 2396745,
+          "status": "BOUNDED",
+          "upper": 24
+        }
+      },
+      "frozen_timing": {
+        "COLLISION": 2,
+        "SEPARATED": 707,
+        "UNKNOWN": 66,
+        "calls": 775,
+        "nodes": 135809,
+        "oracle_us": 23442515,
+        "peak_rss_raw": 112623616,
+        "peak_rss_unit": "bytes on macOS, KiB on Linux",
+        "requests": 1591,
+        "total_seconds": 24.49273491592612
+      },
+      "refined": {
+        "count": {
+          "groups": [
+            "3:local",
+            "4:remote",
+            "7:local",
+            "8:remote"
+          ],
+          "lower": 3,
+          "mask": 4457536,
+          "master": {
+            "cuts": 10,
+            "mask": 525344,
+            "states": 47,
+            "status": "OPTIMAL",
+            "value": 3
+          },
+          "status": "BOUNDED",
+          "upper": 4
+        },
+        "workload": {
+          "groups": [
+            "3:local",
+            "4:remote",
+            "7:local",
+            "8:remote"
+          ],
+          "lower": 13,
+          "mask": 4457536,
+          "master": {
+            "cuts": 10,
+            "mask": 525344,
+            "states": 47,
+            "status": "OPTIMAL",
+            "value": 13
+          },
+          "status": "BOUNDED",
+          "upper": 14
+        }
+      },
+      "refined_greedy": [
+        {
+          "count": 4,
+          "index": 0,
+          "mask": 9568512,
+          "workload": 20
+        },
+        {
+          "count": 5,
+          "index": 1,
+          "mask": 328721,
+          "workload": 18
+        },
+        {
+          "count": 4,
+          "index": 2,
+          "mask": 8915008,
+          "workload": 17
+        },
+        {
+          "count": 4,
+          "index": 3,
+          "mask": 9439296,
+          "workload": 18
+        },
+        {
+          "count": 5,
+          "index": 4,
+          "mask": 1050892,
+          "workload": 23
+        },
+        {
+          "count": 4,
+          "index": 5,
+          "mask": 8915200,
+          "workload": 19
+        },
+        {
+          "count": 6,
+          "index": 6,
+          "mask": 6897792,
+          "workload": 24
+        },
+        {
+          "count": 4,
+          "index": 7,
+          "mask": 5374208,
+          "workload": 19
+        }
+      ],
+      "refined_timing": {
+        "COLLISION": 23,
+        "SEPARATED": 842,
+        "UNKNOWN": 70,
+        "calls": 935,
+        "nodes": 142405,
+        "oracle_us": 30849448,
+        "peak_rss_raw": 215072768,
+        "proposals": 729,
+        "total_seconds": 31.643094290979207
+      }
+    }
+  },
+  "comparison": {
+    "generic_1": {
+      "SEPARATED": 20,
+      "UNKNOWN": 12,
+      "nodes": 32
+    },
+    "generic_2047": {
+      "SEPARATED": 30,
+      "UNKNOWN": 2,
+      "nodes": 4518
+    },
+    "monotone_1": {
+      "SEPARATED": 30,
+      "UNKNOWN": 2,
+      "nodes": 32
+    },
+    "monotone_2047": {
+      "SEPARATED": 32,
+      "nodes": 2120
+    }
+  },
+  "greedy": {
+    "strict_improvement": 25,
+    "tie": 23
+  },
+  "human_review": false,
+  "legacy_schur_point_checks": 398,
+  "novelty_proven": false,
+  "physical_validation": false,
+  "proof_counts": {
+    "B": 184781,
+    "COLLISION": 56,
+    "R": 1435,
+    "S": 135671,
+    "SEPARATED": 2106,
+    "U": 49733,
+    "UNKNOWN": 188,
+    "cuts": 59,
+    "designs": 775,
+    "receipts": 2350
+  },
+  "protocol_commits": [
+    "44b391c",
+    "1f5b21f",
+    "b3cbb16"
+  ],
+  "regression": {
+    "excluded_unrelated_untracked_stage11_test": true,
+    "failures": 0,
+    "modules": 92,
+    "passed": 942,
+    "stage43_new_tests": 20
+  },
+  "scope": "synthetic compliant-fixture finite design; no physical qualification"
+}

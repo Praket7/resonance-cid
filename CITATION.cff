@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please cite the exact release commit and the accompanying research manuscript.
+title: RESONANCE-CID
+type: software
+authors:
+  - family-names: Gauri
+    given-names: Praket
+repository-code: https://github.com/Praket7/resonance-cid
+version: 0.1.0
+date-released: 2026-12-10

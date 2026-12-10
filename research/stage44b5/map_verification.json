@@ -1,0 +1,6 @@
+{
+  "episodes": 432,
+  "metric_rows": 7995,
+  "paired_point_differences": 3744,
+  "scope": "decision counts, support validity, Wilson bounds, selective screens, paired estimates and interval range/flags; not independent bootstrap resampling"
+}

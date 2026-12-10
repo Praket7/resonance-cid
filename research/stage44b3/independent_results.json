@@ -1,0 +1,48 @@
+{
+  "records": 517,
+  "statuses": {
+    "COLLISION": 321,
+    "SEPARATED": 196
+  },
+  "benchmark_counts": {
+    "independent": {
+      "SEPARATED": 2,
+      "COLLISION": 52,
+      "UNKNOWN": 0
+    },
+    "common": {
+      "SEPARATED": 16,
+      "COLLISION": 38,
+      "UNKNOWN": 0
+    },
+    "opposing": {
+      "SEPARATED": 16,
+      "COLLISION": 38,
+      "UNKNOWN": 0
+    },
+    "calibration": {
+      "SEPARATED": 16,
+      "COLLISION": 38,
+      "UNKNOWN": 0
+    },
+    "perfect": {
+      "SEPARATED": 27,
+      "COLLISION": 27,
+      "UNKNOWN": 0
+    }
+  },
+  "nesting_checks": 1761,
+  "design_status": {
+    "IMPOSSIBLE": 6,
+    "OPTIMAL": 24
+  },
+  "enumerated_masks": 13440,
+  "cut_references": 491,
+  "upper_references": 72,
+  "fe_cache": {
+    "hits": 1898,
+    "misses": 536,
+    "maxsize": null,
+    "currsize": 536
+  }
+}

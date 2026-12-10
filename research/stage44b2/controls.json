@@ -1,0 +1,100 @@
+{
+  "vertex_crosschecks": 546,
+  "interior_crosschecks": 384,
+  "signed_direction_checks": 384,
+  "homogeneous_closed_form": 9,
+  "fixed_limit_checks": 36,
+  "pinned": [
+    {
+      "n": 2,
+      "P": 100,
+      "M": 0,
+      "rigid_mode_work": "80000",
+      "outcome": "inconsistent"
+    },
+    {
+      "n": 2,
+      "P": 0,
+      "M": 40000,
+      "rigid_mode_work": "40000",
+      "outcome": "inconsistent"
+    },
+    {
+      "n": 2,
+      "P": 100,
+      "M": -80000,
+      "rigid_mode_work": "0",
+      "outcome": "nonunique"
+    },
+    {
+      "n": 3,
+      "P": 100,
+      "M": 0,
+      "rigid_mode_work": "120000",
+      "outcome": "inconsistent"
+    },
+    {
+      "n": 3,
+      "P": 0,
+      "M": 40000,
+      "rigid_mode_work": "40000",
+      "outcome": "inconsistent"
+    },
+    {
+      "n": 3,
+      "P": 100,
+      "M": -120000,
+      "rigid_mode_work": "0",
+      "outcome": "nonunique"
+    },
+    {
+      "n": 4,
+      "P": 100,
+      "M": 0,
+      "rigid_mode_work": "160000",
+      "outcome": "inconsistent"
+    },
+    {
+      "n": 4,
+      "P": 0,
+      "M": 40000,
+      "rigid_mode_work": "40000",
+      "outcome": "inconsistent"
+    },
+    {
+      "n": 4,
+      "P": 100,
+      "M": -160000,
+      "rigid_mode_work": "0",
+      "outcome": "nonunique"
+    }
+  ],
+  "exact_compensation": {
+    "n": 2,
+    "site": 1,
+    "regime": "broad",
+    "healthy": [
+      "1/1000",
+      "1/50000000",
+      "1",
+      "0"
+    ],
+    "damaged": [
+      "47/63000",
+      "1/50000000",
+      "1",
+      "1/4"
+    ],
+    "tip_reading": "7019/3150",
+    "translation_compliance_difference": "-2/7875"
+  },
+  "fixed_model_misspecification": {
+    "actual_healthy_root_reading": "101/1000",
+    "fixed_admitted_interval": [
+      "-1/500",
+      "1/250"
+    ],
+    "gap": "97/1000"
+  },
+  "asymmetric_equality_reading": "1/250"
+}

@@ -1,0 +1,8 @@
+{
+  "topology": "two_bay",
+  "acquisitions": 104,
+  "finite_method_decision_checks": 520,
+  "exact_grid_point_checks": 125,
+  "boundary_exact_checks": 8,
+  "grid_size": 2000
+}

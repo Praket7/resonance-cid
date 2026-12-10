@@ -1,0 +1,100 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{walter90}
+E.~Walter, H.~Piet-Lahanier, {Estimation of parameter bounds from bounded-error
+  data: a survey}, Mathematics and Computers in Simulation (1990).
+\newblock \href {https://doi.org/10.1016/0378-4754(90)90002-z}
+  {\path{doi:10.1016/0378-4754(90)90002-z}}.
+
+\bibitem{goulet13}
+J.-A. Goulet, I.~F. Smith, {Structural identification with systematic errors
+  and unknown uncertainty dependencies}, Computers \& Structures (2013).
+\newblock \href {https://doi.org/10.1016/j.compstruc.2013.07.009}
+  {\path{doi:10.1016/j.compstruc.2013.07.009}}.
+
+\bibitem{scott14}
+J.~K. Scott, R.~Findeisen, R.~D. Braatz, D.~M. Raimondo, {Input design for
+  guaranteed fault diagnosis using zonotopes}, Automatica (2014).
+\newblock \href {https://doi.org/10.1016/j.automatica.2014.03.016}
+  {\path{doi:10.1016/j.automatica.2014.03.016}}.
+
+\bibitem{nonlinear13}
+S.~Streif, D.~Hast, R.~D. Braatz, R.~Findeisen, {Certifying Robustness of
+  Separating Inputs and Outputs in Active Fault Diagnosis for Uncertain
+  Nonlinear Systems}, IFAC Proceedings Volumes (2013).
+\newblock \href {https://doi.org/10.3182/20131218-3-in-2045.00157}
+  {\path{doi:10.3182/20131218-3-in-2045.00157}}.
+
+\bibitem{bertola21}
+N.~J. Bertola, S.~G.~S. Pai, I.~F.~C. Smith, {A methodology to design
+  measurement systems when multiple model classes are plausible}, Journal of
+  Civil Structural Health Monitoring (2021).
+\newblock \href {https://doi.org/10.1007/s13349-020-00454-9}
+  {\path{doi:10.1007/s13349-020-00454-9}}.
+
+\bibitem{bertola17}
+N.~Bertola, M.~Papadopoulou, D.~Vernay, I.~Smith, {Optimal Multi-Type Sensor
+  Placement for Structural Identification by Static-Load Testing}, Sensors
+  (2017).
+\newblock \href {https://doi.org/10.3390/s17122904}
+  {\path{doi:10.3390/s17122904}}.
+
+\bibitem{jung18}
+D.~Jung, Y.~Dong, E.~Frisk, M.~Krysander, G.~Biswas, {Sensor selection for
+  fault diagnosis in uncertain systems}, International Journal of Control
+  (2018).
+\newblock \href {https://doi.org/10.1080/00207179.2018.1484171}
+  {\path{doi:10.1080/00207179.2018.1484171}}.
+
+\bibitem{optimal20}
+U.~Awasthi, K.~A. Palmer, G.~M. Bollas, {Optimal test and sensor selection for
+  active fault diagnosis using integer programming}, Journal of Process Control
+  (2020).
+\newblock \href {https://doi.org/10.1016/j.jprocont.2020.06.007}
+  {\path{doi:10.1016/j.jprocont.2020.06.007}}.
+
+\bibitem{water16}
+L.~S. Perelman, W.~Abbas, X.~Koutsoukos, S.~Amin, {Sensor placement for fault
+  location identification in water networks: A minimum test cover approach},
+  Automatica (2016).
+\newblock \href {https://doi.org/10.1016/j.automatica.2016.06.005}
+  {\path{doi:10.1016/j.automatica.2016.06.005}}.
+
+\bibitem{injectivity08}
+S.~Lagrange, N.~Delanoue, L.~Jaulin, {Injectivity analysis using interval
+  analysis: Application to structural identifiability}, Automatica (2008).
+\newblock \href {https://doi.org/10.1016/j.automatica.2008.04.018}
+  {\path{doi:10.1016/j.automatica.2008.04.018}}.
+
+\bibitem{joubert18}
+D.~Joubert, J.~D. Stigter, J.~Molenaar, {Determining minimal output sets that
+  ensure structural identifiability}, PLOS ONE (2018).
+\newblock \href {https://doi.org/10.1371/journal.pone.0207334}
+  {\path{doi:10.1371/journal.pone.0207334}}.
+
+\bibitem{ihs11}
+K.~Chandrasekaran, R.~Karp, E.~Moreno-Centeno, S.~Vempala, {Algorithms for
+  Implicit Hitting Set Problems}, in: Proceedings of the Twenty-Second Annual
+  ACM-SIAM Symposium on Discrete Algorithms, 2011.
+\newblock \href {https://doi.org/10.1137/1.9781611973082.48}
+  {\path{doi:10.1137/1.9781611973082.48}}.
+
+\bibitem{ihs13}
+E.~Moreno-Centeno, R.~M. Karp, {The Implicit Hitting Set Approach to Solve
+  Combinatorial Optimization Problems with an Application to Multigenome
+  Alignment}, Operations Research (2013).
+\newblock \href {https://doi.org/10.1287/opre.1120.1139}
+  {\path{doi:10.1287/opre.1120.1139}}.
+
+\bibitem{rump10}
+S.~M. Rump, {Verification methods: Rigorous results using floating-point
+  arithmetic}, Acta Numerica (2010).
+\newblock \href {https://doi.org/10.1017/s096249291000005x}
+  {\path{doi:10.1017/s096249291000005x}}.
+
+\end{thebibliography}

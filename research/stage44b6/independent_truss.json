@@ -1,0 +1,32 @@
+{
+  "topology": "truss",
+  "pair": {
+    "receipts": 123,
+    "statuses": {
+      "COLLISION": 34,
+      "UNKNOWN": 77,
+      "SEPARATED": 12
+    },
+    "benchmark": {
+      "COLLISION": 8,
+      "UNKNOWN": 24,
+      "SEPARATED": 4
+    },
+    "cuts": 53,
+    "design_objectives": 4,
+    "enumerated_masks": 1024
+  },
+  "episodes": 48,
+  "observation_receipts": {
+    "COLLISION": 144,
+    "SEPARATED": 239,
+    "UNKNOWN": 33
+  },
+  "inside_support_acquisitions": 102,
+  "fe_cache": {
+    "hits": 186,
+    "misses": 256,
+    "maxsize": 32768,
+    "currsize": 256
+  }
+}

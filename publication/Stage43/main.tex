@@ -1,0 +1,273 @@
+\documentclass[final,3p]{elsarticle}
+\usepackage{amsmath,amssymb,booktabs,tabularx,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Hc}{\mathcal H}
+\newcommand{\Dc}{\mathcal D}
+\newcommand{\Yc}{\mathcal Y}
+\newcommand{\R}{\mathbb R}
+\newcommand{\abs}[1]{\left|#1\right|}
+\journal{Pre-submission research draft}
+\begin{document}
+\begin{frontmatter}
+\title{Certified grouped reaction-measurement design for structural discrimination under bounded fixture uncertainty}
+\author{RESONANCE-CID research project}
+\address{Author names and affiliations subject to author verification before submission}
+\begin{abstract}
+A modification of a structure may be indistinguishable from a change of its measurement fixture. We develop a proof-producing computational workflow for a finite catalog of controlled displacement and reaction-measurement packages. A positive checked separation of two admitted response sets certifies discrimination, whereas an original-model collision demonstrates ambiguity and generates a necessary design cut. We specialize exact rational nonlinear condensation to a compliant-fixture spring assembly, derive structure-aware force and noisy force-ratio enclosures, and combine the resulting bounded oracle with an exact finite hitting-set master. In frozen three-, five- and eight-port virtual experiments, an initial monotone enclosure certifies one global package-count and one workload optimum and valid bounds for the larger catalogs. A documented post-frozen ratio refinement certifies global optima of one package (workload five) and two packages (workload eight) for the three- and five-port cases, respectively. The eight-port solution has four packages and workload 14, with verified lower bounds of three and 13. Under a common 2,047-node budget on 32 frozen pair queries, the structure-aware force enclosure certifies 32 separations versus 30 for dependency-blind interval arithmetic. A separate rational equilibrium verifier checks 2,350 pair receipts, all reported design bounds and a compensated-fixture collision. The result is a computational method conditional on stated mechanical and error contracts, not a validated field-damage classifier or a general optimal sensor-placement theorem.
+\end{abstract}
+\begin{keyword}
+bounded uncertainty \sep structural identification \sep static condensation \sep verified numerics \sep finite experiment design \sep fixture compliance
+\end{keyword}
+\end{frontmatter}
+
+\section{Introduction}
+Controlled structural measurements are often interpreted through a nominal model, although changes in stiffness, supports, actuation or fixture compliance may produce similar observed reactions. A plausible explanation found by an optimizer is not necessarily unique; a numerical failure to find a competing explanation is not a proof that none exists. We study the more restricted question of whether every admitted healthy response can be distinguished from every admitted modified response with an explicitly bounded measurement contract.
+
+Set-membership identification and model falsification have a long history \cite{walter90,goulet13}. Guaranteed diagnosis under bounded uncertainty has been studied using zonotopes and separating inputs \cite{scott14}. In particularly close prior work, Streif et al.\ \cite{nonlinear13} certify robustness of separating inputs and outputs for uncertain nonlinear systems and develop a greedy output-selection procedure (their Theorem 1 and Algorithm 1). We do not claim priority for robust nonlinear diagnosis or cost-conscious output selection. Structural measurement design under multiple plausible model classes \cite{bertola21,bertola17}, uncertainty-aware sensor selection \cite{jung18}, integer-programming experiment design \cite{optimal20}, and minimum test-cover placement \cite{water16} establish further relevant precedents.
+
+Our target is not parameter injectivity \cite{injectivity08,joubert18}: several admissible parameter vectors may describe one class without impeding binary discrimination. Nor is the generic implicit hitting-set method new \cite{ihs11,ihs13}. The computational specialization examined here combines a mechanical original-model witness oracle, verified nonlinear force and ratio enclosures, grouped reaction-measurement cuts and matching finite lower and upper cost bounds. The most direct comparison with \cite{nonlinear13} is between greedy deletion and finite cost certification using the \emph{same} oracle; we do not reproduce their entire nonlinear relaxation algorithm.
+
+\begin{table}[htbp]
+\caption{Claim boundaries and principal precedents.}
+\label{tab:prior}
+\small
+\begin{tabularx}{\linewidth}{@{}p{.28\linewidth}X@{}}
+\toprule
+Prior method & Distinction investigated here\\
+\midrule
+Set membership, model falsification \cite{walter90,goulet13} & Exact collision and separation witnesses under a specified independent-coordinate error contract; no claim of general identification priority.\\
+Nonlinear separating outputs \cite{nonlinear13}; zonotopic input design \cite{scott14} & Original-model collision cuts and globally checked finite package costs or gaps, rather than claiming a new general separation theorem.\\
+Structural measurement design \cite{bertola17,bertola21}; sensor selection \cite{jung18,optimal20,water16} & Controlled reactions with compliant fixtures, independent bounded error and worst-case class disjointness, not entropy or statistical distinguishability.\\
+Injectivity and output sets \cite{injectivity08,joubert18} & Binary class discrimination, not unique parameter recovery.\\
+Verified linear algebra \cite{rump10}; implicit hitting sets \cite{ihs11,ihs13} & Established proof ingredients; specialized nonlinear mechanical oracle and audit trail.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Response contracts and certificates}
+Let \(\Hc,\Dc_j\) be nonempty compact parameter sets and \(f_H,f_j\) continuous noiseless maps to \(\R^m\), with error boxes \(E_H,E_j\). The errors are deterministic, independently admissible by coordinate, not a claim of stochastic independence. Define
+\begin{equation}
+\Yc_H=f_H(\Hc)+E_H,\qquad
+\Yc_j=f_j(\Dc_j)+E_j .
+\label{eq:sets}
+\end{equation}
+For a row subset \(J\), let \(P_J\) be coordinate projection. A uniformly correct binary rule on the admitted union exists exactly when
+\begin{equation}
+P_J\Yc_H\cap P_J\Yc_j=\varnothing \quad \text{for all }j.
+\label{eq:disj}
+\end{equation}
+Indeed, a shared observation cannot be assigned both labels. Conversely, disjoint sets admit the membership rule, with arbitrary behavior outside the union. The projected sets are compact by continuity, so a disjoint pair has strictly positive distance. This does not establish a rule for observations outside the admitted contract.
+
+For a candidate pair \(h,d\), radii \(e_{H,i},e_{j,i}\geq0\), define the differing-row set
+\begin{equation}
+C(h,d)=\{i:\abs{f_{H,i}(h)-f_{j,i}(d)}>e_{H,i}+e_{j,i}\}.
+\label{eq:cut}
+\end{equation}
+When \(J\cap C=\varnothing\), the closed reading intervals intersect in each selected coordinate. A common vector can be obtained by choosing the maximum of the two lower endpoints coordinatewise; thus an actual original-model pair proves a collision. For equal radii the midpoint is also valid. Conversely, any original-model collision is a pair with no differing selected row. Equality at the error threshold counts as overlap. No such conclusion is drawn merely from intersection of outer bounds.
+
+For context, the earlier affine contract \(f_H=c_H+G_Hz_H,\ f_j=c_j+G_jz_j\), with normalized box coordinates, admits an exact LP distance. Write \(b=c_j-c_H\), \(A=[G_H,-G_j]\), \(e=e_H+e_j\), and positive scale \(s_i\). Then
+\begin{align}
+\delta&=\min_{\|z\|_\infty\leq1}\max_i
+  \frac{\max(0,\abs{b_i-(Az)_i}-e_i)}{s_i},\\
+&=\max_{\sum_i s_i|w_i|\leq1}
+ \left(w^\top b-\sum_k|w^\top A_k|-\sum_i e_i|w_i|\right).
+\end{align}
+The first expression follows by coordinatewise minimization over the error box, and the second by convex minimax (or LP strong duality). A checked primal upper bound zero gives a collision; a checked dual lower bound strictly positive gives separation. This standard duality identity supports the earlier affine benchmarks, not the nonlinear optimality claim in this paper.
+
+\section{A virtual compliant-fixture test}
+\label{sec:mechanics}
+Consider \(n\) actuator stages \(q_i\), \(n\) attachment displacements \(x_i\) and an unobserved hub \(z\). Fixture springs of stiffness \(f_i>0\) connect \(q_i\) to \(x_i\), structural branches \(k_i>0\) connect \(x_i\) to \(z\), and a spring \(g>0\) grounds the hub. All displacements are in mm and stiffnesses in N/mm. The small-displacement elastic energy is
+\begin{equation}
+\Phi(q,x,z)=\frac12\sum_{i=1}^n
+  \{f_i(q_i-x_i)^2+k_i(x_i-z)^2\}+\frac12gz^2 .
+\label{eq:energy}
+\end{equation}
+For prescribed \(q\), hidden equilibrium is the unique minimizer because the hidden Hessian is positive definite. No load is applied to the hidden coordinates. A reaction measurement is \(r_i=f_i(q_i-x_i)\) in N. Positive finite fixture stiffness explicitly distinguishes the actuator stage from the physical attachment. The experimental idealization is an exact displacement command upstream of the fixture; it is not a servo calibration.
+
+Stationarity with respect to \(x_i\) gives
+\[
+ x_i=\frac{f_iq_i+k_iz}{f_i+k_i},\qquad
+ a_i=\frac{k_if_i}{k_i+f_i}.
+\]
+Stationarity in \(z\) yields \(z=\sum_i a_iq_i/T\), where \(T=g+\sum_i a_i\). Substitution gives the condensed map
+\begin{equation}
+ r=S q,\qquad S=\operatorname{diag}(a)-\frac{aa^\top}{T}.
+\label{eq:schur}
+\end{equation}
+The rational parameter-to-response map is nonlinear although the displacement mechanics is linear. In a general stiffness matrix \(K=\left[\begin{smallmatrix}A&B^\top\\B&C\end{smallmatrix}\right]\) with invertible hidden block, the same condensation is \(S=A-B^\top C^{-1}B\). At a reference inverse \(R\), define \(L=[I;-RB_c]\) and \(V=(KL)_{\rm hidden}\). The exact residual identity \(S=L^\top KL-V^\top C^{-1}V\) follows by expansion. A verified nonnegative bound \(U\geq|I-RC|\), with \(\|U\|_\infty<1\), implies
+\[
+ |C^{-1}V|\leq (I-U)^{-1}|RV|.
+\]
+This is established verified linear algebra \cite{rump10}. We cross-check the specialized map with that existing full-matrix enclosure rather than infer agreement from approximate eigenvalues.
+
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(105,44)
+\put(8,34){\framebox(17,6){$q_1$}}
+\put(44,34){\framebox(17,6){$q_2$}}
+\put(80,34){\framebox(17,6){$q_n$}}
+\put(16.5,34){\line(0,-1){8}}\put(52.5,34){\line(0,-1){8}}\put(88.5,34){\line(0,-1){8}}
+\put(18,28){\makebox(0,0)[l]{$f_1$}}\put(54,28){\makebox(0,0)[l]{$f_2$}}\put(90,28){\makebox(0,0)[l]{$f_n$}}
+\put(16.5,25){\circle*{2}}\put(52.5,25){\circle*{2}}\put(88.5,25){\circle*{2}}
+\put(18,23){\makebox(0,0)[l]{$x_1$}}\put(54,23){\makebox(0,0)[l]{$x_2$}}\put(90,23){\makebox(0,0)[l]{$x_n$}}
+\put(16.5,25){\line(3,-1){36}}\put(52.5,25){\line(0,-1){12}}\put(88.5,25){\line(-3,-1){36}}
+\put(30,16){\makebox(0,0){$k_1$}}\put(55,19){\makebox(0,0)[l]{$k_2$}}\put(75,16){\makebox(0,0){$k_n$}}
+\put(52.5,13){\circle*{2}}\put(55,12){\makebox(0,0)[l]{$z$}}
+\put(52.5,13){\line(0,-1){9}}\put(55,8){\makebox(0,0)[l]{$g$}}
+\put(46,4){\rule{13mm}{.5pt}}\put(46,2){\rule{13mm}{.3pt}}
+\put(71,35){\makebox(0,0){$\cdots$}}
+\end{picture}
+\caption{Virtual mechanical contract. Stage displacements are prescribed; attachment and hub coordinates are hidden. Lines denote spring connections, not a physical instrument drawing.}
+\label{fig:fixture}
+\end{figure}
+
+\subsection{Declared uncertainty and acquisition catalog}
+For \(i=0,\dots,n-1\), nominal values are
+\[
+ k_i^0=100+10(i\bmod4),\quad
+ f_i^0=500+50(i\bmod3),\quad
+ g^0=80+10n.
+\]
+Let \(t,u,v,w\in[-1,1]\). In the healthy class,
+\[
+ k_i=k_i^0(1+0.03t),\quad f_i=f_i^0(1+0.10u),\quad
+ g=g^0(1+0.05v).
+\]
+For modified class \(j\) only, replace \(k_j\) by \(k_j(31-w)/40\), a multiplicative loss of 20--25\%. Common nuisance variables are shared among coordinates within each hypothesis but the two hypotheses may take different values. The target is healthy versus any of these \(n\) single-branch modifications; localization among modified classes, ground loss, other structures, changing excitation and arbitrary damage are outside this contract.
+
+For stage \(i\), prescribe \(q_i=1/5\) mm, other stages zero. We stipulate \(\pm0.10\) N per reading: \(\pm0.06\) N instrument allowance plus \(\pm0.04\) N model-discrepancy allowance. These are explicit assumed bounds, not experimentally calibrated tolerances. The candidate packages are local reaction \(r_i\), the two next cyclic remote reactions, or their bank of three readings, with workloads 3, 4 and 5 (two units actuation plus one per acquired reaction). Package count and workload are optimized separately. Neither is a count of installed sensors, dollars or time in an actual laboratory. Reciprocity permits duplicate noiseless force coordinates from distinct actuations to be collapsed only because every duplicate has the same independent error interval. The package itself retains its cost and acquisition definition.
+
+\section{Verified nonlinear enclosure}
+For each latent subbox, the monotonic harmonic combination gives \(a_i\in[\underline a_i,\overline a_i]\); the damage coordinate enters its own branch with reversed monotonicity. Write \(B_i=g+\sum_{k\ne i}a_k\). Since \(S_{ii}=a_iB_i/(a_i+B_i)\) increases in each positive argument, evaluating its low and high corners yields an inclusion interval. For \(i\ne j\), write \(B_{ij}=g+\sum_{k\ne i,j}a_k\). Then
+\[
+ -S_{ij}=\frac{a_i a_j}{a_i+a_j+B_{ij}}
+\]
+increases in \(a_i,a_j\) and decreases in \(B_{ij}\). These signs follow by differentiation on the positive orthant. Evaluating the corresponding mixed corners gives the exact marginal enclosure on the relaxed independent effective-rate box. It may be conservative for the actual correlated parameter box. All force intervals are multiplied by \(1/5\) mm. A competing dependency-blind rigorous enclosure evaluates \(\operatorname{diag}(a)-aa^\top/T\) by standard interval products and quotients. Both methods use exact rationals and identical splitting and error conventions.
+
+\subsection{Post-frozen force-ratio refinement}
+The second computational pass leaves the models, uncertainty, costs and catalogs fixed. For off-diagonal force magnitudes the factor \(1/(5T)\) cancels in their ratio. For example,
+\[
+ \frac{|r_{ij}|}{|r_{ik}|}=\frac{a_j}{a_k}.
+\]
+For fixed loss factors, the ratio of two effective rates is a positive constant times a linear-fractional function of the common structural-to-fixture multiplier ratio. Its extrema on a positive rectangle occur at corners. The loss variable affects just one rate monotonically, so adding both loss endpoints is sufficient. Other off-diagonal ratios can be bounded by products of two such rate-ratio intervals, intersecting the two admissible pairings. Diagonal/off-diagonal ratios additionally involve \(B_i/a_j=g/a_j+\sum_{k\ne i}a_k/a_j\); use positive interval sums and products. Diagonal/diagonal ratios use independent bounds on \(B_i/B_j\). These are enclosures, not exact extrema of all combinations.
+
+Suppose two sign-adjusted true force magnitudes are \(X,Y>0\), \(X/Y\in[\ell,u]\), \(Y\geq y_0>e\), \(X>e\), and \(\ell y_0>e\), with bounded signed errors \(|\eta_X|,|\eta_Y|\leq e\). Then
+\begin{equation}
+ \frac{X+\eta_X}{Y+\eta_Y}
+ \in\left[\frac{\ell y_0-e}{y_0+e},
+           \frac{u y_0+e}{y_0-e}\right].
+\label{eq:noisy}
+\end{equation}
+The inequalities follow by monotonicity in the errors and in \(Y\) of the two bounding fractions. If any positivity test fails, the ratio certificate is not used. If the noisy ratio intervals of the two hypotheses are disjoint, a common original observed vector is impossible. This argument uses the same individual force readings and their declared error boxes; the ratio is derived from them, not a free additional measurement.
+
+\subsection{Three-valued proof oracle}
+For each healthy--modified pair the oracle tests selected force intervals after accounting for both error radii, then optionally tests ratios. When a strict gap exists it records the row or ratio and rational gap. Otherwise, an exact admissible point pair with overlapping intervals yields a collision. The refinement uses numerical minimax proposals only to locate points; rational evaluation of the original mechanical equations must accept the resulting point. An unsuccessful proposal proves nothing. Recursively split the longest normalized coordinate interval, retaining both children and checking complete coverage. Return SEPARATED only when every leaf is a strict verified separator; return COLLISION only with an original-model point witness; return UNKNOWN on an unresolved cover or exhausted budget. No-data contracts and correlated errors require separate treatment.
+
+\section{Grouped finite design}
+Let \(J_g\) denote the force coordinates measured by acquisition package \(g\in G\), with fixed independent-coordinate errors and positive integer workload \(c_g\). For each actual pair \((h,d)\), the corresponding group cut is
+\[
+ D(h,d)=\{g:J_g\cap C(h,d)\ne\varnothing\}.
+\]
+A necessary constraint for every feasible design is
+\begin{equation}
+ \sum_{g\in D(h,d)}z_g\geq1,\quad z_g\in\{0,1\}.
+\label{eq:groupcut}
+\end{equation}
+To prove necessity, a design that misses the cut selects no differing coordinate, so the point pair admits a common observation by \eqref{eq:cut}. Conversely, if a design intersects every actual pair's cut, every healthy--modified pair has a selected strict coordinate difference and the projected response sets cannot overlap. This equivalence assumes a fixed union-of-rows contract; selection-dependent error or coupled measurement errors invalidates the argument. An empty cut proves full-catalog impossibility.
+
+The implicit hitting-set master solves the finite cut relaxation with exact integer recursion (either \(\sum z_g\) or \(\sum c_gz_g\)). Any verified feasible design supplies an upper bound. The master relaxation supplies a lower bound because its cuts come exclusively from actual witnesses. A matching bound is a global finite-catalog optimum. If the oracle returns UNKNOWN the candidate is not excluded from the lower-bound relaxation. In the refinement, a floating-point MILP may propose unexamined designs, but its status, objective gap and tolerances are not used as proof. An independent verifier exhaustively enumerates the subsets needed to check the lower bound and reconstructs the certified upper design. There are finitely many possible cuts, but incomplete nonlinear oracle termination is not guaranteed. A nonzero remaining gap is a valid outcome.
+
+\begin{center}
+\fbox{\begin{minipage}{.94\linewidth}\small
+\textbf{Proof-producing acquisition design}\\
+1. Construct the fixed physical model, groups and bounds; evaluate the full catalog.\\
+2. Seed necessary cuts from exact admissible grid pairs; solve the integer cut master.\\
+3. For each proposed design, apply the bounded pair oracle to every modified class.\\
+4. If a collision is certified, add its actual-pair cut. If every class is separated, update the upper bound.\\
+5. If a pair is unresolved, keep its design in the lower-bound relaxation. Explore other candidates within the declared budget.\\
+6. Report independently checked lower and upper bounds, or a full-catalog collision.
+\end{minipage}}
+\end{center}
+
+\section{Computational protocol and comparisons}
+Three synthetic assemblies with \(n=3,5,8\) and 9, 15, 24 packages respectively were declared before execution (protocol commit \texttt{44b391c}; limits commit \texttt{1f5b21f}). A \(3^3\)-point healthy grid and \(3^4\)-point modified grid per class generate actual-pair cuts (6,561; 10,935; 17,496 pairs). Each force-only comparison has the same 2,047-node, depth-20 bound, rational threshold \(1/5\) N between point forces, and splitting strategy. The root-only control has one node; the zero-budget control deliberately returns UNKNOWN. The exact master has a 200,000-state budget and 100 iterations. Eight deletion orders are fixed: ascending, descending and six seeded permutations. A deletion is accepted only when the same oracle certifies every modified class.
+
+The post-frozen refinement is explicitly exploratory (protocol commit \texttt{b3cbb16}), not a new blind experimental cohort. It reuses the original evidence and adds the ratio and original-point proposal machinery. Numerical proposals use three deterministic starts, up to 200 SLSQP iterations each, and rational rounding before exact checking. The search explores at most 30 proposed designs per objective. A failed minimization or exhausted search cannot prove separation or infeasibility. No external measured data or classifier tuning is involved.
+
+\section{Results}
+\subsection{Certified cost intervals}
+Table \ref{tab:bounds} gives both frozen and refined bounds. The three-port case uses one bank package, actuating stage 1 and reading its own and both remote reactions. The five-port refinement uses remote packages at stages 1 and 3; all five damage classes are excluded by root noisy-ratio certificates. The eight-port refined design uses local packages at stages 3 and 7 and remote packages at stages 4 and 8. The lower bounds remain three packages and workload 13; we have not established global optimality at this size.
+
+\begin{table}[htbp]
+\caption{Verified finite-catalog bounds. Singleton intervals are exact optima; wider intervals are unresolved optimization gaps.}
+\label{tab:bounds}
+\small
+\begin{tabularx}{\linewidth}{@{}rrXXXX@{}}
+\toprule
+Ports & Groups & Frozen count & Refined count & Frozen workload & Refined workload\\
+\midrule
+3 & 9 & 1 & 1 & 5 & 5\\
+5 & 15 & 2--5 & 2 & 8--15 & 8\\
+8 & 24 & 3--8 & 3--4 & 13--24 & 13--14\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The 3-port verifier checks all 512 masks against actual witness cuts and certified feasible supersets: 10 cut-excluded, 452 feasible by supersets, and 50 unclassified. This is exhaustive finite-mask classification by the available evidence, not explicit nonlinear evaluation of all 512 designs. It suffices for the certified optima. At the eight-port workload upper bound, 4,019 subsets of cost at most 14 are checked, with 22 hitting all retained cuts. For package count, 12,951 subsets of size at most four are checked, with 750 hitting all retained cuts. The exact bound remains valid notwithstanding unresolved designs.
+
+\subsection{Common-oracle greedy comparison}
+Table \ref{tab:greedy} summarizes the eight refined deletion runs. For the eight-port case, the best greedy package count ties our four-package feasible design, whereas its best workload is 17 versus 14. For the three- and five-port cases, the best greedy order also attains the global optimum. Across 48 size--order--objective comparisons, the certified feasible design is strictly cheaper on 25 and ties on 23. These are dependent finite computational comparisons, not trials or statistical estimates. The greedy method is a common-oracle deletion control inspired by \cite{nonlinear13}, not a reproduction of that paper's relaxation or an assertion of general superiority. The contribution is the checked lower bound even when greedy happens to attain the optimum.
+
+\begin{table}[htbp]
+\caption{Refined same-oracle deletion controls (eight fixed orders per size).}
+\label{tab:greedy}
+\small
+\begin{tabularx}{\linewidth}{@{}rXXXX@{}}
+\toprule
+Ports & Greedy count range & Certified count upper & Greedy workload range & Certified workload upper\\
+\midrule
+3 & 1--2 & 1 & 5--7 & 5\\
+5 & 2--3 & 2 & 8--11 & 8\\
+8 & 4--6 & 4 & 17--24 & 14\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Enclosure effectiveness and resource accounting}
+The frozen comparison evaluates 32 matched healthy--modified pair queries: full catalog and the frozen selected design at each size. The structure-aware force-only enclosure certifies 30 at the root, versus 20 by dependency-blind interval arithmetic. Under the equal 2,047-node limit, it certifies all 32, versus 30 for the control, which abstains on two three-port selected-design queries. Total visited nodes are 2,120 versus 4,518 across these queries; neither control produces a collision on this separated query set. This comparison isolates enclosure tightness within the declared model, not general performance of all interval algorithms.
+
+\begin{table}[htbp]
+\caption{Frozen matched enclosure comparison, all 32 queries; remaining queries are UNKNOWN.}
+\label{tab:interval}
+\small
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+Method & Root separated & Adaptive separated & Adaptive nodes\\
+\midrule
+Dependency-blind interval &20&30&4518\\
+Structure-aware force interval &30&32&2120\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Recorded wall times, peak process memory, oracle calls and nodes are retained per size and pass. The frozen runs took approximately 1.00, 5.45 and 24.49 seconds on the recorded Mac; the refined runs took 0.28, 0.11 and 31.64 seconds and reused existing receipts. Peak RSS values were approximately 34, 63, 113 MB and 92, 127, 215 MB respectively (decimal MB). The runs have different search schedules, caches and concurrent execution; these timings are resource accounting, not a controlled speed comparison. The larger refined search retains 70 unresolved pair receipts, and the refinement does not guarantee all nonlinear decisions.
+
+\subsection{True ambiguity and negative controls}
+Consider a 100 N/mm structural branch with a 300 N/mm fixture and a damaged 80 N/mm branch with a 1,200 N/mm fixture. Both series combinations yield \(a=75\) N/mm. If all other rates and ground stiffness are held fixed, equation \eqref{eq:schur} gives exactly the same complete reaction map. This is an actual two-model collision, including zero measurement error. These alternate fixture rates are outside the core declared fixture-multiplier range; the construction demonstrates the danger of widening that range, not failure of the core certified design. The independent original-equilibrium checker reconstructs this counterexample at all three sizes. The deliberately zero-budget control returns UNKNOWN. With correlated errors, coordinatewise overlapping marginals need not admit a joint common vector: for instance the response lines \((t,t)\) and \((t,t+1)\), \(t\in[0,1]\), have overlapping marginal intervals but are disjoint. Thus the independent-coordinate group-cut theorem cannot be generalized by merely widening marginal bounds.
+
+\section{Verification, interpretation and limitations}
+The independent checker does not import the production response or optimizer implementation. It reconstructs the full original hidden equilibrium matrix and solves it with exact rational Gaussian elimination, verifies the residual and reciprocity, reconstructs actual point collisions and cut masks, re-evaluates each force or noisy-ratio leaf, and checks both sides of every split. It then enumerates finite masks to reproduce each design bound. Across six frozen/refined runs, it checks 2,350 pair receipts (2,106 separated, 56 collisions, 188 unknown); some refined receipts reference previously verified frozen receipts and are not independent new queries. The checker also rejects deliberately corrupted cuts and leaf gaps. A separate full-matrix Schur cross-check agrees exactly with the reduced formula and equilibrium solver on 398 rational points, checks four root enclosures, and verifies three full-force LP separation receipts on relaxed per-edge boxes. These point comparisons supplement, rather than replace, analytic inclusion proofs.
+
+Earlier affine studies verified 2,736 exact class comparisons and eight finite-catalog objectives; continuous source-derived trusses involved 3,960 pairs (2,600 separated and 1,360 collisions). These remain reproducible separate experiments, not nonlinear fixture benchmarks. Historical empirical detector comparisons and negative transfers are preserved in the supplement. Their features, acquisition regimes, label definitions and statistical assumptions differ fundamentally from equations \eqref{eq:energy}--\eqref{eq:groupcut}; they cannot establish containment in the virtual force contract, or calibrate its error bounds.
+
+Our benchmark is a one-dimensional small-displacement star with positive elastic springs and specific correlated coefficient variations. It does not account for geometric nonlinearities, friction, backlash, hysteresis, servo drift, unknown support motion, hidden loads, temperature-dependent constitutive behavior, correlated calibration errors or sensor failure. An actual installation requires calibrated commanded displacements, reaction transducers, fixture characterization, independent or explicitly joint error bounds, and corroboration against the admitted structural family. The model discrepancy allowance was stipulated, not established experimentally. No physical safety, causal damage, severity, field hardware count, or prospective false-alarm claim follows. The narrow computational novelty is an auditable combination under this contract; specialist review is needed to judge its significance relative to close prior work.
+
+\section{Conclusion}
+A nonlinear mechanical response oracle can support finite acquisition design when exclusion, actual-model ambiguity and computational uncertainty remain distinct. For the specified virtual fixture model, the refinement certifies the three- and five-port optima and produces a four-package, workload-14 eight-port design with verified gaps of one package and one workload unit. Verified ratio enclosures and actual collision cuts improve the feasible bounds without changing the model. The proof boundary is explicit: a complete separation cover or a checked common observation, and equality of lower and upper design bounds, not an optimizer's termination flag. Future work should investigate more general topology, correlated error and calibration models and independent physical qualification rather than reinterpret historical statistical predictions as deterministic mechanical certificates.
+
+\section*{Data, code and author declarations}
+The synthetic inputs, rational receipts, checker, comparison orders, resource logs, negative controls and reproduction commands are retained in the Stage 43 evidence package. Earlier data-derived experiments are referenced by their frozen provenance and are not redistributed here. The project repository is currently private; reviewer-access arrangements and source-rights approval remain to be completed by the author. Author names, affiliations, contributions, funding and competing-interest declarations require human confirmation. Generative AI was used substantially for literature discovery, methodological development, implementation, verification support, analysis and manuscript drafting. This draft must be independently checked and approved by the human author before any submission; AI is not an author. No external expert review, institutional endorsement, physical qualification or journal acceptance is asserted.
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}

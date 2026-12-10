@@ -1,0 +1,66 @@
+{
+  "bias": {
+    "rm_choice": 1,
+    "bounded_candidates": [
+      0
+    ],
+    "response_sets": [
+      [
+        "11",
+        "13"
+      ],
+      [
+        "13",
+        "15"
+      ]
+    ],
+    "collision": "13"
+  },
+  "joint": {
+    "marginal_overlap": [
+      "0",
+      "1"
+    ],
+    "contrasts": [
+      "0",
+      "1"
+    ],
+    "disjoint": true
+  },
+  "gaussian": {
+    "posterior_H_at_y0": 0.8807970779778823,
+    "supports_overlap": true
+  },
+  "coverage": {
+    "independent": "361/400",
+    "disjoint_failures": "9/10",
+    "coincident_failures": "19/20",
+    "union_bound": "9/10"
+  },
+  "entropy": [
+    [
+      {
+        "row": 0,
+        "entropy_bits": 1.0,
+        "disjoint": false
+      },
+      {
+        "row": 1,
+        "entropy_bits": 1.5,
+        "disjoint": true
+      }
+    ],
+    [
+      {
+        "row": 0,
+        "entropy_bits": 2.0,
+        "disjoint": false
+      },
+      {
+        "row": 1,
+        "entropy_bits": 1.0,
+        "disjoint": true
+      }
+    ]
+  ]
+}

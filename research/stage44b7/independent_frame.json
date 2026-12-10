@@ -1,0 +1,22 @@
+{
+  "topology": "frame",
+  "pair": {
+    "records": 110,
+    "statuses": {
+      "COLLISION": 21,
+      "SEPARATED": 89
+    },
+    "benchmark": {
+      "COLLISION": 8,
+      "SEPARATED": 28
+    },
+    "cuts": 30,
+    "mask_objectives": 1024
+  },
+  "episodes": 48,
+  "observation_receipts": {
+    "COLLISION": 108,
+    "SEPARATED": 308
+  },
+  "support_inside": 98
+}

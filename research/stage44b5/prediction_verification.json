@@ -1,0 +1,12 @@
+{
+  "rows": 7995,
+  "verified": [
+    "parameter MAE",
+    "prediction RMSE",
+    "simultaneous and coordinate coverage",
+    "interval width",
+    "Brier and denominator",
+    "runtime and evaluation counts",
+    "availability and interval screens"
+  ]
+}

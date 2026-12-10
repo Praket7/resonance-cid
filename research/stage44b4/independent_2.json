@@ -1,0 +1,15 @@
+{
+  "n": 2,
+  "episodes": 144,
+  "methods": 8856,
+  "cid_receipts": {
+    "COLLISION": 1966,
+    "SEPARATED": 1274
+  },
+  "fe_cache": {
+    "hits": 170,
+    "misses": 1956,
+    "maxsize": null,
+    "currsize": 1956
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "stage": "44B.3",
+  "protocol_commit": "08f18367ac75785099ec65f2ce842531a31b75ac",
+  "upstream_stage44b2": "b21fb038434797a4eb284b0d308fa6f83ab159a6",
+  "files": [
+    {
+      "path": "publication/Stage44B3/JOINT_UNCERTAINTY.md",
+      "bytes": 13980,
+      "sha256": "85a688382238e1c69fa0dd8ebe9c128cd9a33dda1b237fb3a83aff1fbb83a582"
+    },
+    {
+      "path": "research/stage44b3/PROTOCOL.md",
+      "bytes": 5107,
+      "sha256": "dce208a1eecc114003b91d322c7fd03c285a78bbaa97ebec425d6a59edade31b"
+    },
+    {
+      "path": "research/stage44b3/README.md",
+      "bytes": 2082,
+      "sha256": "b22a378faad9e440452e9d62f21488fcf052ae30756ad94cac6b93e8b2a44780"
+    },
+    {
+      "path": "research/stage44b3/beam.py",
+      "bytes": 2474,
+      "sha256": "793b7c2934a36dea626cbbf6c6d8e3b189aa57f4fec7a39d04c8f927fa99c76c"
+    },
+    {
+      "path": "research/stage44b3/controls.json",
+      "bytes": 423,
+      "sha256": "fb0822f45ba5699f27959247f084bf19d686d18970a8625d9dbff3ad61f9e0cb"
+    },
+    {
+      "path": "research/stage44b3/controls.log",
+      "bytes": 423,
+      "sha256": "fb0822f45ba5699f27959247f084bf19d686d18970a8625d9dbff3ad61f9e0cb"
+    },
+    {
+      "path": "research/stage44b3/controls.py",
+      "bytes": 4906,
+      "sha256": "de06b83f7735eb01335b3729160a5ca42b84773d293346ee2a116997135f4ca0"
+    },
+    {
+      "path": "research/stage44b3/exhaustive_small.json",
+      "bytes": 297923,
+      "sha256": "ec2505b18258e30d83c40ad8e718220530ccd2edde372ce38640deabe6757283"
+    },
+    {
+      "path": "research/stage44b3/exhaustive_small.py",
+      "bytes": 2121,
+      "sha256": "bcfea393a1fc1a7822e6010ecb7b2f30aaf7bfb323b920d03532821d053d9c03"
+    },
+    {
+      "path": "research/stage44b3/exhaustive_small_summary.json",
+      "bytes": 754,
+      "sha256": "b56d9f208f38d38d092ceb41f8f723c6392f43af07046a4d8ce16661b2d18c9e"
+    },
+    {
+      "path": "research/stage44b3/experiment.py",
+      "bytes": 3715,
+      "sha256": "d7570741b4dd45209c868513d141f66e12c282a69accfebc249e5b7aeebfb8c2"
+    },
+    {
+      "path": "research/stage44b3/independent.py",
+      "bytes": 9563,
+      "sha256": "7186f967a3f1189fa10d3265c3338fc9483cc2625aa848ec24f552b9bf9df4ff"
+    },
+    {
+      "path": "research/stage44b3/independent_results.json",
+      "bytes": 835,
+      "sha256": "4c35f278df232626ab456cd25a031dfa8cc1f054fc5c8d0b5488f509fa3caf22"
+    },
+    {
+      "path": "research/stage44b3/joint.py",
+      "bytes": 8385,
+      "sha256": "d13b58a620e431b5f52ec04b9cb743e4db8db83bd7812b5a081459286d9157b7"
+    },
+    {
+      "path": "research/stage44b3/receipts.json",
+      "bytes": 255330,
+      "sha256": "25cd533f8d8b32f89ad62ff8b7bb9e448174ad712cdd1ad341d8541e72f0a30c"
+    },
+    {
+      "path": "research/stage44b3/regression.py",
+      "bytes": 2086,
+      "sha256": "868d7102f73dfd5036959c0340357f4947b974415727b87259ecdf8e51e708de"
+    },
+    {
+      "path": "research/stage44b3/regression_0.json",
+      "bytes": 8043,
+      "sha256": "479dfd10011ddca5c779ac50edfe76a861380377331e5752fa459193cf7da43a"
+    },
+    {
+      "path": "research/stage44b3/regression_1.json",
+      "bytes": 7847,
+      "sha256": "4e5235f6308fc2a856ab434ddeca071f1f01a5dab6c38fb45fe5258a6f58f255"
+    },
+    {
+      "path": "research/stage44b3/regression_2.json",
+      "bytes": 7858,
+      "sha256": "3071c57513580185644bcf5969b5fe1c5f3f42a05a6b1f00cca4fb18f4126a20"
+    },
+    {
+      "path": "research/stage44b3/regression_summary.json",
+      "bytes": 161,
+      "sha256": "8d50df1d2682d3d4eb13be5e4dad66fcd93041a62cb6c4cc4c3f451b98a0af6a"
+    },
+    {
+      "path": "research/stage44b3/run.log",
+      "bytes": 5926,
+      "sha256": "c25d9dcc94e00c580e985c9f084f31126cfdb122f4244ef415657d784da31b4b"
+    },
+    {
+      "path": "research/stage44b3/summary.json",
+      "bytes": 5912,
+      "sha256": "c5960675e2db8e909410b054cd8763df82cd92f6fd3645e9b80a548b9a8e0ce7"
+    },
+    {
+      "path": "research/stage44b3/targeted_tests.log",
+      "bytes": 260,
+      "sha256": "31e665d298dc2617d7ca70743a5bf4ca0ffdc07580ceaf51318171f9ba1681a5"
+    },
+    {
+      "path": "research/stage44b3/verify_manifest.py",
+      "bytes": 472,
+      "sha256": "e39b46914de7017ef3e46e81c1fec20a958699d1e585b92eec83a1419468579c"
+    },
+    {
+      "path": "tests/unit/test_stage44b3_joint.py",
+      "bytes": 3644,
+      "sha256": "9a340ba4527d447b2bf9a427b2477932d08a75c51ea9f29f60a5ce752f30b117"
+    }
+  ]
+}

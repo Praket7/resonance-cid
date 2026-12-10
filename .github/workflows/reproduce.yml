@@ -1,0 +1,17 @@
+name: Reproduce synthetic evidence
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python tools/verify.py
+      - run: python examples/first-certificate.py
+      - run: |
+          for file in tests/unit/test_stage43_fixture_design.py tests/unit/test_stage44b*_*.py; do
+            python -m pytest -q -p no:cacheprovider "$file" || exit 1
+          done

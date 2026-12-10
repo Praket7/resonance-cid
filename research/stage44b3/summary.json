@@ -1,0 +1,311 @@
+{
+  "benchmark_counts": {
+    "independent": {
+      "COLLISION": 52,
+      "SEPARATED": 2
+    },
+    "common": {
+      "COLLISION": 38,
+      "SEPARATED": 16
+    },
+    "opposing": {
+      "COLLISION": 38,
+      "SEPARATED": 16
+    },
+    "calibration": {
+      "COLLISION": 38,
+      "SEPARATED": 16
+    },
+    "perfect": {
+      "COLLISION": 27,
+      "SEPARATED": 27
+    }
+  },
+  "records": 517,
+  "all_statuses": {
+    "COLLISION": 321,
+    "SEPARATED": 196
+  },
+  "design_status": {
+    "IMPOSSIBLE": 6,
+    "OPTIMAL": 24
+  },
+  "methods": {
+    "center": 60,
+    "joint_point": 211,
+    "joint_direction": 196,
+    "active_exact": 50
+  },
+  "designs": [
+    {
+      "n": 2,
+      "profile": "independent",
+      "objective": "count",
+      "lower": null,
+      "upper": null,
+      "upper_mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    {
+      "n": 2,
+      "profile": "independent",
+      "objective": "workload",
+      "lower": null,
+      "upper": null,
+      "upper_mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    {
+      "n": 2,
+      "profile": "common",
+      "objective": "count",
+      "lower": 3,
+      "upper": 3,
+      "upper_mask": 56,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 2,
+      "profile": "common",
+      "objective": "workload",
+      "lower": 9,
+      "upper": 9,
+      "upper_mask": 56,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 2,
+      "profile": "opposing",
+      "objective": "count",
+      "lower": 3,
+      "upper": 3,
+      "upper_mask": 56,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 2,
+      "profile": "opposing",
+      "objective": "workload",
+      "lower": 9,
+      "upper": 9,
+      "upper_mask": 56,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 2,
+      "profile": "calibration",
+      "objective": "count",
+      "lower": 3,
+      "upper": 3,
+      "upper_mask": 49,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 2,
+      "profile": "calibration",
+      "objective": "workload",
+      "lower": 8,
+      "upper": 8,
+      "upper_mask": 49,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 2,
+      "profile": "perfect",
+      "objective": "count",
+      "lower": 2,
+      "upper": 2,
+      "upper_mask": 40,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 2,
+      "profile": "perfect",
+      "objective": "workload",
+      "lower": 6,
+      "upper": 6,
+      "upper_mask": 7,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 3,
+      "profile": "independent",
+      "objective": "count",
+      "lower": null,
+      "upper": null,
+      "upper_mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    {
+      "n": 3,
+      "profile": "independent",
+      "objective": "workload",
+      "lower": null,
+      "upper": null,
+      "upper_mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    {
+      "n": 3,
+      "profile": "common",
+      "objective": "count",
+      "lower": 4,
+      "upper": 4,
+      "upper_mask": 163,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 3,
+      "profile": "common",
+      "objective": "workload",
+      "lower": 10,
+      "upper": 10,
+      "upper_mask": 163,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 3,
+      "profile": "opposing",
+      "objective": "count",
+      "lower": 4,
+      "upper": 4,
+      "upper_mask": 135,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 3,
+      "profile": "opposing",
+      "objective": "workload",
+      "lower": 9,
+      "upper": 9,
+      "upper_mask": 135,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 3,
+      "profile": "calibration",
+      "objective": "count",
+      "lower": 4,
+      "upper": 4,
+      "upper_mask": 135,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 3,
+      "profile": "calibration",
+      "objective": "workload",
+      "lower": 9,
+      "upper": 9,
+      "upper_mask": 135,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 3,
+      "profile": "perfect",
+      "objective": "count",
+      "lower": 2,
+      "upper": 2,
+      "upper_mask": 144,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 3,
+      "profile": "perfect",
+      "objective": "workload",
+      "lower": 6,
+      "upper": 6,
+      "upper_mask": 11,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 4,
+      "profile": "independent",
+      "objective": "count",
+      "lower": null,
+      "upper": null,
+      "upper_mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    {
+      "n": 4,
+      "profile": "independent",
+      "objective": "workload",
+      "lower": null,
+      "upper": null,
+      "upper_mask": null,
+      "status": "IMPOSSIBLE"
+    },
+    {
+      "n": 4,
+      "profile": "common",
+      "objective": "count",
+      "lower": 4,
+      "upper": 4,
+      "upper_mask": 549,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 4,
+      "profile": "common",
+      "objective": "workload",
+      "lower": 10,
+      "upper": 10,
+      "upper_mask": 549,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 4,
+      "profile": "opposing",
+      "objective": "count",
+      "lower": 4,
+      "upper": 4,
+      "upper_mask": 523,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 4,
+      "profile": "opposing",
+      "objective": "workload",
+      "lower": 9,
+      "upper": 9,
+      "upper_mask": 523,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 4,
+      "profile": "calibration",
+      "objective": "count",
+      "lower": 3,
+      "upper": 3,
+      "upper_mask": 517,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 4,
+      "profile": "calibration",
+      "objective": "workload",
+      "lower": 7,
+      "upper": 7,
+      "upper_mask": 517,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 4,
+      "profile": "perfect",
+      "objective": "count",
+      "lower": 2,
+      "upper": 2,
+      "upper_mask": 544,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 4,
+      "profile": "perfect",
+      "objective": "workload",
+      "lower": 6,
+      "upper": 6,
+      "upper_mask": 19,
+      "status": "OPTIMAL"
+    }
+  ]
+}

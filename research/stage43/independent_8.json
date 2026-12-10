@@ -1,0 +1,75 @@
+[
+  {
+    "counts": {
+      "B": 67895,
+      "COLLISION": 2,
+      "S": 60538,
+      "SEPARATED": 707,
+      "U": 8130,
+      "UNKNOWN": 66,
+      "cuts": 12,
+      "designs": 192,
+      "receipts": 775
+    },
+    "exhaustive": null,
+    "kind": "frozen",
+    "mutation_checks": 2,
+    "n": 8,
+    "optima": {
+      "count": {
+        "enumerated": 1271626,
+        "hitting_sets": 857465,
+        "lower": 3,
+        "status": "BOUNDED",
+        "upper": 8,
+        "witness_mask": 65794
+      },
+      "workload": {
+        "enumerated": 147024,
+        "hitting_sets": 44648,
+        "lower": 13,
+        "status": "BOUNDED",
+        "upper": 24,
+        "witness_mask": 65794
+      }
+    },
+    "seconds": 7.064608374959789
+  },
+  {
+    "counts": {
+      "B": 71209,
+      "COLLISION": 23,
+      "R": 1334,
+      "S": 30679,
+      "SEPARATED": 842,
+      "U": 39974,
+      "UNKNOWN": 70,
+      "cuts": 15,
+      "designs": 218,
+      "receipts": 935
+    },
+    "exhaustive": null,
+    "kind": "refined",
+    "mutation_checks": 2,
+    "n": 8,
+    "optima": {
+      "count": {
+        "enumerated": 12951,
+        "hitting_sets": 750,
+        "lower": 3,
+        "status": "BOUNDED",
+        "upper": 4,
+        "witness_mask": 525344
+      },
+      "workload": {
+        "enumerated": 4019,
+        "hitting_sets": 22,
+        "lower": 13,
+        "status": "BOUNDED",
+        "upper": 14,
+        "witness_mask": 525344
+      }
+    },
+    "seconds": 2.5898608750430867
+  }
+]

@@ -1,0 +1,14 @@
+.........................F.                                              [100%]
+=================================== FAILURES ===================================
+_________________________________ test_wilson __________________________________
+
+    def test_wilson():
+        assert metrics.wilson(0,0) is None
+        assert metrics.wilson(0,10)[0]==0
+>       assert metrics.wilson(10,10)[1]==1
+E       assert 0.9999999999999999 == 1
+
+tests/unit/test_stage44b4_reference.py:41: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/test_stage44b4_reference.py::test_wilson - assert 0.9999999...
+1 failed, 26 passed in 3.87s

@@ -1,0 +1,8 @@
+{
+  "modules": 96,
+  "passed": 1109,
+  "failed_modules": 0,
+  "excluded": [
+    "tests/unit/test_stage11_checkpoint_integrity.py (pre-existing untracked)"
+  ]
+}

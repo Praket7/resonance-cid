@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "COLLISION": 125,
+    "SEPARATED": 91
+  },
+  "nested_comparisons": 630,
+  "fe_cache": {
+    "hits": 114,
+    "misses": 682,
+    "maxsize": null,
+    "currsize": 682
+  },
+  "vertex_sets": 48
+}

@@ -1,0 +1,18 @@
+Episodes 432 acquisitions 1296 method records 26568 cells 5535
+bounded/full/matched/BMU/in_domain issued 0.48333333333333334 risk 0.0 retained 0.5 reject 0.5 brier 0.01805049589292682
+bounded/full/matched/BMU_bias_prior/in_domain issued 0.49444444444444446 risk 0.0 retained 0.5111111111111111 reject 0.4888888888888889 brier 0.018328737534953867
+bounded/full/matched/CID/in_domain issued 0.9611111111111111 risk 0.0 retained 1.0 reject 0.0 brier None
+bounded/full/matched/CID_outer_box/in_domain issued 0.7666666666666667 risk 0.0 retained 1.0 reject 0.0 brier None
+bounded/full/matched/EDMF_bonferroni/in_domain issued 0.4111111111111111 risk 0.0 retained 0.45 reject 0.55 brier None
+bounded/full/matched/EDMF_joint/in_domain issued 0.4111111111111111 risk 0.0 retained 0.42777777777777776 reject 0.5722222222222222 brier None
+bounded/full/matched/EDMF_sidak/in_domain issued 0.4111111111111111 risk 0.0 retained 0.45 reject 0.55 brier None
+bounded/full/matched/RM_continuous/in_domain issued 1.0 risk 0.022222222222222223 retained 0.9722222222222222 reject 0.0 brier None
+bounded/full/matched/RM_grid/in_domain issued 1.0 risk 0.1388888888888889 retained 0.7666666666666667 reject 0.0 brier None
+gaussian/full/matched/BMU/in_domain issued 0.9722222222222222 risk 0.08 retained 0.8166666666666667 reject 0.0 brier 0.07907021570812109
+gaussian/full/matched/BMU_bias_prior/in_domain issued 0.9666666666666667 risk 0.08045977011494253 retained 0.8222222222222222 reject 0.0 brier 0.08121045381974447
+gaussian/full/matched/CID/in_domain issued 0.8 risk 0.0 retained 1.0 reject 0.0 brier None
+gaussian/full/matched/EDMF_bonferroni/in_domain issued 0.3888888888888889 risk 0.0 retained 0.6944444444444444 reject 0.3 brier None
+gaussian/full/matched/EDMF_joint/in_domain issued 0.5111111111111111 risk 0.0 retained 0.5888888888888889 reject 0.4111111111111111 brier None
+gaussian/full/matched/EDMF_sidak/in_domain issued 0.3888888888888889 risk 0.0 retained 0.6944444444444444 reject 0.3 brier None
+gaussian/full/matched/RM_continuous/in_domain issued 1.0 risk 0.011111111111111112 retained 0.9888888888888889 reject 0.0 brier None
+gaussian/full/matched/RM_grid/in_domain issued 1.0 risk 0.08333333333333333 retained 0.8111111111111111 reject 0.0 brier None

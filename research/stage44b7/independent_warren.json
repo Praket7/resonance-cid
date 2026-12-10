@@ -1,0 +1,22 @@
+{
+  "topology": "warren",
+  "pair": {
+    "records": 68,
+    "statuses": {
+      "SEPARATED": 43,
+      "COLLISION": 25
+    },
+    "benchmark": {
+      "SEPARATED": 32,
+      "COLLISION": 4
+    },
+    "cuts": 46,
+    "mask_objectives": 4096
+  },
+  "episodes": 48,
+  "observation_receipts": {
+    "COLLISION": 119,
+    "SEPARATED": 297
+  },
+  "support_inside": 99
+}

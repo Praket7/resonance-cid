@@ -1,0 +1,7 @@
+{
+  "episodes": 96,
+  "acquisitions": 208,
+  "method_records": 1456,
+  "metric_rows": 1176,
+  "scope": "decision counts, support validity, unknown receipts, optimizer failures, point and interval availability, prediction RMSE, interval coverage and width, normalized latent MAE, Brier, runtime/evaluation means"
+}
