@@ -1,0 +1,323 @@
+\documentclass[final,3p]{elsarticle}
+\usepackage{amsmath,amssymb,booktabs,tabularx,graphicx,microtype,xcolor}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Y}{\mathcal Y}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Hc}{\mathcal H}
+\newcommand{\Dc}{\mathcal D}
+\journal{Research manuscript (draft for technical review)}
+\begin{document}
+\begin{frontmatter}
+\title{Certified measurement design for structural discrimination under bounded mechanical and measurement uncertainty}
+\author{Praket Gauri}
+\address{Independent research project; author details and declarations subject to confirmation}
+\begin{abstract}
+A change in a structure's stiffness and a change in its supports can produce the same measured displacement or reaction. This creates a difficulty that prediction accuracy alone cannot resolve: whether a particular measurement system can distinguish the two explanations throughout an admitted uncertainty domain. We develop a proof-producing approach that combines original-model collision witnesses, verified nonlinear response enclosures and finite grouped acquisition design. For positive-definite affine stiffness families, a quadratic expansion of the inverse response is enclosed using energy-norm and componentwise remainder bounds, with a separate adjoint bound for measurement directions. Correlated bounded errors are represented by shared latent variables and independent residual intervals. A collision generates a necessary design constraint; a complete separation certificate establishes a feasible upper bound. In earlier synthetic fixture assemblies, minimum acquisition workloads are certified at 5 and 8 for three and five ports; the eight-port interval remains 13--14. A frozen nonlinear truss and frame experiment initially leaves 158 of 233 pair/design queries unresolved. The revised method, evaluated on those exposed cases, closes all eight design objectives; an additional direct polynomial certificate resolves the last remaining pair. A subsequent experiment on two prospectively specified synthetic topologies resolves all 151 structural queries and 832 observation queries and certifies all eight design objectives. At a common limit of 15 search nodes, a retrospective ablation certifies 42 of 56 separable cases with a linear expansion and all 56 with a quadratic expansion. Under full matched acquisition, the method correctly issues 80 of 80 in-domain labels, tying both residual-minimization controls; under sparse acquisition it issues 32 of 80 without error. These are conditional computational results, not evidence of field-calibrated damage detection.
+\end{abstract}
+\begin{keyword}
+Structural identification \sep bounded uncertainty \sep verified numerics \sep grouped measurement design \sep compliant supports
+\end{keyword}
+\end{frontmatter}
+
+\section{Introduction}
+A measured deflection may increase because a member has lost stiffness, but it may also increase because the boundary supporting that member is more compliant than assumed. Even a model that predicts the measured deflection accurately can therefore lead to the wrong explanation. The question considered here is whether a specified acquisition system contains enough information to distinguish healthy and modified structural classes under a declared mechanical and measurement contract.
+
+Set-membership identification and error-domain model falsification provide established ways to interpret uncertain observations \cite{walter90,goulet13}. Pai and Smith \cite{pai22} describe how systematic errors can affect the choice of an interpretation method. Uncertain supports present a particular difficulty because their effects on the response can resemble the effects of stiffness loss. Even when two explanations cannot be distinguished through a given set of measurements, a different set of measurements may separate them.
+
+\subsection{Relation to existing methods}
+The criterion of disjoint response sets is established in active fault diagnosis. Streif et al. \cite{nonlinear13} study robust separation for nonlinear systems by formulating feasibility problems over competing models and uncertain inputs and outputs. Scott et al. \cite{scott14} use zonotopes to characterize separating inputs for linear fault scenarios and optimize the choice of input. Neither disjointness nor the use of bounded response sets is claimed as a new principle here.
+
+In structural identification, Bertola et al. \cite{bertola17,bertola21} use joint entropy to guide sensor selection and extend the design to several plausible model classes. Their information targets concern the information gained within those classes, whereas the objective in the present work is the exclusion of every admissible observation shared by a healthy and a modified class. A measurement that is informative about a parameter need not distinguish the two classes. Similarly, structural identifiability \cite{injectivity08,joubert18} addresses uniqueness of parameters rather than separation of the binary classes considered here.
+
+The response enclosure also draws on established interval finite element methods. Sofi and Romeo \cite{sofi16} use interval rational series expansions to preserve dependence in uncertain stiffness calculations, and Ni et al. \cite{ni25} develop a Neumann expansion to guide sequential simulation of uncertain structural responses. The expansion of an inverse stiffness matrix is therefore not the novelty claim. Verified linear algebra \cite{rump10} supplies the foundation for controlling its remainder.
+
+The specific contribution investigated here is the connection between a directional, verified static response enclosure and the acquisition cost problem. An outer response image can prove separation, but its overlap with another outer image need not correspond to any actual pair of structures. Recovering an original equilibrium witness allows that overlap to be converted into a necessary constraint on the acquisition catalog. Combining such constraints with certified feasible designs gives finite cost bounds, using the established implicit hitting set framework \cite{ihs11,ihs13}. This paper evaluates that combination on prescribed static mechanical families. It does not establish that no prior work combines similar ingredients, and it does not claim a new general theory of fault diagnosis.
+
+The experiments begin with compliant fixtures and beams, then extend to truss and frame systems. The first nonlinear experiment exposed a limitation of the original enclosure. Its recovery is development evidence, reported separately from a subsequent experiment on two newly specified structures. A retrospective comparison at a common search budget examines the contribution of the quadratic expansion and directional remainder separately.
+
+\section{Discrimination and acquisition cost}
+Let $\Hc$ and $\Dc_j$ be compact admissible parameter sets, and let $f_H$ and $f_j$ be continuous response maps. For each hypothesis, an additive error has the form
+\begin{equation}
+e=c+Bz+r,\qquad \|z\|_\infty\leq1,\quad r_i\in[\ell_i,u_i].
+\label{eq:error}
+\end{equation}
+The columns of $B$ describe shared bounded error directions, while the residual intervals permit coordinatewise variation. Bounds are deterministic; a probability law is not implied by this representation. Write $\Y_H=f_H(\Hc)+E_H$ and $\Y_j=f_j(\Dc_j)+E_j$. With $P_J$ the projection onto acquired rows $J$, a uniformly correct binary decision rule on the admitted union exists if and only if
+\begin{equation}
+P_J\Y_H\cap P_J\Y_j=\varnothing\quad\text{for every }j.
+\label{eq:criterion}
+\end{equation}
+A common observation cannot have two different binary labels. Conversely, disjointness permits the membership rule on the admitted union. Nothing in this argument determines the true class of an observation outside that union. In particular, retaining several parameter vectors within a single class is not an obstacle to binary discrimination, so this criterion differs from parameter injectivity \cite{injectivity08,joubert18}.
+
+The support interval of the error set in direction $w$ is evaluated exactly:
+\begin{align}
+L_E(w)&=w^\top c-\sum_k|w^\top B_k|+
+\sum_i\min(w_i\ell_i,w_i u_i),\\
+U_E(w)&=w^\top c+\sum_k|w^\top B_k|+
+\sum_i\max(w_i\ell_i,w_i u_i).
+\end{align}
+A verified positive gap between the directional lower bound for one class and upper bound for the other proves separation. A nonlinear covering tree can use different directions at different leaves, provided every admitted pair of parameter vectors belongs to a checked leaf. An actual collision instead requires two original mechanical parameter vectors, feasible shared-error latents and intersecting residual intervals on all selected rows. Failed numerical searches establish neither conclusion.
+
+\subsection{Grouped acquisition}
+The acquisition catalog consists of groups $g$ with row sets $J_g$ and positive integer costs $c_g$. Fix a true original-model pair and its shared error latents. Put $\tilde f_H=f_H(h)+c_H+B_Hz_H$ and define $\tilde f_j$ similarly. Let $C$ be the set of rows where the two resulting residual intervals are disjoint. Any design that avoids all rows in $C$ admits the witness as a collision. Thus every separating design satisfies
+\begin{equation}
+\sum_{g:J_g\cap C\ne\varnothing} x_g\geq1,\qquad x_g\in\{0,1\}.
+\label{eq:cut}
+\end{equation}
+The same latent values are used for the witness on every selected row. This qualification matters: overlap of marginal intervals alone is insufficient when errors are correlated. If no catalog group intersects $C$, the same witness is compatible with the entire catalog, so discrimination is impossible within it.
+
+A finite hitting-set relaxation formed from verified witnesses gives a lower bound on minimum count or workload. A design certified against every modified class gives an upper bound. Their equality proves global optimality in the declared catalog. This uses the established implicit hitting-set principle \cite{ihs11,ihs13}; the contribution concerns its mechanical certificate construction rather than the integer optimization principle itself. An unresolved candidate remains in the lower relaxation. The oracle returns separation, collision or unknown. In particular, a search that has exhausted its budget without a certificate cannot remove a design from the lower bound.
+
+\section{Compliant fixtures and controlled reactions}
+Consider prescribed actuator positions $q_i$, unobserved attachment displacements $x_i$ and a hub displacement $z$. Fixture springs $f_i$ connect $q_i$ to $x_i$, structural springs $k_i$ connect $x_i$ to $z$, and a spring $g$ grounds the hub. All stiffnesses are positive. The energy is
+\begin{equation}
+\Phi=\tfrac12\sum_i[f_i(q_i-x_i)^2+k_i(x_i-z)^2]+\tfrac12gz^2.
+\end{equation}
+Stationarity gives $a_i=k_if_i/(k_i+f_i)$ and $T=g+\sum_i a_i$. The measured reactions satisfy
+\begin{equation}
+r=Sq,\qquad S=\operatorname{diag}(a)-aa^\top/T .
+\label{eq:fixture}
+\end{equation}
+This is a nonlinear map of the physical stiffness parameters. For example, a 100 N/mm structural branch and 300 N/mm fixture have the same effective rate, 75 N/mm, as an 80 N/mm branch and 1200 N/mm fixture. If all other effective rates remain fixed, their complete reaction maps coincide. The alternative fixture values lie outside the core test domain; this example explains why support assumptions cannot simply be omitted.
+
+The fixture experiments use nominal $k_i=100+10(i\bmod4)$, $f_i=500+50(i\bmod3)$ and $g=80+10n$ N/mm; common multipliers vary by $\pm3\%$, $\pm10\%$ and $\pm5\%$, respectively. One branch loses 20--25\% of its current stiffness. One actuator at a time moves 0.2 mm, and each force reading has an assumed error radius of 0.10 N. The local, remote and bank packages cost 3, 4 and 5 synthetic workload units. These are not actual instrument counts or monetary costs.
+
+The diagonal entries of $S$ increase in both $a_i$ and $T-a_i$; the off-diagonal magnitudes increase in their two numerator rates and decrease in the sum of the others. These monotonicities give rigorous corner enclosures on relaxed rate boxes. A subsequent exposed-case refinement uses ratios of off-diagonal reactions, which cancel the common $T$. If positive forces $X,Y$ satisfy $X/Y\in[l,u]$, $Y\ge y_0>e$, and $ly_0>e$, the noisy ratio lies in
+\begin{equation}
+[(ly_0-e)/(y_0+e),\ (uy_0+e)/(y_0-e)] .
+\end{equation}
+The positivity conditions are checked before applying this bound.
+
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(110,40)
+\put(10,32){\framebox(18,6){$q_1$}}
+\put(46,32){\framebox(18,6){$q_2$}}
+\put(82,32){\framebox(18,6){$q_n$}}
+\put(19,32){\line(0,-1){8}}\put(55,32){\line(0,-1){8}}\put(91,32){\line(0,-1){8}}
+\put(21,28){$f_1$}\put(57,28){$f_2$}\put(93,28){$f_n$}
+\put(19,24){\circle*{2}}\put(55,24){\circle*{2}}\put(91,24){\circle*{2}}
+\put(19,24){\line(3,-1){36}}\put(55,24){\line(0,-1){12}}\put(91,24){\line(-3,-1){36}}
+\put(30,15){$k_1$}\put(57,17){$k_2$}\put(77,15){$k_n$}
+\put(55,12){\circle*{2}}\put(58,11){$z$}\put(55,12){\line(0,-1){8}}\put(58,6){$g$}
+\put(48,4){\rule{14mm}{.6pt}}
+\end{picture}
+\caption{Synthetic compliant-fixture assembly. The attachment and hub displacements are hidden; the actuator positions and reactions define the acquisition contract.}
+\end{figure}
+
+\section{Verified nonlinear inverse response}
+The general static models use affine stiffness matrices
+\begin{equation}
+K(p)=K_0+\Delta K,\quad \Delta K=\sum_i z_i T_i,\quad |z_i|\leq1,
+\end{equation}
+on each normalized parameter subbox. The midpoint $K_0$ is positive definite, $R=K_0^{-1}$, $A=R\Delta K$ and $u_0=Rf$ for load $f$. The original equilibrium is $Ku=f$. In the first nonlinear qualification, we enclose $u_0-Au_0$ using a uniform remainder proportional to $\|U^2|u_0|\|_\infty/(1-\|U\|_\infty)$, where $U=\sum_i|RT_i|$ entrywise. This bound is valid when $\|U\|_\infty<1$, but can be too conservative to make the needed distinction.
+
+\subsection{Quadratic enclosure and energy remainder}
+The improved method retains one more term:
+\begin{equation}
+u=u_0-Au_0+A^2u_0-(I+A)^{-1}A^3u_0 .
+\label{eq:inverse}
+\end{equation}
+Expand $A^2$ into square terms and cross terms. Each $z_i^2$ is enclosed by the centered interval $1/2+[-1/2,1/2]$ and each $z_i z_j$ by $[-1,1]$. The resulting affine outer image is not the exact quadratic response set: treating the polynomial generators as independent enlarges it. This does not invalidate a positive separation, but it cannot prove a collision.
+
+Suppose $K(p)=\sum_\alpha k_\alpha(p)M_\alpha$ with $M_\alpha$ positive semidefinite and positive midpoint coefficients. Let $\rho$ be the maximum coefficient half-range divided by its midpoint coefficient. Then
+\begin{equation}
+-\rho K_0\preceq\Delta K\preceq\rho K_0.
+\end{equation}
+Consequently $C=K_0^{-1/2}\Delta K K_0^{-1/2}$ is symmetric with spectral norm at most $\rho$. For $\rho<1$, the spectral norm of $(I+C)^{-1}C^3$ is at most $\rho^3/(1-\rho)$. Using the similarity of $A$ and $C$, the absolute remainder in a linear measurement direction with adjoint load $g$ is bounded by
+\begin{equation}
+\left|g^\top (I+A)^{-1}A^3u_0\right|
+\leq \sqrt{(g^\top Rg)(f^\top Rf)}\,\frac{\rho^3}{1-\rho}.
+\label{eq:energy}
+\end{equation}
+The bound follows by Cauchy--Schwarz in the transformed energy coordinates. A separate term is computed for each applied load, including the measurement units in $g$; the sum bounds a direction spanning multiple load cases. Square roots are rounded outward by exact rational arithmetic.
+
+For an additional componentwise bound, if $\|U\|_\infty<1$, any nonnegative $b$ satisfying
+\begin{equation}
+b\geq U^3|u_0|+Ub
+\end{equation}
+bounds the absolute tail. This follows by iterating the inequality and using convergence of the nonnegative geometric series. We intersect the applicable componentwise and energy bounds. These are standard ideas in verified linear algebra \cite{rump10}, specialized here to a mechanical measurement direction and a quadratic response expansion.
+
+\subsection{Proof search and independent checking}
+A floating-point linear program proposes measurement directions, but the direction and its support bounds are checked with rational arithmetic. Numerical least squares proposes original parameter witnesses; an exact equilibrium solve and residual intersection test must accept the witness. For shared errors with at most one nonzero latent per row, intersecting the corresponding rational latent intervals also recovers witnesses on closed error faces. Adaptive subdivision splits the coordinate with the largest projected first-order contribution, maintaining a complete covering tree. The revised budget is 511 visited nodes and depth 20, compared with 15 and 4 in the initial nonlinear experiment. The improvement therefore reflects both tighter bounds and greater search allowance.
+
+A separate implementation assembles element matrices by direct local stiffness and coordinate transformations, uses rational LDL solves rather than the production inverse calculation, derives stiffness variations by endpoint differences, reconstructs bounds and checks original witnesses. The checker also verifies that all children of a separating cover are present and independently enumerates finite masks to establish design bounds. Independent implementation is not independent human review.
+
+\section{Experimental design}
+\subsection{Boundary and measurement uncertainty}
+The cantilever experiments use two known tip loads and nodal displacements and slopes. Uncertain support compliances are explicit parameters. For the broad admitted beam family, the response becomes affine in transformed compliance coordinates; the admissible polytope is represented exactly. Independent and shared-error profiles have matched marginal widths, allowing dependence to change while the individual coordinate intervals remain the same.
+
+In the 432 truth-known cantilever episodes, reference methods receive identical acquisitions and model domains. Continuous residual minimization (RM) uses moment covariance; finite-grid Bayesian model updating (BMU) uses equal binary prior mass, uniform within-site populations and a 0.95 posterior issuance threshold. Error-domain model falsification (EDMF) uses a 0.95 joint confidence target with Sidak and Bonferroni marginal thresholds; a separate joint-support variant is also tested. The bounded likelihood integrates feasible shared latent intervals; the Gaussian model uses the full covariance. These are reference implementations, not reproductions of published field studies or all possible continuous Bayesian and falsification algorithms. Comparisons under deliberate misspecification and alternative grid resolutions are retained.
+
+\subsection{Nonlinear qualification}
+Two stages of nonlinear experiments distinguish development from prospective evaluation. Initially a four-node braced truss and a four-node portal frame, with eight and twelve degrees of freedom, are tested using uncertain horizontal and vertical support springs and two static loads. The truss uses six bars, and the frame uses three axial/bending elements. Three declared modified sites are considered per topology. The initial domain uses common structural multiplier $1+0.03a$, support multipliers $1+0.10b,c$ and additive nominal member loss $0.225+0.025d$ with latents in $[-1,1]$. The two load-specific measurement halfwidths are 0.04 and 0.05 mm.
+
+The fresh qualification uses a five-node triangulated truss with seven bars and a six-node unequal-span two-bay frame with five members. Both have three asymmetrically compliant bases, different load patterns and stiffness constants. Structural and support multipliers are $1+0.04a$ and $1+0.12b,c$; nominal loss is again 20--25\%. Load-specific biases are $-0.01$ and $+0.02$ mm; halfwidths are 0.03 and 0.04 mm. Exact positive-definite lower matrices are verified. Rotations are scaled by 1 m before conversion to mm. The full catalog comprises node/load packages, with synthetic costs 2 and 3 for the two loads. The count objective assigns one unit to each package.
+
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(125,43)
+\put(4,8){\line(1,0){48}}\put(4,32){\line(1,0){48}}
+\put(4,8){\line(0,1){24}}\put(52,8){\line(0,1){24}}
+\put(28,8){\line(-1,1){24}}\put(28,8){\line(1,1){24}}
+\multiput(4,8)(24,0){3}{\circle*{1.8}}
+\put(4,32){\circle*{1.8}}\put(52,32){\circle*{1.8}}
+\multiput(2,3)(24,0){3}{\rule{4mm}{0.5pt}}
+\put(3,0){\scriptsize Five node truss}
+\put(72,8){\line(0,1){24}}\put(90,8){\line(0,1){24}}\put(117,8){\line(0,1){24}}
+\put(72,32){\line(1,0){45}}
+\put(72,8){\circle*{1.8}}\put(90,8){\circle*{1.8}}\put(117,8){\circle*{1.8}}
+\put(72,32){\circle*{1.8}}\put(90,32){\circle*{1.8}}\put(117,32){\circle*{1.8}}
+\put(70,3){\rule{4mm}{0.5pt}}\put(88,3){\rule{4mm}{0.5pt}}\put(115,3){\rule{4mm}{0.5pt}}
+\put(70,0){\scriptsize Frame with two bays}
+\end{picture}
+\caption{Schematic of the prospective configurations. The lower nodes have compliant supports. The truss has seven bars and the frame has five members. Geometry, load vectors and stiffness coefficients are specified in the public model code.}
+\label{fig:topologies}
+\end{figure}
+
+The fresh protocol, engine, geometry and seeds were frozen before generating any new observations. Each topology has 36 fixed pair tests across two widths, two profiles, three sites and three acquisition subsets. Additional mask queries seek count/workload optima. The 96 truth-known episodes are balanced by binary class, with grid, interior, edge and outside-domain strata; two acquisitions per episode and 16 deliberately shifted repeat controls give 208 acquisition conditions. For Gaussian CID, the bounded contract is a finite Bonferroni region for latent and residual normal variables, not the full Gaussian support. The nonlinear continuous RM reference is a numerical multistart solver with best-grid fallback, not a globally certified nonlinear optimum.
+
+\subsection{Controlled comparison of the nonlinear enclosures}
+The subsequent ablation uses the 72 fixed structural queries from the prospective experiment, including every width, error profile, site and acquisition subset. All three variants use the B7 search and witness procedures, the same query order and fresh per-topology caches. Each is limited to 15 visited nodes and depth four. The linear variant retains $u_0-Au_0$ and bounds the tail using the same energy and componentwise machinery with power two rather than three. The second variant retains the quadratic terms and bounds a measurement direction by the sum of absolute row weights times the rowwise remainder. The third uses the full adjoint directional remainder. This isolates the expansion order and the directional bound through separate contrasts with the full variant. The comparison uses an equal node allowance, not equal wall time. It does not replicate the earlier B6 oracle, which also differs in search and witness construction.
+
+\subsection{AI assistance and verification procedure}
+ChatGPT assisted with literature discovery, experimental design, mathematical derivations, Python implementation, debugging, analysis, and preparation of the draft. The numerical results are produced by the archived executable Python routines rather than generated as prose. The code uses rational arithmetic to accept separation bounds and collision witnesses, and a separate implementation reconstructs the mechanical models and checks the archived certificates. Floating-point optimization supplies proposals only. The experimental configuration, random seeds, search limits and source versions are retained with the evidence. The ablation protocol was committed before the comparison was run. AI assisted both the production and checking implementations, so their independence is computational rather than independent human validation. The author has not yet completed the personal verification and approval required for submission.
+
+\section{Results}
+\subsection{Fixture acquisition and dependence}
+The original fixture experiment uses three, five and eight ports. The monotone enclosure resolves 32 of 32 matched separation queries within the same 2047-node limit as the dependency-blind interval control, which resolves 30. The exposed-case ratio refinement produces the following bounds.
+
+\begin{table}[htbp]
+\centering
+\caption{Fixture finite-catalog bounds. Ranges are unresolved optimization gaps.}
+\begin{tabular}{rrrrr}
+\toprule
+Ports & Groups & Count & Workload & Best greedy workload\\
+\midrule
+3&9&1&5&5\\
+5&15&2&8&8\\
+8&24&3--4&13--14&17\\
+\bottomrule
+\end{tabular}
+\end{table}
+The eight-port upper bound is cheaper than the best common-oracle greedy workload, but global optimality is not established. Across 48 dependent size/order/objective comparisons, the best certified feasible design improves 25 and ties 23. These are not independent statistical trials.
+
+For the cantilever, a deterministic sweep of 972 site-pair queries produces 267 separations and 705 actual collisions. All 324 all-site acquisition cells resolve, with 62 certified. Full catalogs are certified for all three beam sizes at width 0.25 times baseline under independent errors, and through baseline width under the common-mode and calibration profiles. At twice baseline width every full catalog has at least one collision; tip-only acquisition is ambiguous even at zero error. This demonstrates a limit of mechanical observability that narrower sensor tolerances alone cannot remove.
+
+\subsection{Matched statistical comparisons}
+Table~\ref{tab:beam} records correct and wrong issued labels separately, because abstention has a different implication from misclassification. Full matched cantilever acquisition has 180 in-domain episodes per law.
+\begin{table}[htbp]
+\centering
+\caption{Cantilever classification (correct/wrong issued; denominator 180 per law).}
+\label{tab:beam}
+\begin{tabular}{lrr}
+\toprule
+Method & Bounded & Gaussian\\
+\midrule
+Continuous RM&176/4&178/2\\
+Grid BMU&87/0&161/14\\
+Joint EDMF&74/0&92/0\\
+CID&173/0&144/0\\
+\bottomrule
+\end{tabular}
+\end{table}
+The continuous RM reference issues more correct labels overall. CID makes no wrong issued decisions in these matched cases, but abstains when competing explanations cannot be excluded. Finite-grid Bayesian rejection under bounded errors is sensitive to population resolution; on a fixed 90-case subset, increasing from five to nine points per parameter increases mean candidate evaluations from 2000 to 20412 and correct issuance from 41 to 45. This does not establish superiority over continuous Bayesian integration. Under intentionally misspecified bounded error assumptions CID makes one wrong issued decision in the cantilever experiment. A valid mathematical certificate cannot correct an invalid physical contract.
+
+\subsection{Initial nonlinear limitation and recovery}
+The initial frozen truss/frame experiment resolves 20 separations and 55 collisions across 233 distinct pair/design queries, leaving 158 unknown. None of its eight design objectives has a certified feasible upper bound. Maximum remainder bounds across the admitted classes reach 1.394 mm for the truss and 0.769 mm for the frame, compared with measurement halfwidths of 0.04--0.05 mm. With the quadratic and energy bounds, these maxima decrease to 0.0425 and 0.0368 mm, respectively. The original 233 queries are exposed development cases, not an independent test of the revised method.
+
+All eight design objectives close after recovery. The original truss has minimum count 2 and workload 4 for either error profile; the frame has minimum count 1 and workload 2. All 832 original observation-level class queries resolve. One base-only structural comparison remains unknown for the revised general oracle. A separate, exploratory determinant polynomial proof resolves this comparison: since $K$ is positive definite,
+\begin{equation}
+\det\begin{bmatrix}K&f\\-g^\top&-\tau\end{bmatrix}
+=\det(K)(g^\top K^{-1}f-\tau).
+\end{equation}
+After clearing positive denominators, the required healthy and negative damaged polynomials have strictly positive tensor Bernstein coefficients. Independent reconstruction at 162 unisolvent tensor points verifies the polynomial identities and all 162 coefficients. The exact remaining directional gap after error support is $1/4000$ mm. This specialized proof is not included in the prospectively tested general engine.
+
+\subsection{Fresh nonlinear qualification}
+On the five-node truss and two-bay frame, all 151 distinct structural pair/design queries resolve: 92 separations and 59 original collisions. All 24 full-catalog site tests certify; the eight finite count/workload objectives each close at count 2 and workload 4. Across 832 observation-level class queries there are 586 exclusions and 246 verified compatible states. No query remains unknown. The result is restricted to the declared geometries, three damage sites per topology, loads and uncertainty bounds.
+
+\begin{table}[htbp]
+\centering
+\caption{Fresh nonlinear full-acquisition comparison, 40 in-domain episodes per law. Counts are correct/wrong issued; unissued cases may abstain or reject.}
+\label{tab:fresh}
+\begin{tabular}{lrr}
+\toprule
+Method & Bounded & Gaussian\\
+\midrule
+Continuous RM&40/0&40/0\\
+Grid RM&40/0&40/0\\
+BMU&20/0&40/0\\
+Bonferroni EDMF&14/0&25/0\\
+Joint EDMF&15/0&23/0\\
+CID&40/0&40/0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Both RM controls tie CID at full acquisition. Under sparse acquisition CID issues 16 of 40 labels correctly in each law, abstains on 24, and retains every true site. Its noiseless heldout intervals cover all withheld coordinates in each of the 40 cases per law, with mean interval widths 0.771 and 0.757 mm. They are conservative class-level outer bounds, not point estimates or posterior intervals. All 16 full outside-model observations reject; this small selected sample does not establish general outside-model detection. Under a deliberate unmodeled $+0.02$ mm shift, bounded full CID issues 1 of 8 correctly and rejects seven, while Gaussian CID issues all eight correctly. These repeat controls are not additional independent observations.
+
+\subsection{Equal node allowance}
+Table~\ref{tab:ablation} reports the retrospective comparison. Each method confirms the 16 actual collisions. The linear expansion leaves 14 of the 56 separable cases unresolved, while either quadratic variant certifies all 56. Both quadratic variants visit 74 nodes in aggregate, compared with 352 for the linear variant. Thus the increase in the number of certified separations cannot be explained solely by the larger search budget used in B7. In these cases the directional remainder adds no further resolved queries or reduction in visited nodes compared with the rowwise quadratic bound. Its value on other mechanical families remains a question for further investigation. All 216 comparison records were replayed using the independent mechanical assembly and corresponding exact bounds.
+
+\begin{table}[htbp]
+\centering
+\caption{Retrospective ablation on all 72 fixed B7 structural queries. Each variant has a limit of 15 nodes per query and depth four.}
+\label{tab:ablation}
+\begin{tabular}{lrrrr}
+\toprule
+Enclosure & Separated & Collision & Unknown & Nodes\\
+\midrule
+Linear directional &42&16&14&352\\
+Quadratic rowwise &56&16&0&74\\
+Quadratic directional &56&16&0&74\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(120,57)
+\put(0,51){\small Linear directional}
+\put(0,36){\small Quadratic rowwise}
+\put(0,21){\small Quadratic directional}
+\put(44,49){\color{black}\rule{42mm}{5mm}}
+\put(86,49){\color{gray}\rule{16mm}{5mm}}
+\put(102,49){\color{lightgray}\rule{14mm}{5mm}}
+\put(44,34){\color{black}\rule{56mm}{5mm}}
+\put(100,34){\color{gray}\rule{16mm}{5mm}}
+\put(44,19){\color{black}\rule{56mm}{5mm}}
+\put(100,19){\color{gray}\rule{16mm}{5mm}}
+\put(44,10){\rule{72mm}{0.3pt}}
+\put(44,5){\tiny 0}
+\put(77,5){\tiny 36}
+\put(112,5){\tiny 72}
+\put(0,0){\color{black}\rule{3mm}{3mm}}
+\put(5,0){\scriptsize Separation}
+\put(36,0){\color{gray}\rule{3mm}{3mm}}
+\put(41,0){\scriptsize Collision}
+\put(67,0){\color{lightgray}\rule{3mm}{3mm}}
+\put(72,0){\scriptsize Unknown}
+\end{picture}
+\caption{Resolved and unresolved outcomes under the same node allowance. Bars show counts rather than independent statistical trials.}
+\end{figure}
+
+\section{Discussion and verification}
+The experiments show why two different reliability questions should be kept separate. In a matched bounded contract, a verified separating cover establishes a worst-case statement about the admitted sets, regardless of a sampled classifier's accuracy. For an individual observation, a true compatible instance and exclusion of all opposite-class instances justify a conditional label. In the Gaussian experiment, the finite support is a probability-region approximation; it cannot supply an unconditional deterministic guarantee. In the initial nonlinear experiment many unknowns arose from the proof budget, not demonstrated physical ambiguity. By contrast, the cantilever tip-only collisions are original witnesses, and no more powerful classifier can resolve those particular admitted pairs without extra information.
+
+Separate exact replay checks 235 recovery and 151 fresh pair/design records, 1664 class queries, 192 original mechanical responses, 16 design objectives and 22528 mask/objective combinations. An independently implemented finite-grid reference calculation checks 1040 decisions and candidate sets, while aggregate recounts verify 1344 reporting rows. The full historical regression run reports 1160 passing tests across 99 declared modules. That suite includes earlier internal experiments; the public reproduction package contains the synthetic stages and their targeted tests, not the entire historical private project.
+
+Several limitations matter for interpretation. These are small-displacement linear elastic models with positive stiffness and explicitly bounded supports. They do not represent arbitrary bridge damage, geometrical nonlinearity, unknown load histories, friction or real measurement-system failures. The assumed error intervals and shared directions have not been calibrated experimentally. The subsequent synthetic qualification is internally designed, not a blinded external study. Comparison methods have differing prediction and decision objectives; no universal superiority follows from the observed results. The historical measured bridge benchmarks concern a separate vibration-based inference problem and do not validate the static response bounds used here. A physical installation would require independent support characterization, instrument and actuation calibration, defensible model discrepancy bounds, and assessment of applicability to the particular structure.
+
+\section{Conclusion}
+The important distinction in this method is between a proof that no two admitted structures share a reading and a numerical search that simply fails to find such a pair. Original-model collisions yield necessary measurement constraints; verified nonlinear separation supplies feasible designs. Together they establish finite cost bounds without discarding unresolved candidates. The quadratic response enclosure and mechanical energy bound address a concrete failure exposed by the first nonlinear qualification, and the revised engine closes all tested design objectives on two subsequently specified synthetic structures. The remaining challenge is to establish whether the admitted mechanical and measurement contracts can be justified for real installations.
+
+\section*{Code, data and declarations}
+The public reproduction package is available at \url{https://github.com/Praket7/resonance-cid}. It contains synthetic configurations, selected evidence, exact checkers, comparison code and instructions. The equal budget records and verifier are in \texttt{research/stage44c1}. Historical measured datasets are not redistributed; source DOI links are provided separately. This manuscript is a research draft, not a peer-reviewed publication or a report of physical validation. Author identity, affiliation, contributions, funding and competing interests must be reviewed and confirmed before submission.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+Generative AI (ChatGPT) was used substantially in literature discovery, research design, mathematical development, software implementation, computational analysis, verification support and preparation of this manuscript. The current text is an AI assisted draft for author review. Personal review, revision and approval of the mathematical claims, code, results and text remain incomplete. No independent human technical endorsement is asserted. No journal submission has been made.
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}

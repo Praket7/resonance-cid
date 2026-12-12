@@ -19,7 +19,10 @@ def msum(items):
     items = list(items)
     require(bool(items) and bool(items[0]) and bool(items[0][0]), "empty matrix sum")
     n, m = len(items[0]), len(items[0][0])
-    require(all(len(a) == n and all(len(row) == m for row in a) for a in items), "matrix sum shape")
+    require(
+        all(len(a) == n and all(len(row) == m for row in a) for a in items),
+        "matrix sum shape",
+    )
     return [[sum(a[i][j] for a in items) for j in range(m)] for i in range(n)]
 
 
@@ -30,7 +33,10 @@ def scale(a, k):
 def symvec(a):
     n = len(a)
     require(n and all(len(r) == n for r in a), "square matrix required")
-    require(all(a[i][j] == a[j][i] for i in range(n) for j in range(n)), "non-symmetric matrix")
+    require(
+        all(a[i][j] == a[j][i] for i in range(n) for j in range(n)),
+        "non-symmetric matrix",
+    )
     return tuple(a[i][j] for i in range(n) for j in range(i, n))
 
 
@@ -93,19 +99,27 @@ class Family:
     common: Q = Q(1, 200)
 
     def __post_init__(self):
-        elements = tuple(tuple(tuple(rat(v) for v in row) for row in x) for x in self.elements)
+        elements = tuple(
+            tuple(tuple(rat(v) for v in row) for row in x) for x in self.elements
+        )
         nominal = tuple(rat(v) for v in self.nominal)
         local, common = rat(self.local), rat(self.common)
-        require(bool(elements) and len(elements) == len(nominal), "element weight shape")
+        require(
+            bool(elements) and len(elements) == len(nominal), "element weight shape"
+        )
         require(all(w > 0 for w in nominal), "nonpositive nominal")
-        require(local >= 0 and common >= 0 and local + common < Q(4, 5), "bad uncertainty")
+        require(
+            local >= 0 and common >= 0 and local + common < Q(4, 5), "bad uncertainty"
+        )
         n = len(elements[0])
         for k in elements:
             require(len(k) == n, "element dimension")
             symvec(k)
             pivot = next((i for i in range(n) if k[i][i] > 0), None)
             if pivot is None:
-                require(all(v == 0 for row in k for v in row), "element not rank-one PSD")
+                require(
+                    all(v == 0 for row in k for v in row), "element not rank-one PSD"
+                )
             else:
                 require(
                     all(
@@ -132,13 +146,18 @@ class Family:
         Loss independent of baseline parameters. All admitted stiffnesses are SPD.
         """
         a, b = map(rat, loss)
-        require(0 <= a <= b and b + self.local + self.common < 1, "loss outside SPD domain")
+        require(
+            0 <= a <= b and b + self.local + self.common < 1, "loss outside SPD domain"
+        )
         require(damage is not None or a == b == 0, "missing damage location")
         require(
             damage is None or type(damage) is int and 0 <= damage < len(self.nominal),
             "bad damage index",
         )
-        base = [w * (1 - (a + b) / 2) if i == damage else w for i, w in enumerate(self.nominal)]
+        base = [
+            w * (1 - (a + b) / 2) if i == damage else w
+            for i, w in enumerate(self.nominal)
+        ]
         center = symvec(stiffness(self.elements, base))
         nominal = symvec(stiffness(self.elements, self.nominal))
         gens = [tuple(self.common * x for x in nominal)]
@@ -149,7 +168,8 @@ class Family:
         if damage is not None and b > a:
             gens.append(
                 tuple(
-                    -self.nominal[damage] * (b - a) / 2 * x for x in symvec(self.elements[damage])
+                    -self.nominal[damage] * (b - a) / 2 * x
+                    for x in symvec(self.elements[damage])
                 )
             )
         return BoxImage(center, tuple(gens))
@@ -185,20 +205,27 @@ def observation_maps(n):
     # Use unit ports and neighboring sums; cross terms are weighted by two.
     commands = [tuple(Q(i == j) for i in range(n)) for j in range(n)]
     commands.extend(tuple(Q(i in (j, (j + 1) % n)) for i in range(n)) for j in range(n))
-    mixed = tuple(tuple(u[i] * u[j] * (1 if i == j else 2) for i, j in p) for u in commands)
+    mixed = tuple(
+        tuple(u[i] * u[j] * (1 if i == j else 2) for i, j in p) for u in commands
+    )
     return {"full": all_rows, "diagonal": diag, "mixed_work": mixed}
 
 
 def problem(h, d, rows, error):
     h, d = h.project(rows), d.project(rows)
     # Instrument errors are introduced AFTER the measurement map.
-    return Problem(h, d, (error,) * len(rows), (error,) * len(rows), (Q(1),) * len(rows))
+    return Problem(
+        h, d, (error,) * len(rows), (error,) * len(rows), (Q(1),) * len(rows)
+    )
 
 
 def eliminate_last(a):
     n = len(a)
     require(n > 1 and a[-1][-1] > 0, "bad interior block")
-    return [[a[i][j] - a[i][-1] * a[-1][j] / a[-1][-1] for j in range(n - 1)] for i in range(n - 1)]
+    return [
+        [a[i][j] - a[i][-1] * a[-1][j] / a[-1][-1] for j in range(n - 1)]
+        for i in range(n - 1)
+    ]
 
 
 def hidden_star(weights):
@@ -208,7 +235,9 @@ def hidden_star(weights):
 
 
 def clique_weights(weights):
-    return tuple(weights[i] * weights[j] / sum(weights) for i, j in combinations(range(4), 2))
+    return tuple(
+        weights[i] * weights[j] / sum(weights) for i, j in combinations(range(4), 2)
+    )
 
 
 def grounded_clique(weights):
@@ -227,7 +256,10 @@ def hidden_witness():
     star = hidden_star(damaged)
     require(spd(star) and spd(direct), "non-SPD witness")
     require(eliminate_last(star) == direct, "Kron equivalence failed")
-    require(eliminate_last(hidden_star(pristine)) != direct, "damage did not change port response")
+    require(
+        eliminate_last(hidden_star(pristine)) != direct,
+        "damage did not change port response",
+    )
     # Healthy clique with independent +/-25% manufacturing uncertainty.
     params = tuple((v / w - 1) * 4 for v, w in zip(equivalent, nominal, strict=True))
     require(all(abs(v) <= 1 for v in params), "equivalent healthy topology outside box")

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" role="img"><title>Equal node allowance comparison</title><desc>All quadratic queries resolved. The linear variant left fourteen unknown.</desc><rect width="880" height="310" rx="10" fill="#fafafa"/>
+<text x="24" y="35" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#171717">Equal node allowance</text>
+<text x="24" y="58" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#171717">72 structural queries per variant · Maximum 15 nodes per query</text>
+<text x="24" y="106" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#171717">Linear directional</text>
+<rect x="228" y="87" width="281.40000000000003" height="25" fill="#246a73"/>
+<text x="368.70000000000005" y="104" text-anchor="middle" font-family="Arial" font-size="13" fill="#fff">42</text>
+<rect x="509.40000000000003" y="87" width="107.2" height="25" fill="#b47436"/>
+<text x="563.0" y="104" text-anchor="middle" font-family="Arial" font-size="13" fill="#fff">16</text>
+<rect x="616.6" y="87" width="93.8" height="25" fill="#c8cdd2"/>
+<text x="663.5" y="104" text-anchor="middle" font-family="Arial" font-size="13" fill="#111">14</text>
+<text x="736" y="105" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#171717">352 nodes</text>
+<text x="24" y="164" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#171717">Quadratic rowwise</text>
+<rect x="228" y="145" width="375.2" height="25" fill="#246a73"/>
+<text x="415.6" y="162" text-anchor="middle" font-family="Arial" font-size="13" fill="#fff">56</text>
+<rect x="603.2" y="145" width="107.2" height="25" fill="#b47436"/>
+<text x="656.8000000000001" y="162" text-anchor="middle" font-family="Arial" font-size="13" fill="#fff">16</text>
+<text x="736" y="163" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#171717">74 nodes</text>
+<text x="24" y="222" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#171717">Quadratic directional</text>
+<rect x="228" y="203" width="375.2" height="25" fill="#246a73"/>
+<text x="415.6" y="220" text-anchor="middle" font-family="Arial" font-size="13" fill="#fff">56</text>
+<rect x="603.2" y="203" width="107.2" height="25" fill="#b47436"/>
+<text x="656.8000000000001" y="220" text-anchor="middle" font-family="Arial" font-size="13" fill="#fff">16</text>
+<text x="736" y="221" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#171717">74 nodes</text>
+<rect x="228" y="274" width="13" height="13" fill="#246a73"/>
+<text x="248" y="285" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#171717">Separated</text>
+<rect x="373" y="274" width="13" height="13" fill="#b47436"/>
+<text x="393" y="285" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#171717">Collision</text>
+<rect x="518" y="274" width="13" height="13" fill="#c8cdd2"/>
+<text x="538" y="285" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#171717">Unknown</text>
+</svg>

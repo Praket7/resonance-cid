@@ -1,0 +1,30 @@
+{
+  "linear": {
+    "counts": {
+      "UNKNOWN": 14,
+      "SEPARATED": 42,
+      "COLLISION": 16
+    },
+    "nodes": 352,
+    "seconds": 45.86356800398789,
+    "verified": 72
+  },
+  "quadratic_rows": {
+    "counts": {
+      "SEPARATED": 56,
+      "COLLISION": 16
+    },
+    "nodes": 74,
+    "seconds": 8.366636035963893,
+    "verified": 72
+  },
+  "quadratic_directional": {
+    "counts": {
+      "SEPARATED": 56,
+      "COLLISION": 16
+    },
+    "nodes": 74,
+    "seconds": 11.975829619448632,
+    "verified": 72
+  }
+}

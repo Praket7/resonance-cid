@@ -65,7 +65,8 @@ class BoxImage:
     def point(self, z):
         z = tuple(rat(x) for x in z)
         require(
-            len(z) == len(self.generators) and all(abs(x) <= 1 for x in z), "outside parameter box"
+            len(z) == len(self.generators) and all(abs(x) <= 1 for x in z),
+            "outside parameter box",
         )
         return tuple(
             v + sum((t * g[i] for t, g in zip(z, self.generators, strict=True)), Q(0))
@@ -74,7 +75,10 @@ class BoxImage:
 
     def project(self, rows):
         rows = tuple(tuple(rat(x) for x in row) for row in rows)
-        require(rows and all(len(r) == len(self.center) for r in rows), "invalid measurement map")
+        require(
+            rows and all(len(r) == len(self.center) for r in rows),
+            "invalid measurement map",
+        )
         return BoxImage(
             tuple(dot(r, self.center) for r in rows),
             tuple(tuple(dot(r, g) for r in rows) for g in self.generators),
@@ -94,7 +98,10 @@ class BoxImage:
         )
 
     def data(self):
-        return {"center": strings(self.center), "generators": [strings(v) for v in self.generators]}
+        return {
+            "center": strings(self.center),
+            "generators": [strings(v) for v in self.generators],
+        }
 
 
 @dataclass(frozen=True)
@@ -110,7 +117,9 @@ class Problem:
         require(len(self.modified.center) == n, "observation dimension mismatch")
         for field in ("healthy_error", "modified_error", "scale"):
             v = tuple(rat(x) for x in getattr(self, field))
-            require(len(v) == n and all(x >= 0 for x in v), "invalid error or scale vector")
+            require(
+                len(v) == n and all(x >= 0 for x in v), "invalid error or scale vector"
+            )
             if field == "scale":
                 require(all(x > 0 for x in v), "strictly positive scale required")
             object.__setattr__(self, field, v)
@@ -156,13 +165,21 @@ def residual(p, z):
 
 def upper(p, z):
     return max(
-        Q(0), *((abs(r) - e) / s for r, e, s in zip(residual(p, z), p.error, p.scale, strict=True))
+        Q(0),
+        *(
+            (abs(r) - e) / s
+            for r, e, s in zip(residual(p, z), p.error, p.scale, strict=True)
+        ),
     )
 
 
 def lower(p, w):
     require(len(w) == len(p.b) and dot(absvec(w), p.scale) <= 1, "dual norm exceeded")
-    return dot(w, p.b) - sum((abs(dot(w, g)) for g in p.columns), Q(0)) - dot(absvec(w), p.error)
+    return (
+        dot(w, p.b)
+        - sum((abs(dot(w, g)) for g in p.columns), Q(0))
+        - dot(absvec(w), p.error)
+    )
 
 
 def direction(p, w):
@@ -180,7 +197,10 @@ def vertex(rows, rhs, x):
     order = sorted(
         range(len(rows)),
         key=lambda i: (
-            abs(float(rhs[i]) - sum(float(a) * b for a, b in zip(rows[i], x, strict=True)))
+            abs(
+                float(rhs[i])
+                - sum(float(a) * b for a, b in zip(rows[i], x, strict=True))
+            )
             / (1 + abs(float(rhs[i])) + sum(abs(float(a)) for a in rows[i]))
         ),
     )
@@ -233,12 +253,16 @@ def collision(p, z):
     h = p.healthy.point(z[:n])
     d = p.modified.point(z[n:])
     r = sub(d, h)
-    require(all(abs(v) <= e for v, e in zip(r, p.error, strict=True)), "not a collision")
+    require(
+        all(abs(v) <= e for v, e in zip(r, p.error, strict=True)), "not a collision"
+    )
     eh = tuple(
-        v * a / e if e else Q(0) for v, a, e in zip(r, p.healthy_error, p.error, strict=True)
+        v * a / e if e else Q(0)
+        for v, a, e in zip(r, p.healthy_error, p.error, strict=True)
     )
     ed = tuple(
-        -v * a / e if e else Q(0) for v, a, e in zip(r, p.modified_error, p.error, strict=True)
+        -v * a / e if e else Q(0)
+        for v, a, e in zip(r, p.modified_error, p.error, strict=True)
     )
     y = add(h, eh)
     require(y == add(d, ed), "collision construction error")
@@ -277,9 +301,13 @@ def oracle(obj, rows, rhs):
     try:
         a, b = np.asarray(rows, float), np.asarray(rhs, float)
         cost = np.asarray(obj, float)
-        if not (np.isfinite(a).all() and np.isfinite(b).all() and np.isfinite(cost).all()):
+        if not (
+            np.isfinite(a).all() and np.isfinite(b).all() and np.isfinite(cost).all()
+        ):
             return None
-        sol = linprog(cost, A_ub=a, b_ub=b, bounds=[(None, None)] * len(cost), method="highs")
+        sol = linprog(
+            cost, A_ub=a, b_ub=b, bounds=[(None, None)] * len(cost), method="highs"
+        )
         if sol.success and np.isfinite(sol.x).all():
             return sol
     except (ValueError, OverflowError, FloatingPointError):
@@ -310,7 +338,8 @@ def propose(p):
     if sol is not None:
         for denominator in (1000, 1000000, 1000000000):
             z = tuple(
-                max(Q(-1), min(Q(1), Q(float(x)).limit_denominator(denominator))) for x in sol.x[:n]
+                max(Q(-1), min(Q(1), Q(float(x)).limit_denominator(denominator)))
+                for x in sol.x[:n]
             )
             u = upper(p, z)
             if u < u_best:
@@ -321,7 +350,9 @@ def propose(p):
         floats = [float(ys[2 * i] - ys[2 * i + 1]) for i in range(m)]
         if all(np.isfinite(x) for x in floats):
             for denominator in (1000, 1000000, 1000000000):
-                w = direction(p, tuple(Q(x).limit_denominator(denominator) for x in floats))
+                w = direction(
+                    p, tuple(Q(x).limit_denominator(denominator) for x in floats)
+                )
                 lo = lower(p, w)
                 if lo > l_best:
                     w_best, l_best = w, lo
@@ -393,11 +424,22 @@ def verify(p, r):
     """Independent certificate acceptance: no optimizer or floating point."""
     try:
         require(
-            set(r) == {"problem_sha256", "status", "lower", "upper", "primal", "dual", "collision"},
+            set(r)
+            == {
+                "problem_sha256",
+                "status",
+                "lower",
+                "upper",
+                "primal",
+                "dual",
+                "collision",
+            },
             "certificate schema",
         )
         require(r["problem_sha256"] == digest(p.data()), "problem digest mismatch")
-        require(type(r["primal"]) is list and type(r["dual"]) is list, "proof vector schema")
+        require(
+            type(r["primal"]) is list and type(r["dual"]) is list, "proof vector schema"
+        )
         require(
             all(
                 type(x) is str and str(rat(x)) == x
@@ -409,7 +451,10 @@ def verify(p, r):
         w = tuple(rat(x) for x in r["dual"])
         u = upper(p, z)
         lo = lower(p, w)
-        require(rat(r["upper"]) == u and rat(r["lower"]) == lo and 0 <= lo <= u, "invalid bound")
+        require(
+            rat(r["upper"]) == u and rat(r["lower"]) == lo and 0 <= lo <= u,
+            "invalid bound",
+        )
         status = "COLLISION" if u == 0 else "SEPARATED" if lo > 0 else "UNRESOLVED"
         require(r["status"] == status, "wrong status")
         require(
@@ -425,7 +470,9 @@ def union_status(records):
     """Existential collision, universal separation; never treat UNKNOWN as success."""
     require(bool(records), "nonempty pair bank required")
     states = [r["status"] for r in records]
-    require(all(s in ("COLLISION", "SEPARATED", "UNRESOLVED") for s in states), "bad status")
+    require(
+        all(s in ("COLLISION", "SEPARATED", "UNRESOLVED") for s in states), "bad status"
+    )
     return (
         "COLLISION"
         if "COLLISION" in states
@@ -436,9 +483,14 @@ def union_status(records):
 
 
 def restrict_collision(full, cert, indices):
-    require(verify(full, cert) and cert["status"] == "COLLISION", "verified collision required")
+    require(
+        verify(full, cert) and cert["status"] == "COLLISION",
+        "verified collision required",
+    )
     subproblem = full.select(tuple(indices))
-    r = receipt(subproblem, tuple(map(rat, cert["primal"])), (Q(0),) * len(subproblem.b))
+    r = receipt(
+        subproblem, tuple(map(rat, cert["primal"])), (Q(0),) * len(subproblem.b)
+    )
     require(r["status"] == "COLLISION", "collision projection failed")
     return r
 
@@ -446,10 +498,16 @@ def restrict_collision(full, cert, indices):
 def lift_separator(full, indices, cert):
     indices = tuple(indices)
     small = full.select(indices)
-    require(verify(small, cert) and cert["status"] == "SEPARATED", "verified separator required")
+    require(
+        verify(small, cert) and cert["status"] == "SEPARATED",
+        "verified separator required",
+    )
     w = [Q(0)] * len(full.b)
     for i, v in zip(indices, cert["dual"], strict=True):
         w[i] = rat(v)
     r = receipt(full, tuple(map(rat, cert["primal"])), tuple(w))
-    require(r["status"] == "SEPARATED" and r["lower"] == cert["lower"], "separator lifting failed")
+    require(
+        r["status"] == "SEPARATED" and r["lower"] == cert["lower"],
+        "separator lifting failed",
+    )
     return r

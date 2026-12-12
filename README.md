@@ -10,9 +10,9 @@
 
 ## Why this problem matters
 
-A bridge can deflect more than expected because a structural member has lost stiffness, or because its supports behave differently from the supports in the model. A good fit to the measured displacement doesn't necessarily tell us which explanation is right. CID investigates whether a particular set of measurements can distinguish those possibilities, even when the actual stiffness and measurement errors are not known exactly.
+A bridge that deflects more than expected might have a damaged member, but its supports might also be more flexible than the model assumes. Both explanations can fit the same measured displacement. CID studies which measurements are needed to distinguish them when stiffness and measurement error are only known within bounds.
 
-Using the equations of mechanical equilibrium, the approach either verifies separation of the admitted response sets or identifies two actual model instances that produce a common reading. The second kind of evidence matters just as much as the first. It identifies a measurement system that cannot guarantee discrimination, and helps determine which additional measurements the acquisition design needs.
+Mechanical equilibrium determines the possible readings for each structural class. CID looks for a verified separation of those sets or an actual pair of structures with a shared reading. A shared reading is useful in its own right because it shows where the measurement design is insufficient. The witness can then constrain the choice of additional measurements. When neither conclusion can be proved, the query remains unresolved.
 
 ![From mechanical uncertainty to a certified acquisition design](docs/assets/method.svg)
 
@@ -35,6 +35,14 @@ Both residual minimization reference methods also correctly classified all 80 ob
 
 The original nonlinear experiment left 158 of 233 structural queries unresolved. The development replay closes those queries using a tighter quadratic enclosure and one separately verified polynomial proof. The original failure is preserved, and the recovery is not described as independent qualification.
 
+## Comparing the mathematical bounds
+
+The first nonlinear experiment left 158 structural queries unresolved. The later engine used tighter bounds and a larger search budget, so a separate comparison tests the bounds under the same limit of 15 nodes per query.
+
+![Comparison under an equal node allowance](docs/assets/ablation.svg)
+
+Both quadratic variants resolve all 72 queries, while the linear variant resolves 58. The quadratic variants also visit fewer nodes. The directional bound does not improve the results beyond the rowwise bound in these cases. The [comparison report](Research%20notes/Equal%20budget%20comparison.md) explains the design and limitations.
+
 ## Read the work
 
 | Document | Contents |
@@ -48,7 +56,7 @@ The original nonlinear experiment left 158 of 233 structural queries unresolved.
 
 ## Repository layout
 
-The public repository includes the synthetic experiment source, frozen receipts, independent verifiers and targeted tests. Historical experiment directories retain their original module names to keep imports and receipt provenance intact. The original private project contains additional development involving vibration data and internal correspondence. Those materials are not necessary for reproducing the static qualification and are not included here.
+The public repository includes the synthetic experiment source, frozen receipts, independent verifiers and targeted tests. The original experiment versions remain in Git history. Current Python source is formatted for readability, and the experimental receipts retain their original contents. The original private project contains additional development involving vibration data and internal correspondence. Those materials are not necessary for reproducing the static qualification and are not included here.
 
 ```text
 docs/              Research page, figures and manuscript
@@ -64,4 +72,4 @@ tools/             Public package verification
 
 This is research software, not a bridge safety or inspection system. The research is at an early stage and has not undergone physical qualification.
 
-Research project by Praket Gauri. Cite the repository version and manuscript date. Public visibility does not grant an additional code license. Material from other sources retains its stated terms.
+Research project by Praket Gauri. The manuscript remains a draft for technical review. ChatGPT assisted substantially with research development, software and writing. Author review and approval are pending. Cite the repository version and manuscript date. Public visibility does not grant an additional code license. Material from other sources retains its stated terms.

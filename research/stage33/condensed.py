@@ -27,7 +27,10 @@ def transpose(a):
 def product(a, b):
     require(len(a[0]) == len(b), "matrix product shape")
     return [
-        [sum(x * y for x, y in zip(row, col, strict=True)) for col in zip(*b, strict=True)]
+        [
+            sum(x * y for x, y in zip(row, col, strict=True))
+            for col in zip(*b, strict=True)
+        ]
         for row in a
     ]
 
@@ -104,14 +107,20 @@ class AffineSchur:
 
     def check_box(self, box):
         require(
-            len(box) == len(self.terms) and all(Q(-1) <= a <= b <= Q(1) for a, b in box),
+            len(box) == len(self.terms)
+            and all(Q(-1) <= a <= b <= Q(1) for a, b in box),
             "invalid parameter box",
         )
 
     def matrix(self, z):
         z = tuple(map(rat, z))
-        require(len(z) == len(self.terms) and all(abs(v) <= 1 for v in z), "point outside root")
-        return msum([self.center, *[scale(a, v) for a, v in zip(self.terms, z, strict=True)]])
+        require(
+            len(z) == len(self.terms) and all(abs(v) <= 1 for v in z),
+            "point outside root",
+        )
+        return msum(
+            [self.center, *[scale(a, v) for a, v in zip(self.terms, z, strict=True)]]
+        )
 
     def evaluate(self, z):
         k = self.matrix(z)
@@ -121,7 +130,9 @@ class AffineSchur:
             return symvec(a)
         b = [r[:p] for r in k[p:]]
         c = slice2(k, p, p)
-        return symvec(msum([a, scale(product(transpose(b), product(inverse(c), b)), -1)]))
+        return symvec(
+            msum([a, scale(product(transpose(b), product(inverse(c), b)), -1)])
+        )
 
     def enclose(self, box):
         self.check_box(box)
@@ -165,7 +176,11 @@ class AffineSchur:
             ]
         update = msum([w, product(u, z)])
         require(
-            all(a >= b for x, y in zip(z, update, strict=True) for a, b in zip(x, y, strict=True)),
+            all(
+                a >= b
+                for x, y in zip(z, update, strict=True)
+                for a, b in zip(x, y, strict=True)
+            ),
             "supersolution failed",
         )
         rem = product(transpose(j), z)
@@ -183,7 +198,9 @@ class AffineSchur:
                 c0[h] -= width / 2
                 width /= 2
             if width:
-                gens.append(tuple(width if x == h else Q(0) for x in range(len(coords))))
+                gens.append(
+                    tuple(width if x == h else Q(0) for x in range(len(coords)))
+                )
         return BoxImage(tuple(c0), tuple(gens)), q, max(rb)
 
 
@@ -194,17 +211,29 @@ def spring_box(n, ports, edges, bounds):
     require(all(0 < a <= b for a, b in bounds), "nonpositive spring range")
     el = spring_elements(n, edges)
     # Strictly positive lower stiffness and exact SPD proves every parameter state SPD.
-    require(spd(msum(scale(a, lo) for a, (lo, hi) in zip(el, bounds, strict=True))), "mechanism")
-    center = msum(scale(a, (lo + hi) / 2) for a, (lo, hi) in zip(el, bounds, strict=True))
+    require(
+        spd(msum(scale(a, lo) for a, (lo, hi) in zip(el, bounds, strict=True))),
+        "mechanism",
+    )
+    center = msum(
+        scale(a, (lo + hi) / 2) for a, (lo, hi) in zip(el, bounds, strict=True)
+    )
     terms = tuple(
-        scale(a, (hi - lo) / 2) for a, (lo, hi) in zip(el, bounds, strict=True) if lo != hi
+        scale(a, (hi - lo) / 2)
+        for a, (lo, hi) in zip(el, bounds, strict=True)
+        if lo != hi
     )
     return AffineSchur(center, terms, ports)
 
 
 def local_to_global(box, z):
-    require(len(z) == len(box) and all(abs(v) <= 1 for v in z), "local parameters outside box")
-    return tuple((a + b) / 2 + (b - a) * v / 2 for (a, b), v in zip(box, z, strict=True))
+    require(
+        len(z) == len(box) and all(abs(v) <= 1 for v in z),
+        "local parameters outside box",
+    )
+    return tuple(
+        (a + b) / 2 + (b - a) * v / 2 for (a, b), v in zip(box, z, strict=True)
+    )
 
 
 def projected_problem(h, d, rows, eh, ed, scales):
@@ -238,7 +267,10 @@ def cover_data(h, d, rows, eh, ed, scales):
 def solve_cover(h, d, rows, eh, ed, scales, max_depth=18, max_nodes=2047):
     """Finite binary covering tree or an exact true-point collision witness."""
     require(
-        type(max_depth) is int and max_depth >= 0 and type(max_nodes) is int and max_nodes >= 1,
+        type(max_depth) is int
+        and max_depth >= 0
+        and type(max_nodes) is int
+        and max_nodes >= 1,
         "invalid cover limits",
     )
     seen = 0
@@ -285,7 +317,9 @@ def solve_cover(h, d, rows, eh, ed, scales, max_depth=18, max_nodes=2047):
         lo, hi = split_box(hbox if side == "h" else dbox, i)
         children = []
         for box in (lo, hi):
-            child = walk(box if side == "h" else hbox, box if side == "d" else dbox, depth + 1)
+            child = walk(
+                box if side == "h" else hbox, box if side == "d" else dbox, depth + 1
+            )
             if child["kind"] == "collision":
                 return child  # existential global witness; no need to cover siblings
             children.append(child)
@@ -318,7 +352,8 @@ def check_tree(h, d, rows, eh, ed, scales, tree):
         kind = node["kind"]
         if kind == "collision":
             require(
-                set(node) == {"kind", "healthy_parameters", "modified_parameters", "receipt"},
+                set(node)
+                == {"kind", "healthy_parameters", "modified_parameters", "receipt"},
                 "collision schema",
             )
             zh, zd = (
@@ -345,7 +380,9 @@ def check_tree(h, d, rows, eh, ed, scales, tree):
             require(set(node) == {"kind", "receipt"}, "separation schema")
             hi, _, _ = h.enclose(hbox)
             di, _, _ = d.enclose(dbox)
-            require(hi is not None and di is not None, "missing verified outer enclosure")
+            require(
+                hi is not None and di is not None, "missing verified outer enclosure"
+            )
             p = projected_problem(hi, di, rows, eh, ed, scales)
             require(
                 verify(p, node["receipt"]) and node["receipt"]["status"] == "SEPARATED",
@@ -364,15 +401,23 @@ def check_tree(h, d, rows, eh, ed, scales, tree):
         )
         side, i = node["side"], node["parameter"]
         require(
-            side in ("h", "d") and type(i) is int and 0 <= i < len(hbox if side == "h" else dbox),
+            side in ("h", "d")
+            and type(i) is int
+            and 0 <= i < len(hbox if side == "h" else dbox),
             "bad split",
         )
         require(
-            type(node["children"]) is list and len(node["children"]) == 2, "both children required"
+            type(node["children"]) is list and len(node["children"]) == 2,
+            "both children required",
         )
         boxes = split_box(hbox if side == "h" else dbox, i)
         states = [
-            walk(child, box if side == "h" else hbox, box if side == "d" else dbox, depth + 1)
+            walk(
+                child,
+                box if side == "h" else hbox,
+                box if side == "d" else dbox,
+                depth + 1,
+            )
             for child, box in zip(node["children"], boxes, strict=True)
         ]
         return (
@@ -390,12 +435,21 @@ def check_tree(h, d, rows, eh, ed, scales, tree):
 
 def verify_cover(h, d, rows, eh, ed, scales, result):
     try:
-        require(set(result) == {"problem_sha256", "status", "tree", "stats"}, "cover schema")
+        require(
+            set(result) == {"problem_sha256", "status", "tree", "stats"}, "cover schema"
+        )
         require(
             result["problem_sha256"] == digest(cover_data(h, d, rows, eh, ed, scales)),
             "cover hash mismatch",
         )
         state, stats = check_tree(h, d, rows, eh, ed, scales, result["tree"])
         return result["status"] == state and result["stats"] == stats
-    except (ValueError, TypeError, KeyError, IndexError, ZeroDivisionError, RecursionError):
+    except (
+        ValueError,
+        TypeError,
+        KeyError,
+        IndexError,
+        ZeroDivisionError,
+        RecursionError,
+    ):
         return False

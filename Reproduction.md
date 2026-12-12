@@ -30,3 +30,15 @@ The manuscript source is in `publication/Stage44C`. Compile `main.tex` with the 
 ## Release verification
 
 The public snapshot passed 238 selected tests in eight isolated test modules and an exact smoke test of an original model certificate. The full historical suite is a separate result from the private development archive. The public checksum manifest does not certify future edits. Generate a new release manifest only after reviewing them.
+
+## Equal budget comparison
+
+Run the independent replay without regenerating the archived records.
+
+```sh
+python -m research.stage44c1.verify
+```
+
+To reproduce the search in a disposable clone, run `python -m research.stage44c1.ablation warren linear` and repeat for both topologies and each of the three variants listed in the comparison protocol. Timing varies by machine and is not a checksum target.
+
+The original public snapshot before the editorial formatting is [4cf68f7](https://github.com/Praket7/resonance-cid/tree/4cf68f780bc92596d475233865482349158ce383). Historical manifests describe their original snapshots, not the subsequently formatted working source. The current release manifest covers the present files.
